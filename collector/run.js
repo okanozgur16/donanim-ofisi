@@ -21,11 +21,17 @@ async function httpGetter() {
   return async url => {
     const wait = 1200 - (Date.now() - last); if (wait > 0) await sleep(wait); // siteye nazik ol
     last = Date.now();
-    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
-    try {
-      const r = await fetch(url, { signal: ctl.signal, redirect: "follow", headers: { "user-agent": UA, "accept-language": "tr-TR,tr;q=0.9,en;q=0.6", accept: "text/html,application/xhtml+xml" } });
-      return { status: r.status, html: await r.text(), url: r.url };
-    } finally { clearTimeout(t); }
+    // Geçici sunucu hatalarında (5xx, bağlantı kopması) 3 kez dene
+    for (let i = 0; ; i++) {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 30000);
+      try {
+        const r = await fetch(url, { signal: ctl.signal, redirect: "follow", headers: { "user-agent": UA, "accept-language": "tr-TR,tr;q=0.9,en;q=0.6", accept: "text/html,application/xhtml+xml" } });
+        const html = await r.text();
+        if (r.status >= 500 && r.status !== 503 && i < 2) { await sleep(6000 * (i + 1)); continue; }
+        return { status: r.status, html, url: r.url };
+      } catch (e) { if (i >= 2) throw e; await sleep(6000 * (i + 1)); }
+      finally { clearTimeout(t); }
+    }
   };
 }
 let browser;

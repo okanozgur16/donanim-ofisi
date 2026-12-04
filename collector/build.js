@@ -28,12 +28,14 @@ for (const key of Object.keys(SITE_NAMES)) {
   if (!tries.length) continue;
   const last = tries[0], lastOk = tries.find(t => t.ok);
   const via = r => (r.runner === "pc" ? "bilgisayardan" : "buluttan");
-  const fresh = lastOk && hoursSince(lastOk.at) < 48;
+  const prevS = db.siteStatus[key] || {};
+  const okAt = lastOk?.at || prevS.lastOk || null, okVia = lastOk?.runner || prevS.via;
+  const fresh = okAt && hoursSince(okAt) < 48;   // tek başarısız deneme siteyi "okunamıyor" yapmaz
   db.siteStatus[key] = {
-    key, name: SITE_NAMES[key],
-    state: fresh ? (lastOk.runner === "pc" ? "local" : "ok") : "blocked",
-    lastOk: lastOk?.at || db.siteStatus[key]?.lastOk || null,
-    note: (lastOk ? `Son canlı okuma ${lastOk.at.slice(5, 16).replace("T", " ")} UTC, ${via(lastOk)}: ${lastOk.note}` : "Henüz okunamadı") +
+    key, name: SITE_NAMES[key], via: okVia,
+    state: fresh ? (okVia === "pc" ? "local" : "ok") : "blocked",
+    lastOk: okAt,
+    note: (lastOk ? `Son canlı okuma ${lastOk.at.slice(5, 16).replace("T", " ")} UTC, ${via(lastOk)}: ${lastOk.note}` : okAt ? `Son canlı okuma ${okAt.slice(5, 16).replace("T", " ")} UTC` : "Henüz okunamadı") +
       (!last.ok ? ` · Son deneme (${via(last)}): ${last.note}` : ""),
   };
   if (!lastOk || db.applied[key] === lastOk.at) continue;
