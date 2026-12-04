@@ -169,7 +169,8 @@ if (singles.length) avoid.push({ name: `Tek 16 GB RAM'li paketler (${singles.len
 for (const s of systems.filter(s => live(s) && /5070/.test(s.gpu || "") && isDual32(s) && (s.flags || []).some(f => /PSU/.test(f))).sort((a, b) => a.price - b.price).slice(0, 2))
   if (s !== pick && s !== alt) avoid.push({ name: `${s.name} (${s.store})`, why: (s.flags || []).join(", ") });
 const mDiffs = builds.filter(b => b.oemPrice && !b.missing).map(b => ({ b, d: b.oemPrice - b.total }));
-const manualWin = mDiffs.find(x => x.d > 3000);
+// Karar ana iki sınıfa göre (7800X3D + 5070 / 5070 Ti); 9800X3D sınıfı bilgi amaçlı
+const manualWin = mDiffs.filter(x => x.b.id !== "b3-9800x3d-5070ti").find(x => x.d > 3000);
 const verdict = {
   updated: nowISO(),
   confidence: `${okSites.length >= 4 ? "yüksek" : okSites.length >= 2 ? "orta" : "düşük"} (${okSites.length} site son 48 saatte canlı okundu${blocked.length ? `; okunamayan: ${blocked.join(", ")}` : ""})`,
