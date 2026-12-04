@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:33:54.492Z",
+ "at": "2026-12-04T08:41:41.723Z",
  "runner": "cloud",
  "sites": {
   "ggt": {
@@ -294,7 +294,8 @@
      "ram": "16 GB (2x8) DDR4",
      "ssd": "1 TB",
      "flags": [
-      "Tek 16 GB RAM"
+      "Tek 16 GB RAM",
+      "Eski platform (AM4/DDR4)"
      ],
      "inStock": true
     }
@@ -491,16 +492,6 @@
      "inStock": true
     },
     {
-     "id": "ggt-ssd-1tb-lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-26",
-     "key": "ssd-1tb",
-     "cat": "SSD",
-     "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
-     "store": "Gaming.gen.tr",
-     "price": 8181,
-     "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/",
-     "inStock": true
-    },
-    {
      "id": "ggt-ssd-1tb-kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2",
      "key": "ssd-1tb",
      "cat": "SSD",
@@ -518,6 +509,16 @@
      "store": "Gaming.gen.tr",
      "price": 8999,
      "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
+     "inStock": true
+    },
+    {
+     "id": "ggt-ssd-1tb-wd-blue-sn5100-1tb-nvme-pcie-gen4-x4-okuma-7100mb-yazma-6700",
+     "key": "ssd-1tb",
+     "cat": "SSD",
+     "name": "WD Blue SN5100 1TB NVMe PCIe Gen4 x4 Okuma 7100MB – Yazma 6700MB M.2 SSD (WDS100T5B0E)",
+     "store": "Gaming.gen.tr",
+     "price": 9799,
+     "url": "https://www.gaming.gen.tr/urun/871582/wd-blue-sn5100-1tb-nvme-pcie-gen4-x4-okuma-7100mb-yazma-6700mb-m-2-ssd-wds100t5b0e/",
      "inStock": true
     },
     {
@@ -551,33 +552,33 @@
      "inStock": true
     },
     {
-     "id": "ggt-cooler-thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-",
+     "id": "ggt-cooler-thermalright-peerless-assassin-120-tl-c12-120mm-6-x-6mm-isi-",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "Thermalright Peerless Assassin 90 SE TL-P9 92mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "name": "Thermalright Peerless Assassin 120 TL-C12 120mm 6 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
      "store": "Gaming.gen.tr",
-     "price": 1199,
-     "url": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "price": 2399,
+     "url": "https://www.gaming.gen.tr/urun/384770/thermalright-peerless-assassin-120-tl-c12-120mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
      "inStock": true
     },
     {
-     "id": "ggt-cooler-thermalright-assassin-x-120-refined-se-tl-c12c-120mm-4-x-6mm",
+     "id": "ggt-cooler-thermalright-peerless-assassin-120-mini-white-tl-d12b-120mm-",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "Thermalright Assassin X 120 Refined SE TL-C12C 120mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "name": "Thermalright Peerless Assassin 120 Mini White TL-D12B 120mm 6 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
      "store": "Gaming.gen.tr",
-     "price": 1199,
-     "url": "https://www.gaming.gen.tr/urun/384725/thermalright-assassin-x-120-refined-se-tl-c12c-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "price": 2399,
+     "url": "https://www.gaming.gen.tr/urun/775489/thermalright-peerless-assassin-120-mini-white-tl-d12b-120mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
      "inStock": true
     },
     {
-     "id": "ggt-cooler-thermalright-assassin-x-120-refined-se-white-tl-c12cw-120mm-",
+     "id": "ggt-cooler-thermalright-peerless-assassin-120-se-argb-tl-c12c-s-120mm-6",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "Thermalright Assassin X 120 Refined SE White TL-C12CW 120mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Beyaz Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "name": "Thermalright Peerless Assassin 120 SE ARGB TL-C12C-S 120mm 6 x 6mm Isı Borulu AMD-Intel Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
      "store": "Gaming.gen.tr",
-     "price": 1199,
-     "url": "https://www.gaming.gen.tr/urun/565734/thermalright-assassin-x-120-refined-se-white-tl-c12cw-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "price": 2699,
+     "url": "https://www.gaming.gen.tr/urun/384878/thermalright-peerless-assassin-120-se-argb-tl-c12c-s-120mm-6-x-6mm-isi-borulu-amd-intel-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
      "inStock": true
     },
     {
@@ -612,15 +613,15 @@
     }
    ],
    "note": "15 sistem, 31 parça",
-   "ms": 45377
+   "ms": 32941
   },
   "gg": {
    "ok": true,
    "systems": [
     {
-     "id": "gg-karsilastir",
+     "id": "gg-torqa-7a-rtx5070",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "Torqa 7A - RTX5070",
      "url": "https://www.gamegaraj.com/oem-paketler/torqa-7a-rtx5070/",
      "price": 118761.06,
      "cpu": "Ryzen 7 7800X3D",
@@ -642,9 +643,9 @@
      ]
     },
     {
-     "id": "gg-karsilastir",
+     "id": "gg-kekre-ultra",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "KEKRE ULTRA",
      "url": "https://www.gamegaraj.com/oem-paketler/kekre-ultra/",
      "price": 147654.1,
      "cpu": "Ryzen 7 7800X3D",
@@ -665,9 +666,9 @@
      ]
     },
     {
-     "id": "gg-karsilastir",
+     "id": "gg-holiday-rtx5070ti",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "Holiday - RTX5070Ti",
      "url": "https://www.gamegaraj.com/oem-paketler/holiday-rtx5070ti/",
      "price": 166505.17,
      "cpu": "Ryzen 7 7800X3D",
@@ -688,9 +689,9 @@
      ]
     },
     {
-     "id": "gg-karsilastir",
+     "id": "gg-thundercore-7a",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "ThunderCore 7A",
      "url": "https://www.gamegaraj.com/oem-paketler/thundercore-7a/",
      "price": 200805.2,
      "cpu": "Ryzen 7 7800X3D",
@@ -711,9 +712,9 @@
      ]
     },
     {
-     "id": "gg-karsilastir",
+     "id": "gg-kaos-7a",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "Kaos 7A",
      "url": "https://www.gamegaraj.com/oem-paketler/kaos-7a/",
      "price": 225081.79,
      "cpu": "Ryzen 7 7800X3D",
@@ -734,9 +735,9 @@
      ]
     },
     {
-     "id": "gg-karsilastir",
+     "id": "gg-november-7a-rtx5070ti",
      "store": "Game Garaj",
-     "name": "Karşılaştır",
+     "name": "November 7A - RTX5070Ti",
      "url": "https://www.gamegaraj.com/oem-paketler/november-7a-rtx5070ti/",
      "price": 154085.42,
      "cpu": "Ryzen 7 7800X3D",
@@ -760,7 +761,7 @@
    ],
    "parts": [],
    "note": "6 sistem",
-   "ms": 5933
+   "ms": 7067
   },
   "ih": {
    "ok": false,
@@ -768,7 +769,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 128
+   "ms": 141
   },
   "mm": {
    "ok": false,
@@ -776,7 +777,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 1594
+   "ms": 1841
   }
  }
 }
