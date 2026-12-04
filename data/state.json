@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:47:51.435Z",
+ "updated": "2026-12-04T08:50:51.875Z",
  "sys": [
   {
    "id": "ggt-ultima-dual5070",
@@ -380,7 +380,7 @@
    "price": 118761.06,
    "url": "https://www.gamegaraj.com/oem-paketler/torqa-7a-rtx5070/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM · PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -406,7 +406,7 @@
    "price": 147654.1,
    "url": "https://www.gamegaraj.com/oem-paketler/kekre-ultra/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -432,7 +432,7 @@
    "price": 166505.17,
    "url": "https://www.gamegaraj.com/oem-paketler/holiday-rtx5070ti/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -458,7 +458,7 @@
    "price": 200805.2,
    "url": "https://www.gamegaraj.com/oem-paketler/thundercore-7a/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -484,7 +484,7 @@
    "price": 225081.79,
    "url": "https://www.gamegaraj.com/oem-paketler/kaos-7a/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -510,7 +510,7 @@
    "price": 154085.42,
    "url": "https://www.gamegaraj.com/oem-paketler/november-7a-rtx5070ti/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:44:36.481Z",
+   "checkedAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM · PSU Bronze · PSU markası yazmıyor",
    "history": [
@@ -1862,7 +1862,7 @@
    ],
    "total": 145272.01,
    "missing": 0,
-   "checkedAt": "2026-12-04T08:47:51.432Z",
+   "checkedAt": "2026-12-04T08:50:51.690Z",
    "oemName": "Flow Bronze",
    "oemPrice": 146999,
    "oemStore": "incehesap",
@@ -1936,7 +1936,7 @@
    ],
    "total": 177172.01,
    "missing": 0,
-   "checkedAt": "2026-12-04T08:47:51.432Z",
+   "checkedAt": "2026-12-04T08:50:51.690Z",
    "oemName": "Holiday - RTX5070Ti",
    "oemPrice": 166505.17,
    "oemStore": "Game Garaj",
@@ -2010,7 +2010,7 @@
    ],
    "total": 180472.01,
    "missing": 0,
-   "checkedAt": "2026-12-04T08:47:51.432Z",
+   "checkedAt": "2026-12-04T08:50:51.690Z",
    "oemName": "MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar",
    "oemPrice": 239259,
    "oemStore": "MediaMarkt",
@@ -2019,8 +2019,8 @@
   }
  ],
  "verdict": {
-  "updated": "2026-12-04T08:47:51.433Z",
-  "confidence": "yüksek (4 site son 48 saatte canlı okundu; okunamayan: itopya, Sinerji, Vatan)",
+  "updated": "2026-12-04T08:50:51.691Z",
+  "confidence": "orta (3 site son 48 saatte canlı okundu; okunamayan: Gaming.gen.tr, itopya, Sinerji, Vatan)",
   "timing": "bekle",
   "headline": "5070 Ti için en mantıklı: Holiday - RTX5070Ti (Game Garaj) 166.505 TL. 12 GB yeterliyse Fayelle (incehesap) 130.999 TL. Cuma 22:00'de incehesap Gaming Gecesi var; indirime bakmadan alma.",
   "pick": {
@@ -2053,7 +2053,7 @@
    "check": "güç kaynağının marka ve modelini sor; anakart modelini sor (RAM ve M.2 yuvası sayısı için)."
   },
   "manual": {
-   "decision": "manuel",
+   "decision": "hazir",
    "why": "7800X3D + RTX 5070: parça 145.272 TL / hazır 146.999 TL → parça 1.727 TL ucuz. 7800X3D + RTX 5070 Ti: parça 177.172 TL / hazır 166.505 TL → hazır 10.667 TL ucuz. 9800X3D + RTX 5070 Ti: parça 180.472 TL / hazır 239.259 TL → parça 58.787 TL ucuz."
   },
   "avoid": [
@@ -2067,7 +2067,7 @@
    }
   ],
   "caveats": [
-   "itopya, Sinerji, Vatan şu an okunamıyor (bot koruması)",
+   "Gaming.gen.tr, itopya, Sinerji, Vatan şu an okunamıyor (bot koruması)",
    "Montaj ve Windows lisansı dahil değil"
   ]
  },
@@ -2085,7 +2085,7 @@
     "ELITE-7500X3D (Gaming.gen.tr) 113.999 TL",
     "GAMING-5070 (Gaming.gen.tr) 116.999 TL"
    ],
-   "updated": "2026-12-04T08:47:51.434Z"
+   "updated": "2026-12-04T08:50:51.691Z"
   },
   {
    "id": "tek-kanal-ram",
@@ -2355,36 +2355,36 @@
  ],
  "gece": null,
  "status": {
-  "lastCloud": "2026-12-04T08:44:36.481Z",
+  "lastCloud": "2026-12-04T08:50:07.734Z",
   "lastLocal": "2026-12-04T08:46:00.072Z",
   "sites": [
    {
     "key": "ggt",
     "name": "Gaming.gen.tr",
-    "state": "ok",
+    "state": "blocked",
     "lastOk": "2026-12-04T08:44:36.481Z",
-    "note": "Son canlı okuma 12-04 08:44 UTC, buluttan: 15 sistem, 31 parça"
+    "note": "Henüz okunamadı · Son deneme (buluttan): HTTP 525"
    },
    {
     "key": "gg",
     "name": "Game Garaj",
     "state": "ok",
-    "lastOk": "2026-12-04T08:44:36.481Z",
-    "note": "Son canlı okuma 12-04 08:44 UTC, buluttan: 6 sistem"
+    "lastOk": "2026-12-04T08:50:07.734Z",
+    "note": "Son canlı okuma 12-04 08:50 UTC, buluttan: 6 sistem"
    },
    {
     "key": "ih",
     "name": "incehesap",
     "state": "local",
     "lastOk": "2026-12-04T08:46:00.072Z",
-    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 21 sistem, 26 parça"
+    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 21 sistem, 26 parça · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
    },
    {
     "key": "mm",
     "name": "MediaMarkt",
     "state": "local",
     "lastOk": "2026-12-04T08:46:00.072Z",
-    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 2 sistem"
+    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 2 sistem · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
    },
    {
     "key": "it",
@@ -2441,6 +2441,10 @@
    {
     "at": "2026-12-04T08:47:51.434Z",
     "msg": "incehesap bilgisayardan: 21 sistem, 26 parça · MediaMarkt bilgisayardan: 2 sistem"
+   },
+   {
+    "at": "2026-12-04T08:50:51.874Z",
+    "msg": "Game Garaj buluttan: 6 sistem · Bildirim gönderildi (1): 200"
    }
   ]
  }

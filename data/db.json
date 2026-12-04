@@ -474,7 +474,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -507,7 +507,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -540,7 +540,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -573,7 +573,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -606,7 +606,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -640,7 +640,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T08:44:36.481Z",
+   "seenAt": "2026-12-04T08:50:07.734Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -2197,7 +2197,7 @@
  },
  "applied": {
   "ggt": "2026-12-04T08:44:36.481Z",
-  "gg": "2026-12-04T08:44:36.481Z",
+  "gg": "2026-12-04T08:50:07.734Z",
   "ih": "2026-12-04T08:46:00.072Z",
   "mm": "2026-12-04T08:46:00.072Z"
  },
@@ -2205,30 +2205,30 @@
   "ggt": {
    "key": "ggt",
    "name": "Gaming.gen.tr",
-   "state": "ok",
+   "state": "blocked",
    "lastOk": "2026-12-04T08:44:36.481Z",
-   "note": "Son canlı okuma 12-04 08:44 UTC, buluttan: 15 sistem, 31 parça"
+   "note": "Henüz okunamadı · Son deneme (buluttan): HTTP 525"
   },
   "gg": {
    "key": "gg",
    "name": "Game Garaj",
    "state": "ok",
-   "lastOk": "2026-12-04T08:44:36.481Z",
-   "note": "Son canlı okuma 12-04 08:44 UTC, buluttan: 6 sistem"
+   "lastOk": "2026-12-04T08:50:07.734Z",
+   "note": "Son canlı okuma 12-04 08:50 UTC, buluttan: 6 sistem"
   },
   "ih": {
    "key": "ih",
    "name": "incehesap",
    "state": "local",
    "lastOk": "2026-12-04T08:46:00.072Z",
-   "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 21 sistem, 26 parça"
+   "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 21 sistem, 26 parça · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
   },
   "mm": {
    "key": "mm",
    "name": "MediaMarkt",
    "state": "local",
    "lastOk": "2026-12-04T08:46:00.072Z",
-   "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 2 sistem"
+   "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 2 sistem · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
   },
   "it": {
    "key": "it",
@@ -2336,10 +2336,15 @@
   {
    "at": "2026-12-04T08:47:51.434Z",
    "msg": "incehesap bilgisayardan: 21 sistem, 26 parça · MediaMarkt bilgisayardan: 2 sistem"
+  },
+  {
+   "at": "2026-12-04T08:50:51.874Z",
+   "msg": "Game Garaj buluttan: 6 sistem · Bildirim gönderildi (1): 200"
   }
  ],
  "sent": {
-  "pick-gg-holiday-rtx5070ti-166505.17": "2026-12-04"
+  "pick-gg-holiday-rtx5070ti-166505.17": "2026-12-04",
+  "man-hazir-2026-12-04": "2026-12-04"
  },
  "news": {
   "at": "2026-12-04T08:34:49.375Z",
