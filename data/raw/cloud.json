@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:52:41.586Z",
+ "at": "2026-12-04T19:12:48.117Z",
  "runner": "cloud",
  "sites": {
   "ggt": {
@@ -402,23 +402,13 @@
      "inStock": true
     },
     {
-     "id": "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-",
+     "id": "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-",
      "key": "gpu-5070ti",
      "cat": "Ekran kartı",
-     "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+     "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
      "store": "Gaming.gen.tr",
-     "price": 97899,
-     "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
-     "inStock": true
-    },
-    {
-     "id": "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-",
-     "key": "gpu-5070ti",
-     "cat": "Ekran kartı",
-     "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-     "store": "Gaming.gen.tr",
-     "price": 97899,
-     "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
+     "price": 99999,
+     "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
      "inStock": true
     },
     {
@@ -442,6 +432,16 @@
      "inStock": true
     },
     {
+     "id": "ggt-mobo-am5-asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-ana",
+     "key": "mobo-am5",
+     "cat": "Anakart",
+     "name": "ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+     "store": "Gaming.gen.tr",
+     "price": 6599,
+     "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
+     "inStock": true
+    },
+    {
      "id": "ggt-mobo-am5-asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-ma",
      "key": "mobo-am5",
      "cat": "Anakart",
@@ -449,26 +449,6 @@
      "store": "Gaming.gen.tr",
      "price": 6999,
      "url": "https://www.gaming.gen.tr/urun/332468/asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
-     "inStock": true
-    },
-    {
-     "id": "ggt-mobo-am5-asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-ana",
-     "key": "mobo-am5",
-     "cat": "Anakart",
-     "name": "ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
-     "store": "Gaming.gen.tr",
-     "price": 7799,
-     "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
-     "inStock": true
-    },
-    {
-     "id": "ggt-ram-2x16-corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd",
-     "key": "ram-2x16",
-     "cat": "RAM",
-     "name": "Corsair Vengeance 32GB (2x16GB) 6000MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CMK32GX5M2B6000Z38)",
-     "store": "Gaming.gen.tr",
-     "price": 34999.01,
-     "url": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/",
      "inStock": true
     },
     {
@@ -489,6 +469,16 @@
      "store": "Gaming.gen.tr",
      "price": 41999,
      "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
+     "inStock": true
+    },
+    {
+     "id": "ggt-ram-2x16-klevv-cras-v-rgb-32gb-2x16gb-7200mhz-cl34-intel-xmp-3-0-amd-",
+     "key": "ram-2x16",
+     "cat": "RAM",
+     "name": "KLEVV Cras V RGB 32GB (2x16GB) 7200MHz CL34 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Brilliant White Ram (KD5AGUA80-72B340J) – 2 Yıl Birebir Değişim Garantili",
+     "store": "Gaming.gen.tr",
+     "price": 42999,
+     "url": "https://www.gaming.gen.tr/urun/622181/klevv-cras-v-rgb-32gb-2x16gb-7200mhz-cl34-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-72b340j-2-yil-birebir-degisim-garantili/",
      "inStock": true
     },
     {
@@ -612,8 +602,8 @@
      "inStock": true
     }
    ],
-   "note": "15 sistem, 31 parça",
-   "ms": 45719
+   "note": "15 sistem, 30 parça",
+   "ms": 43878
   },
   "gg": {
    "ok": true,
@@ -761,7 +751,7 @@
    ],
    "parts": [],
    "note": "6 sistem",
-   "ms": 6287
+   "ms": 5949
   },
   "ih": {
    "ok": false,
@@ -769,7 +759,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 48
+   "ms": 135
   },
   "mm": {
    "ok": false,
@@ -777,7 +767,12 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 1747
+   "ms": 2216
   }
+ },
+ "gece": {
+  "at": "2026-12-04T19:13:40.441Z",
+  "ok": false,
+  "note": "Bot doğrulaması (Cloudflare)"
  }
 }
