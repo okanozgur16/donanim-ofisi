@@ -23,9 +23,9 @@ export const PART_DEFS = [
   { key: "gpu-5070ti", cat: "Ekran kartı", re: /RTX\s*5070\s*-?\s*Ti/i, also: /16\s*GB/i },
   { key: "mobo-am5", cat: "Anakart", re: /\b[AB]?(B650|B850)[A-Z\-]*\b/i, also: /AM5|DDR5/i },
   { key: "ram-2x16", cat: "RAM", re: /(2\s*x\s*16\s*GB|32\s*GB\s*\(\s*2\s*x\s*16)/i, also: /DDR5/i, test: n => { const m = n.match(/(\d{4})\s*(MHz|MT)/i); return !m || +m[1] >= 6000; } },
-  { key: "ssd-1tb", cat: "SSD", re: /\b1\s*TB\b/i, also: /NVMe|M\.2|PCIe/i, not: /harici|external|portable|taşınabilir|SATA\s*III?\s*2\.5/i },
+  { key: "ssd-1tb", cat: "SSD", re: /\b1\s*TB\b/i, also: /NVMe|M\.2|PCIe/i, not: /harici|external|portable|taşınabilir|SATA|Gen\s*3|PCIe\s*3\.0|Gen3/i },
   { key: "psu-gold", cat: "Güç kaynağı", re: /\b(750|850)\s*W/i, also: /Gold/i },
-  { key: "cooler", cat: "Soğutucu", re: /(Peerless Assassin|Phantom Spirit|AK620|AG620|Frozen|360\s*mm|240\s*mm|Sıvı Soğutucu|Hava Soğutucu)/i, also: /AM5|AMD|Intel/i, not: /fan\s*kit|termal macun|pasta/i },
+  { key: "cooler", cat: "Soğutucu", re: /(Peerless Assassin 120|Phantom Spirit 120|AK620|AG620|AK500|Dark Rock|NH-D15|Frozen (Vision|Notte|Prism)|Liquid Freezer|\b(240|280|360)\s*mm\b.*(Sıvı|AIO|Liquid))/i, not: /fan\s*kit|termal macun|pasta|kasa fan/i },
   { key: "case", cat: "Kasa", re: /\bkasa\b/i, also: /ATX/i, not: /mini|ITX|kasa fan|PSU/i },
 ];
 const NOT_PART = /sistem tavsiyesi|oem paket|hazır sistem|laptop|notebook|masaüstü bilgisayar|gaming pc/i;
@@ -123,7 +123,9 @@ const gg = {
         for (const l of lines) { const m = l.match(/^([^:]{2,20}):\s*(.+)$/); if (m) kv[m[1].trim().toLocaleLowerCase("tr")] = m[2].trim(); }
         const prices = [...t.matchAll(/([\d.]+,\d{2})\s*TL/g)].map(m => parsePrice(m[1])).filter(Boolean);
         if (!prices.length) return;
-        const name = lines[0];
+        const iCpu = lines.findIndex(l => /^İşlemci:/.test(l));
+        const name = (iCpu > 0 && !/karşılaştır|incele|sepet/i.test(lines[iCpu - 1]) ? lines[iCpu - 1] : null)
+          || $(a).attr("title") || c.find("img[alt]").first().attr("alt") || href.split("/").filter(Boolean).pop().replace(/-/g, " ");
         const spec = specFrom(`${kv["işlemci"] || ""} ${kv["ekran kartı"] || ""} RAM ${kv["ram"] || ""}`);
         if (!isTarget(spec, t)) return;
         const s = sysRecord("gg", "Game Garaj", name, "https://www.gamegaraj.com" + href, Math.min(...prices), Math.max(...prices), t, {

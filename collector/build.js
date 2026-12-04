@@ -1,7 +1,8 @@
 // Ham tarama sonuçlarını birleştirir, fiyat geçmişini tutar, montaj hesabını ve kararı üretir,
 // site için data/state.json yazar ve önemli değişiklikte telefona bildirim atar. Yapay zekâ kullanmaz.
 import { readJSON, writeJSON, trDate, trParts, nowISO, tl, isDual32 } from "./util.js";
-import { SITE_NAMES, SOURCES } from "./sources.js";
+import { SITE_NAMES, SOURCES, classifyPart } from "./sources.js";
+import { flagsFor } from "./util.js";
 
 const NOW = new Date();
 const TODAY = trDate(NOW);
@@ -69,6 +70,14 @@ for (const key of Object.keys(SITE_NAMES)) {
   msgs.push(`${SITE_NAMES[key]} ${via(lastOk)}: ${lastOk.note}${up || down ? ` · ${down} düşüş, ${up} zam` : ""}${fresh2 && db.log.length ? ` · ${fresh2} yeni` : ""}`);
 }
 for (const r of raws) if (r.gece?.ok && (!db.gece || r.gece.at > db.gece.at)) db.gece = r.gece;
+
+// Kurallar değişince eski kayıtları da düzelt: hatalı adlı sistemleri at, parçaları yeniden sınıfla, uyarıları yenile
+for (const [id, s] of Object.entries(db.systems)) {
+  if (/^(karşılaştır|incele|sepete ekle)$/i.test(s.name || "")) { delete db.systems[id]; continue; }
+  const keep = (s.flags || []).filter(f => /PSU markası/.test(f));
+  s.flags = [...new Set([...flagsFor(s), ...keep])];
+}
+for (const [id, p] of Object.entries(db.parts)) if (classifyPart(p.name)?.key !== p.key) delete db.parts[id];
 
 // ---------- 2) Güncel listeler ----------
 const live = s => !s.missing && s.inStock !== false && s.price;

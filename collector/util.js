@@ -97,6 +97,7 @@ export function flagsFor(s) {
   if (s.ramGB && s.ramGB < 32) f.push(`Tek ${s.ramGB} GB RAM`);
   else if (s.ramMods && s.ramMods.startsWith("1x")) f.push("Tek modül RAM");
   if (s.psu && /bronze|white/i.test(s.psu)) f.push("PSU Bronze");
+  if (/DDR4/i.test(s.ram || "") || /\b5\d00X3D/.test(s.cpu || "")) f.push("Eski platform (AM4/DDR4)");
   if (s.inStock === false) f.push("Stokta yok");
   return f;
 }

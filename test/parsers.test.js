@@ -26,6 +26,10 @@ assert.equal(classifyPart("MSI GeForce RTX 5070 Ti 16G Ventus 3X OC 16GB GDDR7")
 assert.equal(classifyPart("Lexar THOR 32GB (2x16GB) DDR5 7200MHz CL38").key, "ram-2x16");
 assert.equal(classifyPart("Lexar THOR 32GB (2x16GB) DDR5 5600MHz"), null);
 assert.equal(classifyPart("GamePower AXG-850 850W 80+ Gold Full Modüler").key, "psu-gold");
+assert.equal(classifyPart("GamePower Nebula RGB CPU Hava Soğutucusu"), null);
+assert.equal(classifyPart("Thermalright Peerless Assassin 120 SE ARGB").key, "cooler");
+assert.equal(classifyPart("Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4"), null);
+assert.equal(classifyPart("Kingston NV3 1TB Gen 4x4 NVMe SSD").key, "ssd-1tb");
 assert.equal(classifyPart("BLADE-5070 Sistem Tavsiyesi RTX 5070 7800X3D"), null);
 
 // incehesap
@@ -47,11 +51,11 @@ assert.equal(ggtSys.length, 1); assert.equal(ggtSys[0].price, 158999); assert.eq
 assert.ok(/B850M-K/.test(ggtSys[0].mobo), "anakart: " + ggtSys[0].mobo);
 
 // Game Garaj
-const ggCard = (slug, lines, price) => `<div class="grid"><div class="flex flex-col"><div class="relative"><a href="/oem-paketler/${slug}/"><img></a></div><div>${lines.map(l => `<p>${l}</p>`).join("\n")}</div><div>${price}</div><a href="/oem-paketler/${slug}/">İNCELE</a></div></div>`;
+const ggCard = (slug, lines, price) => `<div class="grid"><div class="flex flex-col"><div class="relative"><button title="Karşılaştır">Karşılaştır</button><a href="/oem-paketler/${slug}/"><img></a></div><div>${lines.map(l => `<p>${l}</p>`).join("\n")}</div><div>${price}</div><a href="/oem-paketler/${slug}/">İNCELE</a></div></div>`;
 const ggPage = `<a href="/oem-paketler/tum-oem-paketler/">Tümü</a>${ggCard("holiday-rtx5070ti", ["Holiday - RTX5070Ti", "İşlemci: AMD Ryzen 7 7800X3D", "Anakart: ASUS B850", "Ekran Kartı: Palit RTX 5070 Ti 16GB", "RAM: 32GB (2x16) DDR5", "SSD: 1 TB M.2 SSD", "Soğutucu: 240mm Sıvı", "Kasa: BitFenix", "Psu: 850W 80+ Bronze"], "166.505,17 TL")}${ggCard("onyx-5a", ["Onyx 5A", "İşlemci: AMD Ryzen 7 5700", "Ekran Kartı: Biostar RX580 8GB", "RAM: 16GB (1x16) DDR4"], "40.472,82 TL")}`;
 const ggSys = await SOURCES.gg.systems(fake({ "oem-paketler/?page=2": "<p></p>", "oem-paketler/": ggPage }));
 assert.equal(ggSys.length, 1); const hol = ggSys[0];
-assert.equal(hol.price, 166505.17); assert.equal(hol.mobo, "ASUS B850"); assert.equal(hol.psu, "850W 80+ Bronze"); assert.ok(hol.flags.includes("PSU Bronze")); assert.ok(hol.flags.includes("PSU markası yazmıyor"));
+assert.equal(hol.name, "Holiday - RTX5070Ti"); assert.equal(hol.price, 166505.17); assert.equal(hol.mobo, "ASUS B850"); assert.equal(hol.psu, "850W 80+ Bronze"); assert.ok(hol.flags.includes("PSU Bronze")); assert.ok(hol.flags.includes("PSU markası yazmıyor"));
 
 // MediaMarkt (JSON-LD ItemList)
 const mmPage = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", itemListElement: [{ "@type": "ListItem", position: 1, item: { "@type": "Product", name: "XPERION Acheron AMD Ryzen 7 7800X3D RGB LCU(360) Asus B850 WiFi Asus Dual RTX5070 12G 32 GB DDR5 Ram 1TB M2 SSD 850W FDOS Gaming Masaüstü Bilgisayar", offers: { "@type": "Offer", price: 156999, priceCurrency: "TRY" }, url: "https://www.mediamarkt.com.tr/tr/product/_xperion-1253701.html" } }, { "@type": "ListItem", position: 2, item: { "@type": "Product", name: "GIGABYTE Aorus RTX5060 Ryzen 7 9700X", offers: { price: 102999 } } }] })}</script>`;
