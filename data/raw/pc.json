@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:33:52.900Z",
+ "at": "2026-12-04T08:46:00.072Z",
  "runner": "pc",
  "sites": {
   "ih": {
@@ -57,25 +57,6 @@
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
      "inst": "12 Ay × 12.803 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
-     "inStock": true
-    },
-    {
-     "id": "ih-spatha",
-     "store": "incehesap",
-     "name": "Spatha",
-     "url": "https://www.incehesap.com/spatha-oem-paket-fiyati-60385/",
-     "price": 125999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "ASUS",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 14.276 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -486,7 +467,7 @@
      "cat": "Ekran kartı",
      "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
      "store": "incehesap",
-     "price": 122169,
+     "price": 122139,
      "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
      "inStock": true
     },
@@ -496,7 +477,7 @@
      "cat": "Ekran kartı",
      "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
      "store": "incehesap",
-     "price": 122169,
+     "price": 122139,
      "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
      "inStock": true
     },
@@ -651,38 +632,38 @@
      "inStock": true
     },
     {
-     "id": "ih-cooler-gamepower-nebula-rgb-cpu-hava-sogutucusu-amd-am5-am4-uyumlu",
+     "id": "ih-cooler-gamepower-skadi-v2-240-argb-240mm-sivi-i-slemci-sogutucusu-a",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "GamePower Nebula RGB CPU Hava Soğutucusu AMD AM5 / AM4 Uyumlu",
+     "name": "GamePower Skadi V2 240 ARGB 240mm Sıvı İşlemci Soğutucusu AM5 ve LGA1700 Uyumlu",
      "store": "incehesap",
-     "price": 549,
-     "url": "https://www.incehesap.com/gamepower-nebula-rgb-cpu-hava-sogutucusu-amd-am5-am4-uyumlu-fiyati-67468/",
+     "price": 2399,
+     "url": "https://www.incehesap.com/gamepower-skadi-v2-240-argb-240mm-sivi-islemci-sogutucusu-am5-ve-lga1700-uyumlu-fiyati-76301/",
      "inStock": true
     },
     {
-     "id": "ih-cooler-segotep-k6-se-siyah-120mm-hava-sogutucu-intel",
+     "id": "ih-cooler-james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-i-slemci-sog",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "SEGOTEP K6 SE Siyah 120mm Hava Soğutucu (INTEL)",
+     "name": "James Donkey Lugis JDC240 ARGB 240mm Beyaz Sıvı İşlemci Soğutucu AM5 ve LGA1700 Uyumlu",
      "store": "incehesap",
-     "price": 1039,
-     "url": "https://www.incehesap.com/segotep-k6-se-siyah-120mm-hava-sogutucu-intel-fiyati-83003/",
+     "price": 2899,
+     "url": "https://www.incehesap.com/james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-islemci-sogutucu-am5-ve-lga1700-uyumlu-fiyati-90684/",
      "inStock": true
     },
     {
-     "id": "ih-cooler-xpg-maestro-plus-42sa-argb-am5-lga1851-1700-uyumlu-cpu-hava-",
+     "id": "ih-cooler-james-donkey-lugis-jdc360-argb-360mm-beyaz-sivi-i-slemci-sog",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "XPG Maestro Plus 42SA ARGB AM5/LGA1851/1700 Uyumlu CPU Hava Soğutucusu (MAESTROPLUS42SA-BKCWW)",
+     "name": "James Donkey Lugis JDC360 ARGB 360mm Beyaz Sıvı İşlemci Soğutucu AM5 ve LGA1700 Uyumlu",
      "store": "incehesap",
-     "price": 1929,
-     "url": "https://www.incehesap.com/xpg-maestro-plus-120mm-argb-am5-lga1851-1700-uyumlu-cpu-hava-sogutucusu-fiyati-87879/",
+     "price": 3719,
+     "url": "https://www.incehesap.com/james-donkey-lugis-jdc360-argb-360mm-beyaz-sivi-islemci-sogutucu-am5-ve-lga1700-uyumlu-fiyati-90690/",
      "inStock": true
     }
    ],
-   "note": "22 sistem, 26 parça",
-   "ms": 44903
+   "note": "21 sistem, 26 parça",
+   "ms": 32951
   },
   "mm": {
    "ok": true,
@@ -721,7 +702,7 @@
    ],
    "parts": [],
    "note": "2 sistem",
-   "ms": 10141
+   "ms": 6244
   },
   "it": {
    "ok": false,
@@ -729,7 +710,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21043
+   "ms": 21031
   },
   "sn": {
    "ok": false,
@@ -737,7 +718,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21062
+   "ms": 21025
   },
   "vt": {
    "ok": false,
@@ -745,7 +726,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21027
+   "ms": 21022
   }
  }
 }
