@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donanım Ofisi</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23f2a93b%22/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f1115"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1115;--floor:#161a21;--wall:#2a303b;--ink:#e8ebf0;--mute:#8b93a1;--line:#252a33;
+--a:#f2a93b;--b:#4fb3d9;--c:#7bc47f;--d:#e5534b;--e:#b48cf2;--s:#9aa3b2;--g:#ffd75a;--corr:#3a4150;--up:#ff7b72;--down:#7bc47f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 16px 60px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+h1{font-size:26px;margin:0;letter-spacing:-.5px}
+.sub{color:var(--mute);font-size:13px;margin-top:4px}
+.stamp{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--mute);border:1px solid var(--line);padding:6px 10px;border-radius:6px}
+.stamp b{color:var(--ink);font-weight:600}
+.plan{display:grid;grid-template-columns:1fr 64px 1fr;grid-template-rows:150px 150px 150px 130px;background:var(--floor);border:3px solid var(--wall);border-radius:10px;overflow:hidden}
+.room{position:relative;padding:14px 18px;cursor:pointer;border:2px solid var(--wall);display:flex;flex-direction:column;justify-content:space-between;text-align:left;background:transparent;color:inherit;font:inherit}
+.room:hover,.room:focus-visible{background:#1c212a;outline:none}.room.active{background:#1f2530}
+.tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:1px;color:var(--mute)}
+.name{font-size:21px;font-weight:700;margin-top:2px}
+.desc{font-size:12.5px;color:var(--mute);max-width:380px;line-height:1.4}
+.door{position:absolute;width:6px;height:40px;top:50%;transform:translateY(-50%)}
+.left .door{right:-4px}.right .door{left:-4px}
+.badge{position:absolute;top:12px;right:14px;font-family:"JetBrains Mono",monospace;font-size:11px;padding:3px 8px;border-radius:20px;border:1px solid currentColor}
+#rA{grid-area:1/1}#rB{grid-area:1/3}#rC{grid-area:2/1}#rD{grid-area:2/3}#rE{grid-area:3/1}#rS{grid-area:3/3}#rG{grid-area:4/1/5/4;border-top:3px solid var(--wall);background:linear-gradient(90deg,rgba(255,215,90,.06),transparent 70%)}
+#rG .name,#rG .badge{color:var(--g)}
+#rA .name,#rA .badge{color:var(--a)}#rA .door{background:var(--a)}
+#rB .name,#rB .badge{color:var(--b)}#rB .door{background:var(--b)}
+#rC .name,#rC .badge{color:var(--c)}#rC .door{background:var(--c)}
+#rD .name,#rD .badge{color:var(--d)}#rD .door{background:var(--d)}
+#rE .name,#rE .badge{color:var(--e)}#rE .door{background:var(--e)}
+#rS .name,#rS .badge{color:var(--s)}#rS .door{background:var(--s)}
+#rD{background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(229,83,75,.05) 14px 28px)}
+.corridor{grid-area:1/2/4/3;background:var(--corr);cursor:pointer;display:flex;align-items:center;justify-content:center;border:none;color:var(--ink);font:inherit}
+.corridor span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:4px;color:#c6ccd6}
+.corridor:hover{background:#454d5e}
+.panel{margin-top:20px;border:1px solid var(--line);border-radius:10px;background:#12151b;overflow:hidden}
+.phead{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.phead h2{margin:0;font-size:20px}
+.pbody{padding:16px 18px}
+.note{font-size:12.5px;color:var(--mute);background:#181c24;border-left:3px solid var(--mute);padding:10px 12px;border-radius:4px;margin-bottom:14px;line-height:1.5}
+.note.warn{border-color:var(--a)}.note.good{border-color:var(--c)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font:inherit;font-size:12.5px;padding:6px 11px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:500;color:var(--mute);font-size:11px;letter-spacing:.5px;text-transform:uppercase;padding:8px 9px;border-bottom:1px solid var(--line)}
+td{padding:9px;border-bottom:1px solid #1c2028;vertical-align:top}
+td.num,th.num{text-align:right}td.num{font-family:"JetBrains Mono",monospace;white-space:nowrap}
+.store{font-family:"JetBrains Mono",monospace;font-size:11px;padding:2px 7px;border-radius:4px;background:#222833;white-space:nowrap}
+.src{font-size:10.5px;font-family:"JetBrains Mono",monospace;padding:1px 6px;border-radius:3px}
+.src.live{background:rgba(123,196,127,.16);color:var(--c)}.src.cache{background:rgba(242,169,59,.14);color:var(--a)}
+.flag{font-size:11px;color:var(--a)}.dim{color:var(--mute)}.up{color:var(--up)}.down{color:var(--down)}
+a{color:var(--b)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px;background:#151920}
+.card h3{margin:0 0 6px;font-size:15px}
+.card p,.card li{font-size:13px;color:#c3c9d3;line-height:1.5;margin:0}
+.card ul{padding-left:18px;margin:6px 0 0}
+.lvl{font-family:"JetBrains Mono",monospace;font-size:10.5px;padding:2px 6px;border-radius:3px;margin-left:6px}
+.lvl.h{background:rgba(229,83,75,.18);color:#ff8a82}.lvl.m{background:rgba(242,169,59,.18);color:var(--a)}.lvl.l{background:rgba(123,196,127,.15);color:var(--c)}
+.empty{padding:26px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:8px;font-size:13.5px}
+.mini-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.mini-map button{font:inherit;font-size:13px;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:#151920;color:var(--ink);cursor:pointer;text-align:left}
+.mini-map button b{display:block;font-size:15px;margin-bottom:2px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin-top:10px}
+.build{border:1px solid var(--line);border-radius:10px;margin-bottom:14px;overflow:hidden}
+.build .bh{padding:12px 14px;background:#161a22;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.build .bh h3{margin:0;font-size:16px}
+.verdict{font-weight:700;font-size:14px;padding:10px 14px;border-top:1px solid var(--line)}
+.verdict.win{background:rgba(123,196,127,.08);color:var(--c)}.verdict.lose{background:rgba(229,83,75,.08);color:#ff9d96}.verdict.even{background:rgba(242,169,59,.07);color:var(--a)}
+.spark{display:inline-block;vertical-align:middle}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.dot.ok{background:var(--c)}.dot.wait{background:var(--a)}.dot.off{background:#555}
+
+.viewbar{display:flex;gap:6px;align-items:center;margin-bottom:10px}
+.viewbar .hint{margin-left:auto;font-size:11.5px;color:var(--mute)}
+#scene{background:radial-gradient(ellipse at 50% 30%,#1b2029,#0f1115 75%);border:3px solid var(--wall);border-radius:10px;overflow:hidden}
+#scene svg{display:block;width:100%;height:auto}
+#scene .rm{cursor:pointer;outline:none}
+#scene .hl{fill:none;stroke:#fff;stroke-width:2.2;opacity:0;transition:opacity .15s;pointer-events:none}
+#scene .rm:hover .hl,#scene .rm:focus-visible .hl,#scene .rm.active .hl{opacity:.9}
+#scene .rm:hover .floor{fill-opacity:.9}
+#scene .glow{filter:blur(6px);animation:pulseG 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes pulseG{0%,100%{opacity:.25}50%{opacity:.75}}
+@media (prefers-reduced-motion:reduce){#scene .glow{animation:none;opacity:.5}}
+#scene text{font-family:"Space Grotesk",system-ui,sans-serif;pointer-events:none;paint-order:stroke;stroke:#0f1115;stroke-width:5px;stroke-linejoin:round}
+.slegend{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--mute);margin:8px 2px 0}
+.slegend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:baseline}
+@media (max-width:720px){
+ .plan{grid-template-columns:1fr;grid-template-rows:auto}
+ #rA,#rB,#rC,#rD,#rE,#rS,#rG,.corridor{grid-area:auto}
+ .corridor{height:42px}.corridor span{writing-mode:horizontal-tb;transform:none}
+ .room{min-height:118px}.door{display:none}
+ table{font-size:12px}td,th{padding:7px 6px}
+ .hide-m{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Donanım Ofisi</h1><div class="sub">RTX 5070 / 5070 Ti + AMD X3D hazır sistem takibi · Türkiye</div></div>
+  <div class="stamp" id="stamp">Veriler yükleniyor…</div>
+</header>
+
+<div class="viewbar"><button class="chip on" id="vScene">Sahne</button><button class="chip" id="vPlan">Plan</button><span class="hint">Odaya dokun</span></div>
+<div id="scene"></div>
+<div class="slegend" id="slegend"><span><i style="background:#7bc47f"></i>iyi haber / düşüş</span><span><i style="background:#f2a93b"></i>nötr / dikkat</span><span><i style="background:#e5534b"></i>yükseliş / sorun</span><span><i style="background:#5a6272"></i>veri yok</span></div>
+<div class="plan" role="navigation" aria-label="Ofis planı">
+  <button class="room left" id="rA" data-room="A"><span class="badge" id="bA">—</span><div><div class="tag">ODA A</div><div class="name">Vitrin</div></div><div class="desc">Hazır sistemler, güncel fiyatlar, taksitler, düşenler</div><i class="door"></i></button>
+  <button class="corridor" data-room="K" aria-label="Koridor"><span>KORİDOR</span></button>
+  <button class="room right" id="rB" data-room="B"><span class="badge" id="bB">—</span><div><div class="tag">ODA B</div><div class="name">Atölye</div></div><div class="desc">Parça analizi, kronik sorunlar, özelleştirmede daha iyi/ucuz seçenek</div><i class="door"></i></button>
+  <button class="room left" id="rC" data-room="C"><span class="badge" id="bC">—</span><div><div class="tag">ODA C</div><div class="name">Fiyat Defteri</div></div><div class="desc">Haftalık / aylık değişim: ne kadar, nereye</div><i class="door"></i></button>
+  <button class="room right" id="rD" data-room="D"><span class="badge" id="bD">kritik</span><div><div class="tag">ODA D</div><div class="name">Gözetleme Kulesi</div></div><div class="desc">RAM, SSD, GPU, CPU piyasası, yapay zeka etkisi, haftalık rapor</div><i class="door"></i></button>
+  <button class="room left" id="rE" data-room="E"><span class="badge" id="bE">—</span><div><div class="tag">ODA E</div><div class="name">Montaj Masası</div></div><div class="desc">Aynı sistemi parça parça toplarsan kaça gelir, hazır sistemle farkı</div><i class="door"></i></button>
+  <button class="room right" id="rS" data-room="S"><span class="badge" id="bS">—</span><div><div class="tag">ODA F</div><div class="name">Santral</div></div><div class="desc">Ofisin durumu: son taramalar, hangi site ulaşılabilir, görev saatleri</div><i class="door"></i></button>
+  <button class="room" id="rG" data-room="G"><span class="badge" id="bG">—</span><div><div class="tag">ODA G · KARAR SALONU</div><div class="name">Bunu Al</div></div><div class="desc">Tüm odaların verisine bakıp tek karar verir: hangi hazır sistem, ya da parçaları topla. Neden, neye dikkat, şimdi mi bekle mi.</div></button>
+</div>
+<section class="panel" id="panel" aria-live="polite"></section>
+</div>
+
+<script>
+const S={verdict:null,sys:[],parts:[],builds:[],reports:[],notes:[],specs:[],status:null,ready:false,err:null};
+const $=q=>document.querySelector(q), panel=$("#panel");
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tl=n=>(typeof n==="number"&&isFinite(n))?Math.round(n).toLocaleString("tr-TR")+" TL":"—";
+const link=(u,t)=>(typeof u==="string"&&u.startsWith("https://"))?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const day=s=>{if(!s)return"—";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleDateString("tr-TR",{day:"numeric",month:"short"})+" "+d.toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"})};
+const ago=t=>{if(!t)return"";const h=(Date.now()-new Date(t))/36e5;return h<1?"az önce":h<24?Math.round(h)+" sa önce":Math.round(h/24)+" gün önce"};
+const srcTag=(s,t)=>`<span class="src ${t&&(Date.now()-new Date(t))/36e5>36?"cache":"live"}" title="Son canlı okuma">${ago(t)||"canlı"}</span>`;
+let room="K",gF="all",cF="all",stF="all";
+
+function hist(x){return Array.isArray(x.history)?x.history.filter(h=>typeof h.p==="number"&&h.d).sort((a,b)=>a.d<b.d?-1:1):[]}
+function changeOver(x,days){const h=hist(x);if(h.length<2)return null;const last=h[h.length-1];const cut=new Date(new Date(last.d)-days*864e5).toISOString().slice(0,10);
+  let base=null;for(const e of h){if(e.d<=cut)base=e}if(!base)base=h[0];if(base===last)return null;return{abs:last.p-base.p,pct:(last.p-base.p)/base.p*100,from:base.d}}
+function spark(x){const h=hist(x).slice(-30);if(h.length<2)return"";const ps=h.map(e=>e.p),lo=Math.min(...ps),hi=Math.max(...ps),w=90,ht=22;
+  const pts=ps.map((p,i)=>`${(i/(ps.length-1)*w).toFixed(1)},${(hi===lo?ht/2:ht-(p-lo)/(hi-lo)*ht).toFixed(1)}`).join(" ");
+  const col=ps[ps.length-1]>ps[0]?"var(--up)":ps[ps.length-1]<ps[0]?"var(--down)":"var(--mute)";
+  return `<svg class="spark" width="${w}" height="${ht}" viewBox="0 0 ${w} ${ht}"><polyline fill="none" stroke="${col}" stroke-width="1.6" points="${pts}"/></svg>`}
+function chg(c){if(!c)return'<span class="dim">—</span>';const cls=c.abs>0?"up":c.abs<0?"down":"dim";const s=c.abs>0?"+":"";return `<span class="${cls}">${s}${tl(c.abs)} (${s}${c.pct.toFixed(1)}%)</span>`}
+
+function badges(){
+  $("#bA").textContent=S.sys.length+" sistem";
+  const drops=S.sys.filter(x=>{const c=changeOver(x,7);return c&&c.abs<0}).length;
+  $("#bC").textContent=drops?drops+" düşüş":"izleniyor";
+  $("#bB").textContent=S.notes.length+" not";
+  $("#bE").textContent=S.builds.length+" hesap";
+  $("#bG").textContent=S.verdict?"karar hazır":"bekleniyor";
+  const st=S.status;$("#bS").textContent=st&&st.lastCloud?"çalışıyor":"kurulum";
+  const last=S.updated||[st&&st.lastCloud,st&&st.lastLocal].filter(Boolean).sort().pop();
+  updateScene();
+  $("#stamp").innerHTML=last?`Son güncelleme: <b>${day(last)}</b>`:(S.err?"Veri okunamadı":"Veriler yükleniyor…");
+}
+
+function geceBox(){
+  const g=S.gece;if(!g||!g.ok||(Date.now()-new Date(g.at))/36e5>30)return"";
+  const it=(g.items||[]).filter(i=>i.target||i.relevant).slice(0,8);if(!it.length)return"";
+  return `<div class="note good" style="color:var(--ink)"><b>🌙 Gaming Gecesi (incehesap, 22:00–02:00)</b><ul style="margin:6px 0 0 16px">${it.map(i=>`<li>${link(i.url,i.name.split("|")[0].trim())} · <b>${tl(i.price)}</b>${i.normal?` <span class="dim" style="text-decoration:line-through">${tl(i.normal)}</span> %${i.pct}`:""}${i.stock?` · stok ${i.stock}`:""}</li>`).join("")}</ul></div>`;
+}
+function renderA(){
+  const stores=[...new Set(S.sys.map(x=>x.store))].sort();
+  const list=S.sys.filter(x=>{const ti=/5070\s*Ti/i.test(x.gpu||"");
+    if(gF==="5070"&&ti)return false;if(gF==="ti"&&!ti)return false;
+    if(cF!=="all"&&!(x.cpu||"").includes(cF))return false;if(stF!=="all"&&x.store!==stF)return false;return true})
+    .sort((a,b)=>(a.price??1e12)-(b.price??1e12));
+  const chip=(k,v,l,cur)=>`<button class="chip ${cur===v?"on":""}" data-${k}="${esc(v)}">${esc(l)}</button>`;
+  const live=S.sys.filter(x=>x.checkedAt&&(Date.now()-new Date(x.checkedAt))/36e5<36).length;
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--a)">Oda A · Vitrin</h2><span class="dim" style="font-size:12.5px">${list.length} sistem · ucuzdan pahalıya · ${live} canlı</span></div>
+  <div class="pbody">
+   ${geceBox()}<div class="note">Tüm fiyatlar sitelerden doğrudan okunur. Mağaza etiketinin altındaki süre, o fiyatın ne kadar önce okunduğunu gösterir; 36 saatten eskiyse sarı görünür.</div>
+   <div class="filters">${chip("g","all","Tüm GPU",gF)}${chip("g","5070","RTX 5070",gF)}${chip("g","ti","RTX 5070 Ti",gF)}</div>
+   <div class="filters">${chip("c","all","Tüm CPU",cF)}${chip("c","7500X3D","7500X3D",cF)}${chip("c","7800X3D","7800X3D",cF)}${chip("c","9800X3D","9800X3D",cF)}</div>
+   <div class="filters">${chip("s","all","Tüm mağazalar",stF)}${stores.map(s=>chip("s",s,s,stF)).join("")}</div>
+   <div style="overflow-x:auto"><table><thead><tr><th>Mağaza</th><th>Sistem</th><th>İşlemci · GPU</th><th class="hide-m">RAM</th><th class="num">Fiyat</th><th class="hide-m">Taksit</th></tr></thead>
+   <tbody>${list.map(x=>{const w=changeOver(x,7);return `<tr>
+    <td><span class="store">${esc(x.store)}</span><div style="margin-top:4px">${srcTag(x.source,x.checkedAt)}</div></td>
+    <td>${link(x.url,x.name)}${x.flag?`<div class="flag">⚠ ${esc(x.flag)}</div>`:""}</td>
+    <td>${esc(x.cpu)}<div class="dim">${esc(x.gpu)}</div></td>
+    <td class="hide-m">${esc(x.ram)}${/1x16|^16 GB/.test(x.ram||"")?' <span class="flag" title="Tek modül">⚠</span>':""}</td>
+    <td class="num">${tl(x.price)}${x.oldPrice?`<div class="dim" style="text-decoration:line-through;font-size:11px">${tl(x.oldPrice)}</div>`:""}${w?`<div style="font-size:11px">${chg(w)}</div>`:""}</td>
+    <td class="dim hide-m" style="font-size:12px">${esc(x.inst||"")}</td></tr>`}).join("")}</tbody></table></div>
+   <div class="legend"><span>⚠ 16 GB tek modül (X3D'de performans kaybı)</span><span>Üstü çizili: sitenin gösterdiği eski fiyat</span></div>
+  </div>`;
+  panel.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{gF=b.dataset.g;renderA()});
+  panel.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{cF=b.dataset.c;renderA()});
+  panel.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{stF=b.dataset.s;renderA()});
+}
+
+function boardSVG(m){
+  const gc=g=>g>=5?"#b48cf2":"#4fb3d9";const W=360,H=300;let o="";
+  o+=`<rect x="4" y="4" width="${W-8}" height="${H-8}" rx="10" fill="#1b2230" stroke="#3a4150"/>`;
+  o+=`<rect x="70" y="40" width="64" height="64" rx="5" fill="#2a303b" stroke="#8b93a1"/><text x="102" y="76" fill="#e8ebf0" font-size="11" text-anchor="middle">${esc(m.socket||"CPU")}</text>`;
+  const n=(m.dimm&&m.dimm.count)||2;for(let i=0;i<n;i++){const x=170+i*(n>2?20:26);o+=`<rect x="${x}" y="30" width="${n>2?14:18}" height="110" rx="3" fill="#7bc47f" opacity=".85"/>`}
+  o+=`<text x="${170+(n-1)*(n>2?10:13)+8}" y="154" fill="#7bc47f" font-size="10.5" text-anchor="middle">${n} RAM</text>`;
+  (m.m2||[]).forEach((x,i)=>{const y=122+i*26;o+=`<rect x="40" y="${y}" width="110" height="14" rx="3" fill="${gc(x.gen)}" opacity=".9"/><text x="46" y="${y+11}" font-size="9.5" fill="#0f1115">${esc(x.id)} · Gen${x.gen} x${x.lanes}</text>`});
+  (m.pcie||[]).forEach((x,i)=>{const y=186+i*34,w=x.lanes>=16?250:110;o+=`<rect x="40" y="${y}" width="${w}" height="16" rx="3" fill="${gc(x.gen)}" opacity=".55" stroke="${gc(x.gen)}"/><text x="46" y="${y+12}" font-size="9.5" fill="#e8ebf0">${esc(x.id)} · Gen${x.gen}</text>`});
+  for(let i=0;i<(m.sata||0);i++)o+=`<rect x="${300}" y="${190+i*16}" width="38" height="11" rx="2" fill="#f2a93b"/>`;
+  if(m.sata)o+=`<text x="319" y="${190+m.sata*16+10}" font-size="9.5" fill="#f2a93b" text-anchor="middle">${m.sata} SATA</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:360px;display:block;margin:0 auto" font-family="JetBrains Mono,monospace">${o}</svg>`;
+}
+function specsHTML(){
+  const sp=S.specs;if(!sp.length)return"";
+  const mo=sp.filter(x=>x.kind==="mobo"),gp=sp.filter(x=>x.kind==="gpu"),cp=sp.filter(x=>x.kind==="cpu");
+  const maxV=16;
+  return `<h3 style="font-size:14px;margin:4px 0 10px">Parça Laboratuvarı</h3>
+  <div class="grid2" style="margin-bottom:18px">
+  ${mo.map(m=>`<div class="card"><h3>${esc(m.name)} <span class="dim" style="font-weight:400;font-size:12px">· ${esc(m.form||"")} · ${esc(m.chipset||"")}</span></h3>${boardSVG(m)}
+   <ul style="margin-top:10px"><li>${(m.dimm&&m.dimm.count)||"?"} RAM yuvası ${m.dimm?esc(m.dimm.type)+" (en fazla "+esc(m.dimm.max)+")":""}</li>${(m.m2||[]).map(x=>`<li>${esc(x.id)}: PCIe Gen${x.gen} x${x.lanes}${x.note?" · "+esc(x.note):""}</li>`).join("")}<li>${m.sata||0} SATA, ${esc(m.lan||"")}${m.wifi===false?", Wi-Fi yok":""}</li></ul>
+   <p>${esc(m.verdict||"")}</p>${(m.src||[]).map(u=>link(u,"kaynak")).join(" · ")}</div>`).join("")}
+  ${gp.map(g=>{const v=parseInt(g.vram)||0;return `<div class="card"><h3>${esc(g.name)}</h3>
+   <div style="margin:10px 0"><div class="dim" style="font-size:11.5px">VRAM ${esc(g.vram)}</div><div style="background:#252a33;border-radius:4px;height:12px"><div style="width:${Math.round(v/maxV*100)}%;height:12px;border-radius:4px;background:${v>=16?"var(--c)":"var(--a)"}"></div></div></div>
+   <ul><li>Bus: ${esc(g.bus)} · TGP ${esc(g.tgp)}</li><li>Önerilen PSU: ${esc(g.psu)}+</li></ul><p>${esc(g.note||"")}</p></div>`}).join("")}
+  ${cp.map(c=>`<div class="card"><h3>${esc(c.name)}</h3><ul>${(c.rows||[]).map(r=>`<li><b>${esc(r.n)}</b> · ${esc(r.core)} · ${esc(r.cache)}</li>`).join("")}</ul><p>${esc(c.note||"")}</p></div>`).join("")}
+  </div>`;
+}
+function renderB(){
+  const order={h:0,m:1,l:2};
+  const notes=[...S.notes].sort((a,b)=>(order[a.lvl]??3)-(order[b.lvl]??3));
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--b)">Oda B · Atölye</h2><span class="dim" style="font-size:12.5px">parça analizi ve özelleştirme</span></div>
+  <div class="pbody">${specsHTML()}${notes.length?`<div class="grid2">${notes.map(c=>`<div class="card"><h3>${esc(c.title)}<span class="lvl ${esc(c.lvl)}">${c.lvl==="h"?"YÜKSEK":c.lvl==="m"?"ORTA":"BİLGİ"}</span></h3><p>${esc(c.text)}</p>${Array.isArray(c.items)&&c.items.length?`<ul>${c.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:""}${c.updated?`<p class="dim" style="font-size:11px;margin-top:8px">güncellendi ${day(c.updated)}</p>`:""}</div>`).join("")}</div>`:'<div class="empty">Henüz analiz notu yok</div>'}</div>`;
+}
+
+function renderC(){
+  const rows=S.sys.filter(x=>hist(x).length).map(x=>({x,w:changeOver(x,7),m:changeOver(x,30),n:hist(x).length}))
+    .sort((a,b)=>((a.w?.abs??0)-(b.w?.abs??0)));
+  const partRows=S.parts.filter(p=>hist(p).length).map(p=>({p,w:changeOver(p,7),m:changeOver(p,30)})).sort((a,b)=>(b.m?.pct??b.w?.pct??0)-(a.m?.pct??a.w?.pct??0));
+  const maxN=Math.max(0,...rows.map(r=>r.n));
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--c)">Oda C · Fiyat Defteri</h2><span class="dim" style="font-size:12.5px">${maxN} günlük ölçüm</span></div>
+  <div class="pbody">
+   ${maxN<7?`<div class="note">Her gün bir ölçüm alınıyor. Haftalık sütun 7 günden sonra, aylık sütun 30 günden sonra anlamlı hale gelir. O zamana kadar ilk ölçümle karşılaştırılır.</div>`:""}
+   <h3 style="font-size:14px;margin:4px 0 8px">Hazır sistemler</h3>
+   <div style="overflow-x:auto"><table><thead><tr><th>Sistem</th><th class="num">Şimdi</th><th class="num">7 gün</th><th class="num hide-m">30 gün</th><th class="hide-m">Seyir</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td>${esc(r.x.name)} <span class="store">${esc(r.x.store)}</span><div class="dim" style="font-size:11.5px">${esc(r.x.cpu)} · ${esc(r.x.gpu)}</div></td>
+    <td class="num">${tl(r.x.price)}</td><td class="num">${chg(r.w)}</td><td class="num hide-m">${chg(r.m)}</td><td class="hide-m">${spark(r.x)}</td></tr>`).join("")||'<tr><td colspan="5" class="dim">Ölçüm yok</td></tr>'}</tbody></table></div>
+   <h3 style="font-size:14px;margin:20px 0 8px">Parçalar</h3>
+   <div style="overflow-x:auto"><table><thead><tr><th>Parça</th><th class="num">Şimdi</th><th class="num">7 gün</th><th class="num hide-m">30 gün</th><th class="hide-m">Seyir</th></tr></thead>
+   <tbody>${partRows.map(r=>`<tr><td>${esc(r.p.name)} <span class="store">${esc(r.p.store)}</span></td><td class="num">${tl(r.p.price)}</td><td class="num">${chg(r.w)}</td><td class="num hide-m">${chg(r.m)}</td><td class="hide-m">${spark(r.p)}</td></tr>`).join("")||'<tr><td colspan="5" class="dim">Ölçüm yok</td></tr>'}</tbody></table></div>
+  </div>`;
+}
+
+function renderD(){
+  const reps=[...S.reports].sort((a,b)=>(b.date||"")>(a.date||"")?1:-1);
+  const arrow=v=>v==="up"?'<span class="up">▲ yükseliş</span>':v==="down"?'<span class="down">▼ düşüş</span>':'<span class="dim">● yatay</span>';
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--d)">Oda D · Gözetleme Kulesi</h2><span class="dim" style="font-size:12.5px">${reps.length} rapor</span></div>
+  <div class="pbody">${reps.length?reps.map((r,i)=>`<div class="card" style="margin-bottom:12px${i?";opacity:.85":""}">
+    <h3>${esc(r.title)} <span class="dim" style="font-weight:400;font-size:12px">· ${esc(r.date)}</span></h3>
+    ${r.trend?`<div class="filters" style="margin:8px 0">${Object.entries(r.trend).map(([k,v])=>`<span class="chip" style="cursor:default">${esc(k)}: ${arrow(v)}</span>`).join("")}</div>`:""}
+    <ul>${(r.items||[]).map(it=>`<li><b>${esc(it.h)}</b> ${esc(it.t)}${it.src?` · ${link(it.src,"kaynak")}`:""}</li>`).join("")}</ul>
+    ${r.verdict?`<div class="note warn" style="margin:12px 0 0"><b>Ne yapmalı:</b> ${esc(r.verdict)}</div>`:""}</div>`).join(""):'<div class="empty">İlk rapor bekleniyor</div>'}</div>`;
+}
+
+function renderE(){
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--e)">Oda E · Montaj Masası</h2><span class="dim" style="font-size:12.5px">parça parça topla, hazırla karşılaştır</span></div>
+  <div class="pbody"><div class="note">Her hesapta parçalar birbiriyle uyumlu seçilir (soket, RAM tipi, PSU gücü, kasa boyu). Toplam, canlı fiyatı okunabilen en ucuz mağazadan hesaplanır ve en yakın hazır sistemle karşılaştırılır. Montaj ve Windows dahil değil.</div>
+  ${S.builds.length?S.builds.map(b=>{const d=typeof b.oemPrice==="number"&&typeof b.total==="number"?b.oemPrice-b.total:null;
+    const cls=d==null?"even":d>3000?"win":d<-3000?"lose":"even";
+    const msg=d==null?"Karşılaştırma için hazır sistem fiyatı yok":d>0?`Manuel toplarsan ${tl(d)} kâr edersin`:d<0?`Hazır sistem ${tl(-d)} daha ucuz, manuel toplamak zarar`:"Fark yok";
+    return `<div class="build"><div class="bh"><h3>${esc(b.title)}</h3><span class="dim" style="font-size:12px">${day(b.checkedAt)}</span></div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Parça</th><th>Model</th><th class="hide-m">Mağaza</th><th class="num">Fiyat</th></tr></thead><tbody>
+    ${(b.parts||[]).map(p=>`<tr><td class="dim">${esc(p.cat)}</td><td>${esc(p.name)}${p.note?`<div class="flag">${esc(p.note)}</div>`:""}</td><td class="hide-m"><span class="store">${esc(p.store||"")}</span></td><td class="num">${tl(p.price)}</td></tr>`).join("")}
+    <tr><td></td><td><b>Manuel toplam</b></td><td class="hide-m"></td><td class="num"><b>${tl(b.total)}</b></td></tr>
+    <tr><td></td><td>Karşılaştırılan hazır sistem: ${link(b.oemUrl,b.oemName||"—")} <span class="store">${esc(b.oemStore||"")}</span></td><td class="hide-m"></td><td class="num">${tl(b.oemPrice)}</td></tr>
+    </tbody></table></div>
+    <div class="verdict ${cls}">${msg}</div>${b.note?`<div class="pbody" style="padding-top:10px;font-size:12.5px;color:#c3c9d3">${esc(b.note)}</div>`:""}</div>`}).join(""):'<div class="empty">Henüz hesap yok</div>'}</div>`;
+}
+
+function renderS(){
+  const st=S.status||{};const sites=Array.isArray(st.sites)?st.sites:[];const log=Array.isArray(st.log)?st.log.slice(-12).reverse():[];
+  const dot=v=>v==="ok"?"ok":v==="local"?"wait":"off";
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--s)">Oda F · Santral</h2><span class="dim" style="font-size:12.5px">ofisin çalışma durumu</span></div>
+  <div class="pbody"><div class="grid2">
+   <div class="card"><h3>Görevler</h3><ul>${(st.jobs||[]).map(j=>`<li><b>${esc(j.name)}</b>: ${esc(j.when)}<div class="dim">${esc(j.what)}</div></li>`).join("")||"<li>Tanımlı görev yok</li>"}</ul></div>
+   <div class="card"><h3>Son çalışmalar</h3><p>Bulut taraması: <b>${day(st.lastCloud)}</b></p><p>Bilgisayar taraması: <b>${day(st.lastLocal)}</b></p></div>
+  </div>
+  <h3 style="font-size:14px;margin:18px 0 8px">Siteler</h3>
+  <table><thead><tr><th>Site</th><th>Durum</th><th class="hide-m">Açıklama</th></tr></thead><tbody>
+  ${sites.map(s=>`<tr><td>${esc(s.name)}</td><td><span class="dot ${dot(s.state)}"></span>${s.state==="ok"?"buluttan canlı":s.state==="local"?"bilgisayardan":"ulaşılamıyor"}</td><td class="dim hide-m">${esc(s.note||"")}</td></tr>`).join("")}</tbody></table>
+  ${log.length?`<h3 style="font-size:14px;margin:18px 0 8px">Günlük</h3><table><tbody>${log.map(l=>`<tr><td class="dim" style="white-space:nowrap">${day(l.at)}</td><td>${esc(l.msg)}</td></tr>`).join("")}</tbody></table>`:""}
+  </div>`;
+}
+
+function renderG(){
+  const v=S.verdict;
+  if(!v){panel.innerHTML=`<div class="phead"><h2 style="color:var(--g)">Oda G · Bunu Al</h2></div><div class="pbody"><div class="empty">Karar henüz yazılmadı</div></div>`;return}
+  const box=(o,label,col)=>o?`<div class="card" style="border-color:${col}"><div class="tag" style="color:${col}">${esc(label)}</div>
+    <h3 style="font-size:19px;margin:6px 0 2px">${link(o.url,o.name)}</h3><div class="dim" style="font-size:12.5px;margin-bottom:8px"><span class="store">${esc(o.store||"")}</span> ${esc(o.spec||"")}</div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:600;margin-bottom:8px">${tl(o.price)}</div>
+    <ul>${(o.why||[]).map(w=>`<li>${esc(w)}</li>`).join("")}</ul>${o.check?`<div class="note warn" style="margin:10px 0 0"><b>Almadan önce:</b> ${esc(o.check)}</div>`:""}</div>`:"";
+  const m=v.manual||{};
+  panel.innerHTML=`<div class="phead"><h2 style="color:var(--g)">Oda G · Bunu Al</h2><span class="dim" style="font-size:12.5px">karar ${day(v.updated)} · güven: ${esc(v.confidence||"—")}</span></div>
+  <div class="pbody">
+   <div class="note ${v.timing==="al"?"good":"warn"}" style="font-size:14px;color:var(--ink)"><b>${v.timing==="al"?"Şimdi al":v.timing==="bekle"?"Bekle":"Takipte kal"}:</b> ${esc(v.headline||"")}</div>
+   <div class="grid2">${box(v.pick,"1. TERCİH","var(--g)")}${box(v.alt,"BÜTÇE DAR İSE","var(--a)")}</div>
+   <div class="card" style="margin-top:12px"><h3>Hazır mı, parça parça mı?</h3><p><b style="color:${m.decision==="manuel"?"var(--c)":"var(--g)"}">${m.decision==="manuel"?"Parçaları topla":"Hazır sistem al"}</b> · ${esc(m.why||"")}</p></div>
+   ${Array.isArray(v.avoid)&&v.avoid.length?`<div class="card" style="margin-top:12px"><h3>Bunlardan uzak dur</h3><ul>${v.avoid.map(a=>`<li><b>${esc(a.name)}</b>: ${esc(a.why)}</li>`).join("")}</ul></div>`:""}
+   ${Array.isArray(v.caveats)&&v.caveats.length?`<div class="legend" style="display:block;margin-top:12px">${v.caveats.map(c=>`<div>• ${esc(c)}</div>`).join("")}</div>`:""}
+   <div class="legend" style="margin-top:12px"><span>Bu bir öneri, satın alma kararı senin. Fiyatları almadan önce sitede kontrol et.</span></div>
+  </div>`;
+}
+function renderK(){
+  const cheap=[...S.sys].filter(x=>x.source==="canli"&&x.price).sort((a,b)=>a.price-b.price)[0];
+  const rep=[...S.reports].sort((a,b)=>(b.date||"")>(a.date||"")?1:-1)[0];
+  const best=S.builds.map(b=>({b,d:(b.oemPrice??0)-(b.total??0)})).sort((a,b)=>b.d-a.d)[0];
+  panel.innerHTML=`<div class="phead"><h2>Koridor</h2><span class="dim" style="font-size:12.5px">özet</span></div>
+  <div class="pbody"><div class="mini-map">
+   <button data-go="G" style="grid-column:1/-1;border-color:var(--g)"><b style="color:var(--g)">G · Bunu Al</b><span class="dim">${S.verdict&&S.verdict.pick?`${esc(S.verdict.pick.name)} · ${tl(S.verdict.pick.price)}`:"Karar bekleniyor"}</span></button>
+   <button data-go="A"><b style="color:var(--a)">A · Vitrin</b><span class="dim">${cheap?`En ucuz canlı: ${esc(cheap.name)} · ${tl(cheap.price)}`:S.sys.length+" sistem"}</span></button>
+   <button data-go="B"><b style="color:var(--b)">B · Atölye</b><span class="dim">${S.notes.length} analiz notu</span></button>
+   <button data-go="C"><b style="color:var(--c)">C · Fiyat Defteri</b><span class="dim">Haftalık ve aylık değişim</span></button>
+   <button data-go="D"><b style="color:var(--d)">D · Gözetleme Kulesi</b><span class="dim">${rep?esc(rep.title):"Rapor bekleniyor"}</span></button>
+   <button data-go="E"><b style="color:var(--e)">E · Montaj Masası</b><span class="dim">${best?(best.d>0?`En iyi: manuel ${tl(best.d)} kâr`:`Şu an hazır sistem daha ucuz`):"Hesap yok"}</span></button>
+   <button data-go="S"><b style="color:var(--s)">F · Santral</b><span class="dim">Görevler ve site durumu</span></button>
+  </div>${S.err?`<div class="note warn" style="margin-top:14px">Veri dosyası okunamadı. İnternet bağlantını kontrol et; sorun sürerse GitHub Actions sayfasındaki son çalışmaya bak.</div>`:""}</div>`;
+  panel.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+}
+
+const R={G:renderG,A:renderA,B:renderB,C:renderC,D:renderD,E:renderE,S:renderS,K:renderK};
+function go(r){room=R[r]?r:"K";document.querySelectorAll(".room,.rm").forEach(el=>el.classList.toggle("active",el.dataset.room===room));
+  try{if(location.hash!=="#oda-"+room)history.replaceState(null,"","#oda-"+room)}catch(e){}R[room]()}
+function rerender(){badges();R[room]()}
+
+/* ---------- izometrik sahne ---------- */
+const SC={ox:530,oy:96,u:34,v:17,h:30};
+const P=(x,y,z=0)=>[SC.ox+(x-y)*SC.u,SC.oy+(x+y)*SC.v-z*SC.h];
+const pts=a=>a.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ");
+function shade(hex,f){const n=parseInt(hex.slice(1),16);return "#"+[(n>>16)&255,(n>>8)&255,n&255].map(c=>Math.max(0,Math.min(255,Math.round(c*f))).toString(16).padStart(2,"0")).join("")}
+const poly=(a,fill,ex="")=>`<polygon points="${pts(a)}" fill="${fill}" ${ex}/>`;
+function box(x,y,z,w,d,hh,col,cls=""){
+  const left=[P(x,y+d,z),P(x+w,y+d,z),P(x+w,y+d,z+hh),P(x,y+d,z+hh)];
+  const right=[P(x+w,y,z),P(x+w,y+d,z),P(x+w,y+d,z+hh),P(x+w,y,z+hh)];
+  const top=[P(x,y,z+hh),P(x+w,y,z+hh),P(x+w,y+d,z+hh),P(x,y+d,z+hh)];
+  return `<g class="${cls}">${poly(left,shade(col,.62))}${poly(right,shade(col,.45))}${poly(top,col)}</g>`}
+function glow(x,y,z,key,rx=30,ry=16){const c=P(x,y,z);return `<ellipse class="glow G-${key}" cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" rx="${rx}" ry="${ry}" fill="#5a6272"/>`}
+const RC={A:"#f2a93b",B:"#4fb3d9",C:"#7bc47f",D:"#e5534b",E:"#b48cf2",S:"#9aa3b2",G:"#ffd75a"};
+const WALL="#2a303b";
+const LABELS=[];
+function mkRoom(key,x0,y0,w,d,title,objs){
+  const col=RC[key];
+  const floor=[P(x0,y0),P(x0+w,y0),P(x0+w,y0+d),P(x0,y0+d)];
+  LABELS.push({key,title,at:P(x0+w/2+.5,y0+d/2+.5,0)});
+  return `<g class="rm" data-room="${key}" tabindex="0" role="button" aria-label="${title}">`
+   +poly(floor,shade(col,.24),`class="floor" fill-opacity=".75" stroke="${shade(col,.6)}" stroke-width="1"`)
+   +box(x0,y0,0,w,.18,.8,WALL)+box(x0,y0,0,.18,d,.8,WALL)
+   +objs
+   +`<polygon class="hl" points="${pts(floor)}"/></g>`}
+function sceneSVG(){
+  let s=`<svg viewBox="0 56 860 500" role="img" aria-label="Donanım Ofisi izometrik planı">`;
+  // zemin ve koridor
+  const slab=[P(-.4,-.4,0),P(9.4,-.4,0),P(9.4,15.4,0),P(-.4,15.4,0)];
+  s+=poly(slab,"#161a21",'stroke="#2a303b" stroke-width="3"');
+  s+=`<g class="rm" data-room="K" tabindex="0" role="button" aria-label="Koridor">`+poly([P(4,0),P(5,0),P(5,12),P(4,12)],"#3a4150",'class="floor" fill-opacity=".9"')+poly([P(4,0),P(5,0),P(5,12),P(4,12)],"none",'class="hl" stroke="#fff"')+`</g>`;
+  // A Vitrin
+  s+=mkRoom("A",0,0,4,4,"A · Vitrin",
+    box(.5,.45,0,3,.55,1,"#3b4252")
+    +[.8,1.8,2.8].map((x,i)=>box(x,.5,1,.7,.6,.9,"#222833")+box(x+.15,1.12,1.0,.4,.14,.24,"#7bc47f","L-A")).join("")
+    +box(1.4,2.2,0,1.2,1.2,.55,"#4a3a1a")+box(1.7,2.5,.55,.6,.6,.6,"#f2a93b")+glow(1.4,1.1,1.1,"A",36,14));
+  // B Atölye
+  s+=mkRoom("B",5,0,4,4,"B · Atölye",
+    box(5.6,.7,0,3,1.2,.8,"#2d3a44")+box(6,.9,.8,1,.8,1.1,"#1d2630")
+    +box(7.4,1,.8,.85,.5,.15,"#4fb3d9")+box(7.25,1.5,.8,.3,.3,.1,"#e8ebf0")+box(8.35,.9,.8,.3,.3,.3,"#7bc47f","L-B")
+    +box(6.4,2.8,0,.6,.6,.5,"#3a4a58")+glow(8.5,1.05,1.2,"B",24,12));
+  // C Fiyat Defteri
+  s+=mkRoom("C",0,4,4,4,"C · Fiyat Defteri",
+    [.8,1.3,1.0,1.7,1.4].map((hh,i)=>box(.6+i*.62,4.7,0,.42,.42,hh,"#7bc47f","L-C")).join("")
+    +box(.6,6.6,0,2.2,.9,.7,"#2f3a2f")+glow(2.2,4.9,1.4,"C",46,16));
+  // D Gözetleme Kulesi
+  s+=mkRoom("D",5,4,4,4,"D · Gözetleme Kulesi",
+    box(5.6,4.6,0,1,1,2.2,"#3a2a2a")+box(5.3,4.3,2.2,1.6,1.6,.2,"#5a3a3a")+box(5.9,4.9,2.4,.4,.4,.5,"#e5534b","L-D")
+    +box(5.5,7.2,0,3,.22,.9,"#2a1a1a")+glow(6.1,5.1,2.8,"D",44,20));
+  // E Montaj Masası
+  s+=mkRoom("E",0,8,4,4,"E · Montaj Masası",
+    box(.6,9.2,0,2.6,1.6,.8,"#33283f")
+    +box(.8,9.4,.8,.7,.5,.25,"#4fb3d9")+box(1.7,9.4,.8,.4,.4,.35,"#222833")+box(2.2,9.5,.8,.5,.5,.12,"#e8ebf0")
+    +box(3.0,9.1,.8,.4,.4,.5,"#b48cf2","L-E")+glow(3.2,9.3,1.4,"E",24,12));
+  // F Santral
+  s+=mkRoom("S",5,8,4,4,"F · Santral",
+    box(8.2,8.6,0,.5,3,2.4,"#2c313a")
+    +[["Fc",0],["Fl",1],["Fs",2],["Fd",3]].map(([k,i])=>box(8.7,8.95+i*.65,1+(i%2)*.55,.17,.35,.3,"#5a6272","L-"+k)).join("")
+    +box(5.8,9,0,.9,.9,1.6,"#1e242c")+box(5.8,10.2,0,.9,.9,1.2,"#1e242c"));
+  // G Karar Salonu
+  s+=mkRoom("G",0,12,9,3,"G · Bunu Al",
+    box(1,13,0,5,1,.7,"#4a4020")+box(1.3,13.3,.7,.5,.4,.3,"#e8ebf0")+box(2.3,13.3,.7,.5,.4,.3,"#4fb3d9")
+    +box(7,13,0,1.2,1.2,.9,"#55482a")+box(7.35,13.35,.9,.5,.5,.9,"#ffd75a","L-G")+glow(7.6,13.6,1.9,"G",44,20));
+  // etiketler (en üst katman)
+  const SHORT={A:"A · Vitrin",B:"B · Atölye",C:"C · Defter",D:"D · Kule",E:"E · Masa",S:"F · Santral",G:"G · Bunu Al"};
+  LABELS.forEach(l=>{
+    s+=`<text x="${l.at[0].toFixed(0)}" y="${(l.at[1]+2).toFixed(0)}" text-anchor="middle" font-size="27" font-weight="700" fill="${RC[l.key]}">${SHORT[l.key]}</text>`
+     +`<text id="sb${l.key}" x="${l.at[0].toFixed(0)}" y="${(l.at[1]+26).toFixed(0)}" text-anchor="middle" font-size="18" fill="#c3c9d3"></text>`});
+  const kc=P(4.5,6,0);
+  s+=`<text x="${(kc[0]).toFixed(0)}" y="${(kc[1]+5).toFixed(0)}" text-anchor="middle" font-size="12" letter-spacing="3" fill="#8b93a1">KORİDOR</text>`;
+  return s+`</svg>`}
+const COL={ok:"#7bc47f",warn:"#f2a93b",bad:"#e5534b",none:"#5a6272"};
+function setLamp(k,c){
+  document.querySelectorAll(".L-"+k).forEach(g=>{const f=[.62,.45,1];g.querySelectorAll("polygon").forEach((p,i)=>p.setAttribute("fill",shade(c,f[i]||1)))});
+  document.querySelectorAll(".G-"+k).forEach(e=>e.setAttribute("fill",c))}
+function updateScene(){
+  const hrs=s=>s?(Date.now()-new Date(s))/36e5:1e9;
+  const ch=S.sys.map(x=>changeOver(x,7)).filter(Boolean);
+  const drops=ch.filter(c=>c.abs<0).length;
+  setLamp("A",drops?COL.ok:(S.sys.length?COL.warn:COL.none));
+  const avg=ch.length?ch.reduce((a,c)=>a+c.pct,0)/ch.length:0;
+  setLamp("C",!ch.length?COL.none:avg<-.5?COL.ok:avg>.5?COL.bad:COL.warn);
+  setLamp("B",S.notes.length?(S.notes.some(n=>n.lvl==="h")?COL.warn:COL.ok):COL.none);
+  const rep=[...S.reports].sort((a,b)=>(b.date||"")>(a.date||"")?1:-1)[0];
+  const tv=rep&&rep.trend?Object.values(rep.trend):[];
+  setLamp("D",!tv.length?COL.none:tv.includes("up")?COL.bad:tv.includes("down")?COL.ok:COL.warn);
+  const diffs=S.builds.filter(b=>typeof b.oemPrice==="number"&&typeof b.total==="number").map(b=>b.oemPrice-b.total);
+  setLamp("E",!diffs.length?COL.none:Math.max(...diffs)>3000?COL.ok:COL.warn);
+  const t=S.verdict&&S.verdict.timing;
+  setLamp("G",t==="al"?COL.ok:t==="bekle"?COL.bad:t==="takip"?COL.warn:COL.none);
+  const st=S.status||{};
+  setLamp("Fc",!st.lastCloud?COL.none:hrs(st.lastCloud)<30?COL.ok:COL.bad);
+  setLamp("Fl",!st.lastLocal?COL.none:hrs(st.lastLocal)<36?COL.ok:COL.warn);
+  setLamp("Fs",!Array.isArray(st.sites)||!st.sites.length?COL.none:st.sites.some(x=>x.state==="blocked")?COL.warn:COL.ok);
+  setLamp("Fd",S.err?COL.bad:S.ready?COL.ok:COL.warn);
+  [["A","bA"],["B","bB"],["C","bC"],["D","bD"],["E","bE"],["S","bS"],["G","bG"]].forEach(([k,id])=>{const e=document.getElementById("sb"+k),b=document.getElementById(id);if(e&&b)e.textContent=b.textContent});
+}
+function buildScene(){
+  const el=document.getElementById("scene");el.innerHTML=sceneSVG();
+  el.querySelectorAll("[data-room]").forEach(g=>g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go(g.dataset.room)}}));
+  const setView=v=>{const sc=v!=="plan";
+    el.style.display=sc?"":"none";document.getElementById("slegend").style.display=sc?"":"none";
+    document.querySelector(".plan").style.display=sc?"none":"";
+    document.getElementById("vScene").classList.toggle("on",sc);document.getElementById("vPlan").classList.toggle("on",!sc);
+    try{localStorage.setItem("ofisView",v)}catch(e){}};
+  document.getElementById("vScene").onclick=()=>setView("scene");
+  document.getElementById("vPlan").onclick=()=>setView("plan");
+  let v="scene";try{v=localStorage.getItem("ofisView")||"scene"}catch(e){}
+  setView(v==="plan"?"plan":"scene");
+  updateScene();
+}
+
+buildScene();
+document.querySelectorAll("[data-room]").forEach(el=>el.addEventListener("click",()=>go(el.dataset.room)));
+window.addEventListener("hashchange",()=>{const m=location.hash.match(/^#oda-([A-EGKS])$/);go(m?m[1]:"K")});
+{const m=location.hash.match(/^#oda-([A-EKS])$/);go(m?m[1]:"K")}
+
+// Veri: GitHub Actions'ın ürettiği data/state.json (yapay zekâ yok, 5 dakikada bir yenilenir)
+async function load(){
+  try{
+    const r=await fetch("data/state.json?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    Object.assign(S,{sys:d.sys||[],parts:d.parts||[],builds:d.builds||[],reports:d.reports||[],notes:d.notes||[],specs:d.specs||[],verdict:d.verdict||null,status:d.status||null,gece:d.gece||null,updated:d.updated,ready:true,err:null});
+  }catch(e){S.err=true}
+  rerender();
+}
+load();setInterval(load,5*60*1000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+name: Ofis taraması
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"          # 2 saatte bir (UTC)
+    - cron: "7 19,20,21,22 * * 5"   # Cuma 22:07–01:07 TR · Gaming Gecesi
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/pc.json"          # bilgisayar taraması geldi
+      - "site/**"
+      - "collector/**"
+      - "data/notes.json"
+      - "data/specs.json"
+      - ".github/workflows/**"
+  workflow_dispatch:
+    inputs:
+      gece:
+        description: "Gaming Gecesi sayfası da okunsun"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ofis
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --omit=optional --no-audit --no-fund
+      - name: Bulut taraması
+        if: github.event_name != 'push' || !contains(github.event.head_commit.message, 'bilgisayar taraması')
+        run: node collector/run.js cloud ${{ (github.event.schedule == '7 19,20,21,22 * * 5' || inputs.gece) && '--gece' || '' }}
+      - name: Birleştir, karar ver, bildir
+        run: node collector/build.js
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Veriyi kaydet
+        run: |
+          git config user.name "ofis-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: Siteyi hazırla
+        run: |
+          mkdir -p _site/data
+          cp -r site/. _site/
+          cp data/state.json _site/data/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  yayinla:
+    needs: tara
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

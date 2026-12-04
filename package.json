@@ -1,0 +1,15 @@
+{
+  "name": "donanim-ofisi",
+  "private": true,
+  "type": "module",
+  "description": "Hazır sistem ve parça fiyat takibi (RTX 5070/5070 Ti + AMD X3D). Yapay zekâ kullanmadan çalışır.",
+  "scripts": {
+    "bulut": "node collector/run.js cloud && node collector/build.js",
+    "pc": "node collector/run.js pc",
+    "build": "node collector/build.js",
+    "test": "node test/parsers.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "cheerio": "^1.0.0" },
+  "optionalDependencies": { "playwright-core": "^1.49.0" }
+}
