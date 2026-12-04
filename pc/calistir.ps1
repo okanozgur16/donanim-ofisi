@@ -17,6 +17,8 @@ try {
   # İnternet gelene kadar bekle (bilgisayar yeni açıldıysa)
   for ($i = 0; $i -lt 18; $i++) { try { Invoke-WebRequest "https://github.com" -Method Head -TimeoutSec 5 -UseBasicParsing | Out-Null; break } catch { Start-Sleep 10 } }
   Set-Location $Dir
+  git config core.autocrlf false
+  git rebase --quit 2>$null
   git fetch -q origin
   git reset -q --hard origin/main
   $lockHash = (Get-FileHash package-lock.json).Hash

@@ -85,16 +85,25 @@ writeJSON(file, out);
 log("yazıldı:", file);
 
 // ---- bilgisayar: sonucu GitHub'a gönder (bilgisayardaki git oturumuyla; token gerekmez) ----
+// Bilgisayardaki klasör GitHub'ın aynası: en güncel hale getir, sadece data/raw/pc.json'u yaz, gönder.
 if (runner === "pc" && !process.env.GONDERME) {
   const { execFileSync } = await import("node:child_process");
   const git = (...a) => execFileSync("git", ["-C", ROOT, ...a], { stdio: "pipe" }).toString().trim();
-  try {
-    git("add", `data/${file}`);
-    git("-c", "user.name=ofis-pc", "-c", "user.email=ofis-pc@users.noreply.github.com", "commit", "-q", "-m", `bilgisayar taraması ${out.at.slice(0, 16)}`);
-    for (let i = 0; i < 3; i++) {
-      try { git("pull", "-q", "--rebase", "origin", "main"); git("push", "-q", "origin", "HEAD:main"); log("GitHub'a gönderildi"); process.exit(0); }
-      catch (e) { log("gönderim denemesi", i + 1, String(e.stderr || e.message).slice(0, 200)); await sleep(4000); }
-    }
-  } catch (e) { log("git hatası:", String(e.stderr || e.message).slice(0, 300)); }
+  const target = path.join(ROOT, "data", file);
+  const content = fs.readFileSync(target);
+  for (let i = 0; i < 4; i++) {
+    try {
+      try { git("rebase", "--quit"); } catch {}
+      git("fetch", "-q", "origin", "main");
+      git("reset", "-q", "--hard", "origin/main");
+      fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.writeFileSync(target, content);
+      git("add", `data/${file}`);
+      git("-c", "user.name=ofis-pc", "-c", "user.email=ofis-pc@users.noreply.github.com", "commit", "-q", "-m", `bilgisayar taraması ${out.at.slice(0, 16)}`);
+      git("push", "-q", "origin", "HEAD:main");
+      log("GitHub'a gönderildi");
+      process.exit(0);
+    } catch (e) { log("gönderim denemesi", i + 1, String(e.stderr || e.message).slice(0, 300)); await sleep(5000); }
+  }
   process.exit(1);
 }
