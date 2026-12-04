@@ -25,7 +25,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -54,7 +54,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -83,7 +83,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -111,7 +111,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -140,7 +140,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -169,7 +169,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -200,7 +200,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -229,7 +229,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -258,7 +258,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -289,7 +289,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -320,7 +320,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -349,7 +349,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -380,7 +380,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -409,7 +409,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -439,7 +439,7 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -473,8 +473,692 @@
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "checkedBy": "cloud",
+   "missing": false
+  },
+  "ih-genesis-ultra": {
+   "id": "ih-genesis-ultra",
+   "store": "incehesap",
+   "name": "Genesis Ultra",
+   "url": "https://www.incehesap.com/genesis-ultra-oem-paket-fiyati-80903/",
+   "price": 139999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "MSI",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 15.862 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 139999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-eclipse-v2": {
+   "id": "ih-eclipse-v2",
+   "store": "incehesap",
+   "name": "Eclipse v2",
+   "url": "https://www.incehesap.com/eclipse-v2-oem-paket-fiyati-95255/",
+   "price": 144999,
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 16.429 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 144999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-shengo": {
+   "id": "ih-shengo",
+   "store": "incehesap",
+   "name": "Shengo",
+   "url": "https://www.incehesap.com/shengo-oem-paket-fiyati-81937/",
+   "price": 112999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 12.803 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 112999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-spatha": {
+   "id": "ih-spatha",
+   "store": "incehesap",
+   "name": "Spatha",
+   "url": "https://www.incehesap.com/spatha-oem-paket-fiyati-60385/",
+   "price": 125999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "ASUS",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 14.276 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 125999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-majesty-bronz": {
+   "id": "ih-majesty-bronz",
+   "store": "incehesap",
+   "name": "Majesty Bronz",
+   "url": "https://www.incehesap.com/majesty-bronz-oem-paket-fiyati-43300/",
+   "price": 120999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "MSI",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 13.709 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 120999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-i-ndirim-kaplani-v3": {
+   "id": "ih-i-ndirim-kaplani-v3",
+   "store": "incehesap",
+   "name": "İndirim Kaplanı V3",
+   "url": "https://www.incehesap.com/indirim-kaplani-v3-oem-paket-fiyati-47971/",
+   "price": 150999,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ramType": "DDR5",
+   "ram": "32 GB (2x16) DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 17.108 TL",
+   "flags": [],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 150999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-catalyst-x": {
+   "id": "ih-catalyst-x",
+   "store": "incehesap",
+   "name": "Catalyst X",
+   "url": "https://www.incehesap.com/catalyst-x-oem-paket-fiyati-95236/",
+   "price": 116999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 13.256 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 116999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-phantom-thunder": {
+   "id": "ih-phantom-thunder",
+   "store": "incehesap",
+   "name": "Phantom Thunder",
+   "url": "https://www.incehesap.com/phantom-thunder-oem-paket-fiyati-76127/",
+   "price": 127999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "ASUS",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 14.502 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 127999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-flow-bronze": {
+   "id": "ih-flow-bronze",
+   "store": "incehesap",
+   "name": "Flow Bronze",
+   "url": "https://www.incehesap.com/flow-bronze-oem-paket-fiyati-50390/",
+   "price": 146999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "MSI",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ramType": "DDR5",
+   "ram": "32 GB (2x16) DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 16.655 TL",
+   "flags": [],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 146999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-yahel-row-v2": {
+   "id": "ih-yahel-row-v2",
+   "store": "incehesap",
+   "name": "Yahel ROW V2",
+   "url": "https://www.incehesap.com/yahel-row-v2-oem-paket-fiyati-83478/",
+   "price": 148999,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "MSI",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ramType": "DDR5",
+   "ram": "32 GB (2x16) DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 16.882 TL",
+   "flags": [],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 148999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-quinn-5070-ti": {
+   "id": "ih-quinn-5070-ti",
+   "store": "incehesap",
+   "name": "Quinn 5070 Ti",
+   "url": "https://www.incehesap.com/quinn-5070-ti-oem-paket-fiyati-42679/",
+   "price": 185999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "MSI",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ramType": "DDR5",
+   "ram": "32 GB (2x16) DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 21.074 TL",
+   "flags": [],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 185999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-notorious": {
+   "id": "ih-notorious",
+   "store": "incehesap",
+   "name": "Notorious",
+   "url": "https://www.incehesap.com/notorious-oem-paket-fiyati-62721/",
+   "price": 116999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 13.256 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 116999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-fayelle": {
+   "id": "ih-fayelle",
+   "store": "incehesap",
+   "name": "Fayelle",
+   "url": "https://www.incehesap.com/fayelle-oem-paket-fiyati-43358/",
+   "price": 130999,
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "MSI",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ramType": "DDR5",
+   "ram": "32 GB (2x16) DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 14.842 TL",
+   "flags": [],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 130999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-wind-force-5070": {
+   "id": "ih-wind-force-5070",
+   "store": "incehesap",
+   "name": "Wind Force 5070",
+   "url": "https://www.incehesap.com/wind-force-5070-oem-paket-fiyati-38568/",
+   "price": 118999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "ASUS",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "512 GB",
+   "inst": "12 Ay × 13.483 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 118999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-nihilstein-creator": {
+   "id": "ih-nihilstein-creator",
+   "store": "incehesap",
+   "name": "Nihilstein Creator",
+   "url": "https://www.incehesap.com/nihilstein-creator-oem-paket-fiyati-56511/",
+   "price": 155999,
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "MSI",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 17.675 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 155999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-shadow-strike-agk": {
+   "id": "ih-shadow-strike-agk",
+   "store": "incehesap",
+   "name": "Shadow Strike - AGK",
+   "url": "https://www.incehesap.com/shadow-strike-oem-paket-fiyati-76109/",
+   "price": 186999,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "GIGABYTE",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 21.187 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 186999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-tubiq": {
+   "id": "ih-tubiq",
+   "store": "incehesap",
+   "name": "Tubiq",
+   "url": "https://www.incehesap.com/tubiq-oem-paket-fiyati-80914/",
+   "price": 122999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 13.936 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 122999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-i-nferno-gold": {
+   "id": "ih-i-nferno-gold",
+   "store": "incehesap",
+   "name": "İnferno Gold",
+   "url": "https://www.incehesap.com/inferno-gold-oem-paket-fiyati-95249/",
+   "price": 164999,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 18.695 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 164999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-horizon-elite": {
+   "id": "ih-horizon-elite",
+   "store": "incehesap",
+   "name": "Horizon Elite",
+   "url": "https://www.incehesap.com/horizon-elite-oem-paket-fiyati-95252/",
+   "price": 156999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 17.788 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 156999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-synergy-pro": {
+   "id": "ih-synergy-pro",
+   "store": "incehesap",
+   "name": "Synergy Pro",
+   "url": "https://www.incehesap.com/synergy-pro-oem-paket-fiyati-95234/",
+   "price": 107999,
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "GAINWARD",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 12.236 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 107999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-hyper-blaze": {
+   "id": "ih-hyper-blaze",
+   "store": "incehesap",
+   "name": "Hyper Blaze",
+   "url": "https://www.incehesap.com/hyper-blaze-oem-paket-fiyati-76077/",
+   "price": 173999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "GIGABYTE",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 19.714 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 173999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "ih-helios-platinum": {
+   "id": "ih-helios-platinum",
+   "store": "incehesap",
+   "name": "Helios Platinum",
+   "url": "https://www.incehesap.com/helios-platinum-oem-paket-fiyati-48972/",
+   "price": 184999,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070 Ti",
+   "gpuBrand": "MSI",
+   "ramGB": 16,
+   "ramType": "DDR5",
+   "ram": "16 GB DDR5",
+   "ssd": "1 TB",
+   "inst": "12 Ay × 20.961 TL",
+   "flags": [
+    "Tek 16 GB RAM"
+   ],
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 184999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "mm-xperion-acheron-amd-ryzen-7-7800x3d-rgb-lcu-360-asus-b850-wi": {
+   "id": "mm-xperion-acheron-amd-ryzen-7-7800x3d-rgb-lcu-360-asus-b850-wi",
+   "store": "MediaMarkt",
+   "name": "XPERION Acheron AMD Ryzen 7 7800X3D RGB LCU(360) Asus B850 WiFi Asus Dual RTX5070 12G 32 GB DDR5 Ram 1TB M2 SSD 850W FDOS Gaming Masaüstü Bilgisayar",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_xperion-acheron-amd-ryzen-7-7800x3d-rgb-lcu360-asus-b850-wifi-asus-dual-rtx5070-12g-32-gb-ddr5-ram-1tb-m2-ssd-850w-fdos-gaming-masaustu-bilgisayar-1253701.html",
+   "price": 156999,
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "gpuBrand": "ASUS",
+   "ramGB": 32,
+   "ramType": "DDR5",
+   "ram": "32 GB DDR5",
+   "ssd": "1 TB",
+   "mobo": "B850",
+   "psu": "850W",
+   "cooler": "LCU(360)",
+   "flags": [],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 156999
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
+   "missing": false
+  },
+  "mm-msi-mpg-infinite-z3-x3d-9nvrr7-848eu-rtx5070ti-16gb-ventus-3": {
+   "id": "mm-msi-mpg-infinite-z3-x3d-9nvrr7-848eu-rtx5070ti-16gb-ventus-3",
+   "store": "MediaMarkt",
+   "name": "MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_msi-mpg-infinite-z3-x3d-9nvrr7-848eu-rtx5070ti-16gb-ventus-3x-oc-gaming-amd-ryzen-7-g9800x3d-32-gb-ram-1-tb-ssd-windows-11-home-masaustu-bilgisayar-181680591.html",
+   "price": 239259,
+   "cpu": "Ryzen 7 9800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ramGB": 32,
+   "ram": "32 GB",
+   "ssd": "1 TB",
+   "flags": [],
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 239259
+    }
+   ],
+   "firstSeen": "2026-12-04T08:33:52.900Z",
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "checkedBy": "pc",
    "missing": false
   }
  },
@@ -494,7 +1178,7 @@
      "p": 21399
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cpu-7800x3d-mantis-7800x3d": {
@@ -512,7 +1196,7 @@
      "p": 85999.01
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cpu-9800x3d-amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-sok": {
@@ -530,7 +1214,7 @@
      "p": 29199
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-sok": {
@@ -548,7 +1232,7 @@
      "p": 15299
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-gaming-7500x3d": {
@@ -566,7 +1250,7 @@
      "p": 77999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-maxima-7500x3d": {
@@ -584,7 +1268,7 @@
      "p": 84498.99
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-gpu-5070-msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dls": {
@@ -602,7 +1286,7 @@
      "p": 70999.01
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-gpu-5070-msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dls": {
@@ -620,7 +1304,7 @@
      "p": 71999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-": {
@@ -638,7 +1322,7 @@
      "p": 97899
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-": {
@@ -656,7 +1340,7 @@
      "p": 99999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-a": {
@@ -674,7 +1358,7 @@
      "p": 6199
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-ma": {
@@ -692,7 +1376,7 @@
      "p": 6999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-ana": {
@@ -710,7 +1394,7 @@
      "p": 7799
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ram-2x16-corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd": {
@@ -728,7 +1412,7 @@
      "p": 34999.01
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ram-2x16-klevv-urbane-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-am": {
@@ -746,7 +1430,7 @@
      "p": 39999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ram-2x16-klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-": {
@@ -764,7 +1448,7 @@
      "p": 41999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ssd-1tb-lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-26": {
@@ -782,7 +1466,7 @@
      "p": 8181
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ssd-1tb-kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2": {
@@ -800,7 +1484,7 @@
      "p": 8999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-ssd-1tb-klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-480": {
@@ -818,7 +1502,7 @@
      "p": 8999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-psu-gold-endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3": {
@@ -836,7 +1520,7 @@
      "p": 4999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-psu-gold-msi-mag-a750gn-pcie5-750w-80-gold-120mm-fanli-guc-kaynagi": {
@@ -854,7 +1538,7 @@
      "p": 5299
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-psu-gold-enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-at": {
@@ -872,7 +1556,7 @@
      "p": 5699
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cooler-thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-": {
@@ -890,7 +1574,7 @@
      "p": 1199
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cooler-thermalright-assassin-x-120-refined-se-tl-c12c-120mm-4-x-6mm": {
@@ -908,7 +1592,7 @@
      "p": 1199
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-cooler-thermalright-assassin-x-120-refined-se-white-tl-c12cw-120mm-": {
@@ -926,7 +1610,7 @@
      "p": 1199
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-case-bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-": {
@@ -944,7 +1628,7 @@
      "p": 2299
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-case-msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-3-2-m": {
@@ -962,7 +1646,7 @@
      "p": 2999
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
    "missing": false
   },
   "ggt-case-msi-mag-forge-m100r-white-argb-mesh-temperli-cam-usb-3-2-mid": {
@@ -980,42 +1664,425 @@
      "p": 3799
     }
    ],
-   "seenAt": "2026-12-04T08:33:54.492Z",
+   "seenAt": "2026-12-04T08:38:26.160Z",
+   "missing": false
+  },
+  "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming": {
+   "id": "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming",
+   "key": "gpu-5070",
+   "cat": "Ekran kartı",
+   "name": "GAINWARD GeForce RTX5070 PYTHON III 12GB GDDR7 192Bit Gaming (Oyuncu) Ekran Kartı",
+   "store": "incehesap",
+   "price": 65999,
+   "url": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 65999
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-gpu-5070-gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ne75070s19k": {
+   "id": "ih-gpu-5070-gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ne75070s19k",
+   "key": "gpu-5070",
+   "cat": "Ekran kartı",
+   "name": "GAINWARD RTX5070 PYTHON III OC 12GB GDDR7 192Bit (NE75070S19K9-GB2050T) Ekran Kartı",
+   "store": "incehesap",
+   "price": 66999,
+   "url": "https://www.incehesap.com/gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ekran-karti-fiyati-87183/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 66999
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-": {
+   "id": "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-",
+   "key": "ssd-1tb",
+   "cat": "SSD",
+   "name": "Kingston NV3 SNV3S/1000G 1TB 6000/4000MB/s Gen 4x4 NVMe SSD Disk",
+   "store": "incehesap",
+   "price": 8999,
+   "url": "https://www.incehesap.com/kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-disk-fiyati-74238/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 8999
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-gpu-5070ti-asus-tuf-gaming-geforce-rtx-5070-ti-16gb-tuf-rtx5070ti-o16g-": {
+   "id": "ih-gpu-5070ti-asus-tuf-gaming-geforce-rtx-5070-ti-16gb-tuf-rtx5070ti-o16g-",
+   "key": "gpu-5070ti",
+   "cat": "Ekran kartı",
+   "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
+   "store": "incehesap",
+   "price": 122169,
+   "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 122169
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cpu-9800x3d-amd-ryzen-7-9800x3d-4-70ghz-8-cekirdek-96mb-onbellek-soket-a": {
+   "id": "ih-cpu-9800x3d-amd-ryzen-7-9800x3d-4-70ghz-8-cekirdek-96mb-onbellek-soket-a",
+   "key": "cpu-9800x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 7 9800X3D 4.70GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
+   "store": "incehesap",
+   "price": 24699,
+   "url": "https://www.incehesap.com/amd-ryzen-7-9800x3d-4-70ghz-soket-am5-tray-islemci-fiyati-76603/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 24699
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cpu-9800x3d-msi-mpg-infinite-z3-x3d-9nvrr7-848eu-ryzen-7-9800x3d-32gb-1t": {
+   "id": "ih-cpu-9800x3d-msi-mpg-infinite-z3-x3d-9nvrr7-848eu-ryzen-7-9800x3d-32gb-1t",
+   "key": "cpu-9800x3d",
+   "cat": "İşlemci",
+   "name": "MSI MPG INFINITE Z3 X3D 9NVRR7-848EU RYZEN 7 9800X3D 32GB 1TB SSD RTX5070 TI 16GB WINDOWS 11 GAMING DESKTOP PC",
+   "store": "incehesap",
+   "price": 219199,
+   "url": "https://www.incehesap.com/msi-mpg-infinite-z3-x3d-9nvrr7-848eu-ryzen-7-9800x3d-32gb-1tb-ssd-rtx5070-ti-16gb-windows-11-gaming-desktop-pc-fiyati-93118/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 219199
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cpu-7500x3d-amd-ryzen-5-7500x3d-4-0ghz-6-cekirdek-96mb-onbellek-soket-am": {
+   "id": "ih-cpu-7500x3d-amd-ryzen-5-7500x3d-4-0ghz-6-cekirdek-96mb-onbellek-soket-am",
+   "key": "cpu-7500x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 5 7500X3D 4.0GHz 6 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
+   "store": "incehesap",
+   "price": 14359,
+   "url": "https://www.incehesap.com/amd-ryzen-5-7500x3d-4-0ghz-6-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-85601/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 14359
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-mobo-am5-msi-pro-b650m-b-ddr5-amd-b650-am5-soket-ddr5-6800-oc-mhz-mat": {
+   "id": "ih-mobo-am5-msi-pro-b650m-b-ddr5-amd-b650-am5-soket-ddr5-6800-oc-mhz-mat",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "MSI PRO B650M-B DDR5 AMD B650 AM5 Soket DDR5 6800+(OC)MHz mATX Anakart",
+   "store": "incehesap",
+   "price": 4799,
+   "url": "https://www.incehesap.com/msi-pro-b650m-b-ddr5-am5-soket-ddr5-6800-ocmhz-matx-anakart-fiyati-71220/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 4799
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-mobo-am5-gigabyte-b650m-s2h-amd-soket-am5-ddr5-6400-oc-mhz-matx-gamin": {
+   "id": "ih-mobo-am5-gigabyte-b650m-s2h-amd-soket-am5-ddr5-6400-oc-mhz-matx-gamin",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "Gigabyte B650M S2H AMD Soket AM5 DDR5 6400(OC)MHz mATX Gaming (Oyuncu) Anakart",
+   "store": "incehesap",
+   "price": 4899,
+   "url": "https://www.incehesap.com/gigabyte-b650m-s2h-amd-soket-am5-ddr5-6400ocmhz-matx-gaming-anakart-fiyati-66147/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 4899
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-mobo-am5-colorful-battle-ax-b650m-t-v14-ddr5-7200mhz-matx-gaming-oyun": {
+   "id": "ih-mobo-am5-colorful-battle-ax-b650m-t-v14-ddr5-7200mhz-matx-gaming-oyun",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "COLORFUL BATTLE-AX B650M-T V14 DDR5 7200MHz mATX Gaming (Oyuncu) Anakart ",
+   "store": "incehesap",
+   "price": 4899,
+   "url": "https://www.incehesap.com/colorful-battle-ax-b650m-t-v14-ddr5-7200mhz-matx-gaming-anakart-fiyati-92513/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 4899
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-ram-2x16-lexar-thor-rgb-2nd-gen-32gb-2x16gb-ddr5-7200mhz-cl38-siyah-d": {
+   "id": "ih-ram-2x16-lexar-thor-rgb-2nd-gen-32gb-2x16gb-ddr5-7200mhz-cl38-siyah-d",
+   "key": "ram-2x16",
+   "cat": "RAM",
+   "name": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5 7200MHz CL38 Siyah Dual Kit RAM (LD5U16G72C38BV-RGD)",
+   "store": "incehesap",
+   "price": 40189,
+   "url": "https://www.incehesap.com/lexar-thor-rgb-2nd-gen-32gb-2x16gb-ddr5-7200mhz-cl38-siyah-dual-kit-ram-ld5u16g72c38bv-rgd-fiyati-95110/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 40189
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-psu-gold-msi-mag-a750gn-pcie5-750w-80-gold-power-supply": {
+   "id": "ih-psu-gold-msi-mag-a750gn-pcie5-750w-80-gold-power-supply",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "MSI MAG A750GN PCIE5 750W 80+ Gold Power Supply",
+   "store": "incehesap",
+   "price": 4679,
+   "url": "https://www.incehesap.com/msi-mag-a750gn-pcie5-750w-80-gold-power-supply-fiyati-79051/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 4679
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-psu-gold-gigabyte-gp-p750gm-750w-80-plus-gold-full-moduler-power-supp": {
+   "id": "ih-psu-gold-gigabyte-gp-p750gm-750w-80-plus-gold-full-moduler-power-supp",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "Gigabyte GP-P750GM 750W 80 Plus Gold Full Modüler Power Supply",
+   "store": "incehesap",
+   "price": 5299,
+   "url": "https://www.incehesap.com/gigabyte-gp-p750gm-750w-80-plus-gold-full-moduler-power-supply-fiyati-50178/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 5299
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-psu-gold-msi-mag-a750gl-pcie5-750w-80-gold-full-moduler-power-supply": {
+   "id": "ih-psu-gold-msi-mag-a750gl-pcie5-750w-80-gold-full-moduler-power-supply",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "MSI MAG A750GL PCIE5 750W 80+ Gold Full Modüler Power Supply",
+   "store": "incehesap",
+   "price": 5699,
+   "url": "https://www.incehesap.com/msi-mag-a750gl-pcie5-750w-80-gold-full-moduler-power-supply-fiyati-64236/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 5699
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-case-antec-nx416l-argb-2x160mm-1x120mm-fanli-mesh-atx-type-c-beya": {
+   "id": "ih-case-antec-nx416l-argb-2x160mm-1x120mm-fanli-mesh-atx-type-c-beya",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "ANTEC NX416L ARGB 2x160mm + 1x120mm Fanlı Mesh ATX Type-C Beyaz Gaming Kasa",
+   "store": "incehesap",
+   "price": 1999,
+   "url": "https://www.incehesap.com/antec-nx416l-argb-2x160mm-1x120mm-fanli-mesh-atx-type-c-beyaz-gaming-kasa-fiyati-93653/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1999
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-case-frisby-fc-2750b-350w-usb-3-0-matx-kasa": {
+   "id": "ih-case-frisby-fc-2750b-350w-usb-3-0-matx-kasa",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "Frisby FC-2750B 350W USB 3.0 mATX Kasa",
+   "store": "incehesap",
+   "price": 1999,
+   "url": "https://www.incehesap.com/frisby-fc-2750b-350w-usb-3-0-matx-kasa-fiyati-89373/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1999
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-case-msi-mag-forge-m100a-akrilik-mesh-4x120mm-auto-rgb-fan-usb-3-": {
+   "id": "ih-case-msi-mag-forge-m100a-akrilik-mesh-4x120mm-auto-rgb-fan-usb-3-",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "MSI MAG Forge M100A Akrilik Mesh 4x120mm Auto RGB Fan USB 3.2 Micro-ATX Tower Gaming (Oyuncu) Kasa",
+   "store": "incehesap",
+   "price": 2299,
+   "url": "https://www.incehesap.com/msi-mag-forge-m100a-akrilik-mesh-4x120mm-auto-rgb-fan-usb-3-2-micro-atx-tower-gaming-kasa-fiyati-56798/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2299
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cooler-gamepower-nebula-rgb-cpu-hava-sogutucusu-amd-am5-am4-uyumlu": {
+   "id": "ih-cooler-gamepower-nebula-rgb-cpu-hava-sogutucusu-amd-am5-am4-uyumlu",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "GamePower Nebula RGB CPU Hava Soğutucusu AMD AM5 / AM4 Uyumlu",
+   "store": "incehesap",
+   "price": 549,
+   "url": "https://www.incehesap.com/gamepower-nebula-rgb-cpu-hava-sogutucusu-amd-am5-am4-uyumlu-fiyati-67468/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 549
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cooler-segotep-k6-se-siyah-120mm-hava-sogutucu-intel": {
+   "id": "ih-cooler-segotep-k6-se-siyah-120mm-hava-sogutucu-intel",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "SEGOTEP K6 SE Siyah 120mm Hava Soğutucu (INTEL)",
+   "store": "incehesap",
+   "price": 1039,
+   "url": "https://www.incehesap.com/segotep-k6-se-siyah-120mm-hava-sogutucu-intel-fiyati-83003/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1039
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
+   "missing": false
+  },
+  "ih-cooler-xpg-maestro-plus-42sa-argb-am5-lga1851-1700-uyumlu-cpu-hava-": {
+   "id": "ih-cooler-xpg-maestro-plus-42sa-argb-am5-lga1851-1700-uyumlu-cpu-hava-",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "XPG Maestro Plus 42SA ARGB AM5/LGA1851/1700 Uyumlu CPU Hava Soğutucusu (MAESTROPLUS42SA-BKCWW)",
+   "store": "incehesap",
+   "price": 1929,
+   "url": "https://www.incehesap.com/xpg-maestro-plus-120mm-argb-am5-lga1851-1700-uyumlu-cpu-hava-sogutucusu-fiyati-87879/",
+   "inStock": true,
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1929
+    }
+   ],
+   "seenAt": "2026-12-04T08:33:52.900Z",
    "missing": false
   }
  },
  "applied": {
-  "ggt": "2026-12-04T08:33:54.492Z",
-  "gg": "2026-12-04T08:33:54.492Z"
+  "ggt": "2026-12-04T08:38:26.160Z",
+  "gg": "2026-12-04T08:38:26.160Z",
+  "ih": "2026-12-04T08:33:52.900Z",
+  "mm": "2026-12-04T08:33:52.900Z"
  },
  "siteStatus": {
   "ggt": {
    "key": "ggt",
    "name": "Gaming.gen.tr",
    "state": "ok",
-   "lastOk": "2026-12-04T08:33:54.492Z",
-   "note": "Son canlı okuma 12-04 08:33 UTC, buluttan: 15 sistem, 31 parça"
+   "lastOk": "2026-12-04T08:38:26.160Z",
+   "note": "Son canlı okuma 12-04 08:38 UTC, buluttan: 15 sistem, 31 parça"
   },
   "gg": {
    "key": "gg",
    "name": "Game Garaj",
    "state": "ok",
-   "lastOk": "2026-12-04T08:33:54.492Z",
-   "note": "Son canlı okuma 12-04 08:33 UTC, buluttan: 6 sistem"
+   "lastOk": "2026-12-04T08:38:26.160Z",
+   "note": "Son canlı okuma 12-04 08:38 UTC, buluttan: 6 sistem"
   },
   "ih": {
    "key": "ih",
    "name": "incehesap",
-   "state": "blocked",
-   "lastOk": null,
-   "note": "Henüz okunamadı · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+   "state": "local",
+   "lastOk": "2026-12-04T08:33:52.900Z",
+   "note": "Son canlı okuma 12-04 08:33 UTC, bilgisayardan: 22 sistem, 26 parça · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
   },
   "mm": {
    "key": "mm",
    "name": "MediaMarkt",
+   "state": "local",
+   "lastOk": "2026-12-04T08:33:52.900Z",
+   "note": "Son canlı okuma 12-04 08:33 UTC, bilgisayardan: 2 sistem · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+  },
+  "it": {
+   "key": "it",
+   "name": "itopya",
    "state": "blocked",
    "lastOk": null,
-   "note": "Henüz okunamadı · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+   "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
+  },
+  "sn": {
+   "key": "sn",
+   "name": "Sinerji",
+   "state": "blocked",
+   "lastOk": null,
+   "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
+  },
+  "vt": {
+   "key": "vt",
+   "name": "Vatan",
+   "state": "blocked",
+   "lastOk": null,
+   "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
   }
  },
  "market": {
@@ -1034,7 +2101,7 @@
   "gpu-5070": [
    {
     "d": "2026-12-04",
-    "p": 70999.01
+    "p": 65999
    }
   ],
   "gpu-5070ti": [
@@ -1052,37 +2119,37 @@
   "cpu-9800x3d": [
    {
     "d": "2026-12-04",
-    "p": 29199
+    "p": 24699
    }
   ],
   "cpu-7500x3d": [
    {
     "d": "2026-12-04",
-    "p": 15299
+    "p": 14359
    }
   ],
   "mobo-am5": [
    {
     "d": "2026-12-04",
-    "p": 6199
+    "p": 4799
    }
   ],
   "psu-gold": [
    {
     "d": "2026-12-04",
-    "p": 4999
+    "p": 4679
    }
   ],
   "cooler": [
    {
     "d": "2026-12-04",
-    "p": 1199
+    "p": 549
    }
   ],
   "case": [
    {
     "d": "2026-12-04",
-    "p": 2299
+    "p": 1999
    }
   ]
  },
@@ -1090,6 +2157,10 @@
   {
    "at": "2026-12-04T08:34:49.376Z",
    "msg": "Gaming.gen.tr buluttan: 15 sistem, 31 parça · Game Garaj buluttan: 6 sistem · 1 düşüş, 4 zam"
+  },
+  {
+   "at": "2026-12-04T08:39:21.434Z",
+   "msg": "Gaming.gen.tr buluttan: 15 sistem, 31 parça · Game Garaj buluttan: 6 sistem · 2 düşüş, 4 zam · incehesap bilgisayardan: 22 sistem, 26 parça · 22 yeni · MediaMarkt bilgisayardan: 2 sistem · 2 yeni"
   }
  ],
  "sent": {},

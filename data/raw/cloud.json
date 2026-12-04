@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T08:33:54.492Z",
+ "at": "2026-12-04T08:38:26.160Z",
  "runner": "cloud",
  "sites": {
   "ggt": {
@@ -612,7 +612,7 @@
     }
    ],
    "note": "15 sistem, 31 parça",
-   "ms": 45377
+   "ms": 46246
   },
   "gg": {
    "ok": true,
@@ -760,7 +760,7 @@
    ],
    "parts": [],
    "note": "6 sistem",
-   "ms": 5933
+   "ms": 6679
   },
   "ih": {
    "ok": false,
@@ -768,7 +768,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 128
+   "ms": 203
   },
   "mm": {
    "ok": false,
@@ -776,7 +776,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 1594
+   "ms": 1884
   }
  }
 }
