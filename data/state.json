@@ -1,0 +1,1438 @@
+{
+ "updated": "2026-12-04T08:34:49.376Z",
+ "sys": [
+  {
+   "id": "ggt-ultima-dual5070",
+   "store": "Gaming.gen.tr",
+   "name": "ULTIMA-DUAL5070",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 169999.01,
+   "oldPrice": 197987.06,
+   "url": "https://www.gaming.gen.tr/urun/750588/ultima-dual5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 169999.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-blade-5070",
+   "store": "Gaming.gen.tr",
+   "name": "BLADE-5070",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 158999,
+   "oldPrice": 194988.06,
+   "url": "https://www.gaming.gen.tr/urun/650949/blade-5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 158999
+    }
+   ]
+  },
+  {
+   "id": "ggt-blade-5070ti",
+   "store": "Gaming.gen.tr",
+   "name": "BLADE-5070TI",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 183999,
+   "oldPrice": 211792.04,
+   "url": "https://www.gaming.gen.tr/urun/662447/blade-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 183999
+    }
+   ]
+  },
+  {
+   "id": "ggt-carnage-ventus5070ti",
+   "store": "Gaming.gen.tr",
+   "name": "CARNAGE-VENTUS5070TI",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "MSI PRO B850-S",
+   "price": 234999,
+   "url": "https://www.gaming.gen.tr/urun/739374/carnage-ventus5070ti-amd-ryzen-7-7800x3d-tray-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi-2/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 234999
+    }
+   ]
+  },
+  {
+   "id": "ggt-elite-5070",
+   "store": "Gaming.gen.tr",
+   "name": "ELITE-5070",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 155399.01,
+   "oldPrice": 187292.05,
+   "url": "https://www.gaming.gen.tr/urun/682738/elite-5070-amd-ryzen-7-7800x3d-asus-prime-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 155399.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-elite-5070ti",
+   "store": "Gaming.gen.tr",
+   "name": "ELITE-5070TI",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 183998.99,
+   "oldPrice": 201792.03,
+   "url": "https://www.gaming.gen.tr/urun/687785/elite-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 183998.99
+    }
+   ]
+  },
+  {
+   "id": "ggt-elite-7500x3d",
+   "store": "Gaming.gen.tr",
+   "name": "ELITE-7500X3D",
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB (1x16) DDR5",
+   "ramGB": 16,
+   "ramMods": "1x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B650M-R",
+   "price": 113998.99,
+   "oldPrice": 131592.04,
+   "url": "https://www.gaming.gen.tr/urun/822716/elite-7500x3d-amd-ryzen-5-7500x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 113998.99
+    }
+   ]
+  },
+  {
+   "id": "ggt-elite-7700x3d",
+   "store": "Gaming.gen.tr",
+   "name": "ELITE-7700X3D",
+   "cpu": "Ryzen 7 7700X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 149399.01,
+   "oldPrice": 164591.04,
+   "url": "https://www.gaming.gen.tr/urun/958656/elite-7700x3d-amd-ryzen-7-7700x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 149399.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-elite-dual5070",
+   "store": "Gaming.gen.tr",
+   "name": "ELITE-DUAL5070",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B850M-K",
+   "price": 156999,
+   "oldPrice": 186791.04,
+   "url": "https://www.gaming.gen.tr/urun/837632/elite-dual5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 156999
+    }
+   ]
+  },
+  {
+   "id": "ggt-gaming-5070",
+   "store": "Gaming.gen.tr",
+   "name": "GAMING-5070",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB (1x16) DDR5",
+   "ramGB": 16,
+   "ramMods": "1x16",
+   "ssd": "500 GB",
+   "mobo": "ASUS PRIME B650M-R",
+   "price": 116998.99,
+   "oldPrice": 135092.04,
+   "url": "https://www.gaming.gen.tr/urun/710299/gaming-5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 116998.99
+    }
+   ]
+  },
+  {
+   "id": "ggt-gaming-7700x3d",
+   "store": "Gaming.gen.tr",
+   "name": "GAMING-7700X3D",
+   "cpu": "Ryzen 7 7700X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB (1x16) DDR5",
+   "ramGB": 16,
+   "ramMods": "1x16",
+   "ssd": "500 GB",
+   "mobo": "ASUS PRIME B650M-R",
+   "price": 117998.99,
+   "oldPrice": 134892.04,
+   "url": "https://www.gaming.gen.tr/urun/958664/gaming-7700x3d-amd-ryzen-7-7700x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 117998.99
+    }
+   ]
+  },
+  {
+   "id": "ggt-gaming-9850x3d",
+   "store": "Gaming.gen.tr",
+   "name": "GAMING-9850X3D",
+   "cpu": "Ryzen 7 9850X3D",
+   "gpu": "RTX 5070",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS TUF GAMING X870-PLUS WIFI",
+   "price": 185899,
+   "oldPrice": 206590.03,
+   "url": "https://www.gaming.gen.tr/urun/942570/gaming-9850x3d-amd-ryzen-7-9850x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 185899
+    }
+   ]
+  },
+  {
+   "id": "ggt-nova-7500x3d",
+   "store": "Gaming.gen.tr",
+   "name": "NOVA-7500X3D",
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB (1x16) DDR5",
+   "ramGB": 16,
+   "ramMods": "1x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS PRIME B650M-R",
+   "price": 111998.98,
+   "oldPrice": 130292.04,
+   "url": "https://www.gaming.gen.tr/urun/876785/nova-7500x3d-amd-ryzen-5-7500x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 111998.98
+    }
+   ]
+  },
+  {
+   "id": "ggt-ultima-5070ti",
+   "store": "Gaming.gen.tr",
+   "name": "ULTIMA-5070TI",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "32 GB (2x16) DDR5",
+   "ramGB": 32,
+   "ramMods": "2x16",
+   "ssd": "1 TB",
+   "mobo": "ASUS TUF GAMING B850-E WIFI",
+   "price": 207599,
+   "oldPrice": 231892.04,
+   "url": "https://www.gaming.gen.tr/urun/856769/ultima-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 207599
+    }
+   ]
+  },
+  {
+   "id": "ggt-ultima-5800x3d",
+   "store": "Gaming.gen.tr",
+   "name": "ULTIMA-5800X3D",
+   "cpu": "Ryzen 5800X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB (2x8) DDR4",
+   "ramGB": 16,
+   "ramMods": "2x8",
+   "ssd": "1 TB",
+   "price": 111999,
+   "oldPrice": 131791.05,
+   "url": "https://www.gaming.gen.tr/urun/942714/ultima-5800x3d-amd-ryzen-7-5800x3d-10th-anniversary-edition-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 111999
+    }
+   ]
+  },
+  {
+   "id": "gg-karsilastir",
+   "store": "Game Garaj",
+   "name": "Karşılaştır",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "16 GB (1x16) DDR5",
+   "ramGB": 16,
+   "ramMods": "1x16",
+   "ssd": "1TB M.2 SSD",
+   "mobo": "Biostar B850",
+   "psu": "850W 80+ Bronze",
+   "cooler": "Cooler Master MasterLiquid Nex Digital 360 ARGB",
+   "price": 154085.42,
+   "url": "https://www.gamegaraj.com/oem-paketler/november-7a-rtx5070ti/",
+   "source": "canli",
+   "checkedAt": "2026-12-04T08:33:54.492Z",
+   "checkedBy": "cloud",
+   "flag": "Tek 16 GB RAM · PSU Bronze · PSU markası yazmıyor",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 154085.42
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "ggt-cpu-7800x3d-amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-sok",
+   "key": "cpu-7800x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci",
+   "store": "Gaming.gen.tr",
+   "price": 21399,
+   "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 21399
+    }
+   ]
+  },
+  {
+   "id": "ggt-cpu-7800x3d-mantis-7800x3d",
+   "key": "cpu-7800x3d",
+   "cat": "İşlemci",
+   "name": "MANTIS-7800X3D",
+   "store": "Gaming.gen.tr",
+   "price": 85999.01,
+   "url": "https://www.gaming.gen.tr/urun/944734/mantis-7800x3d-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5060-evo-oc-8gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 85999.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-cpu-9800x3d-amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-sok",
+   "key": "cpu-9800x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 7 9800X3D Tray 5.2GHz 8 Çekirdek 96MB Önbellek Soket AM5 4nm İşlemci",
+   "store": "Gaming.gen.tr",
+   "price": 29199,
+   "url": "https://www.gaming.gen.tr/urun/578427/amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-soket-am5-4nm-islemci/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 29199
+    }
+   ]
+  },
+  {
+   "id": "ggt-cpu-7500x3d-amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-sok",
+   "key": "cpu-7500x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 5 7500X3D Tray 4.5GHz 96MB Önbellek 6 Çekirdek Soket AM5 5nm İşlemci",
+   "store": "Gaming.gen.tr",
+   "price": 15299,
+   "url": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 15299
+    }
+   ]
+  },
+  {
+   "id": "ggt-cpu-7500x3d-gaming-7500x3d",
+   "key": "cpu-7500x3d",
+   "cat": "İşlemci",
+   "name": "GAMING-7500X3D",
+   "store": "Gaming.gen.tr",
+   "price": 77999,
+   "url": "https://www.gaming.gen.tr/urun/822704/gaming-7500x3d-amd-ryzen-5-7500x3d-tray-asus-dual-geforce-rtx-5060-evo-oc-8gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 77999
+    }
+   ]
+  },
+  {
+   "id": "ggt-cpu-7500x3d-maxima-7500x3d",
+   "key": "cpu-7500x3d",
+   "cat": "İşlemci",
+   "name": "MAXIMA-7500X3D",
+   "store": "Gaming.gen.tr",
+   "price": 84498.99,
+   "url": "https://www.gaming.gen.tr/urun/822957/maxima-7500x3d-amd-ryzen-5-7500x3d-tray-msi-geforce-rtx-5060-8g-shadow-2x-oc-max-8gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 84498.99
+    }
+   ]
+  },
+  {
+   "id": "ggt-gpu-5070-msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dls",
+   "key": "gpu-5070",
+   "cat": "Ekran kartı",
+   "name": "MSI GeForce RTX 5070 12G VENTUS 2X OC 12GB GDDR7 192 Bit DLSS 4 Ekran Kartı",
+   "store": "Gaming.gen.tr",
+   "price": 70999.01,
+   "url": "https://www.gaming.gen.tr/urun/569377/msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 70999.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-gpu-5070-msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dls",
+   "key": "gpu-5070",
+   "cat": "Ekran kartı",
+   "name": "MSI GeForce RTX 5070 12G SHADOW 2X OC 12GB GDDR7 192 Bit DLSS 4 Ekran Kartı",
+   "store": "Gaming.gen.tr",
+   "price": 71999,
+   "url": "https://www.gaming.gen.tr/urun/569411/msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 71999
+    }
+   ]
+  },
+  {
+   "id": "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-",
+   "key": "gpu-5070ti",
+   "cat": "Ekran kartı",
+   "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+   "store": "Gaming.gen.tr",
+   "price": 97899,
+   "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 97899
+    }
+   ]
+  },
+  {
+   "id": "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-",
+   "key": "gpu-5070ti",
+   "cat": "Ekran kartı",
+   "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+   "store": "Gaming.gen.tr",
+   "price": 99999,
+   "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 99999
+    }
+   ]
+  },
+  {
+   "id": "ggt-mobo-am5-asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-a",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "ASUS Prime B650M-R 7200MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+   "store": "Gaming.gen.tr",
+   "price": 6199,
+   "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 6199
+    }
+   ]
+  },
+  {
+   "id": "ggt-mobo-am5-asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-ma",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "ASUS Prime B650M-K 6400MHz (OC) DDR5 Soket AM5 M.2 HDMI VGA mATX Anakart",
+   "store": "Gaming.gen.tr",
+   "price": 6999,
+   "url": "https://www.gaming.gen.tr/urun/332468/asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-matx-anakart/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 6999
+    }
+   ]
+  },
+  {
+   "id": "ggt-mobo-am5-asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-ana",
+   "key": "mobo-am5",
+   "cat": "Anakart",
+   "name": "ASUS EX-B650M-V7 8000MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+   "store": "Gaming.gen.tr",
+   "price": 7799,
+   "url": "https://www.gaming.gen.tr/urun/351335/asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 7799
+    }
+   ]
+  },
+  {
+   "id": "ggt-ram-2x16-corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd",
+   "key": "ram-2x16",
+   "cat": "RAM",
+   "name": "Corsair Vengeance 32GB (2x16GB) 6000MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CMK32GX5M2B6000Z38)",
+   "store": "Gaming.gen.tr",
+   "price": 34999.01,
+   "url": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 34999.01
+    }
+   ]
+  },
+  {
+   "id": "ggt-ram-2x16-klevv-urbane-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-am",
+   "key": "ram-2x16",
+   "cat": "RAM",
+   "name": "KLEVV Urbane V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Beyaz Ram (KD5AGUA80-64A320M) – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 39999,
+   "url": "https://www.gaming.gen.tr/urun/647418/klevv-urbane-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-beyaz-ram-kd5agua80-64a320m-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 39999
+    }
+   ]
+  },
+  {
+   "id": "ggt-ram-2x16-klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-",
+   "key": "ram-2x16",
+   "cat": "RAM",
+   "name": "KLEVV Cras V RGB 32GB (2x16GB) 6400MHz CL32 INTEL XMP 3.0 – AMD EXPO DDR5 Heatsink Brilliant White Ram (KD5AGUA80-64A320J) – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 41999,
+   "url": "https://www.gaming.gen.tr/urun/618364/klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-expo-ddr5-heatsink-brilliant-white-ram-kd5agua80-64a320j-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 41999
+    }
+   ]
+  },
+  {
+   "id": "ggt-ssd-1tb-lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-26",
+   "key": "ssd-1tb",
+   "cat": "SSD",
+   "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
+   "store": "Gaming.gen.tr",
+   "price": 8181,
+   "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 8181
+    }
+   ]
+  },
+  {
+   "id": "ggt-ssd-1tb-kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2",
+   "key": "ssd-1tb",
+   "cat": "SSD",
+   "name": "Kingston NV3 1TB NVMe PCIe 4.0 Okuma 6000MB – Yazma 4000MB M.2 SSD (SNV3S/1000G)",
+   "store": "Gaming.gen.tr",
+   "price": 8999,
+   "url": "https://www.gaming.gen.tr/urun/508757/kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2-ssd-snv3s-1000g/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 8999
+    }
+   ]
+  },
+  {
+   "id": "ggt-ssd-1tb-klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-480",
+   "key": "ssd-1tb",
+   "cat": "SSD",
+   "name": "KLEVV CRAS 910G 1TB NVMe PCIe Gen4 x4 Okuma 5000MB – Yazma 4800MB NVMe M.2 SSD (K01TBM2SP0-10G) – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 8999,
+   "url": "https://www.gaming.gen.tr/urun/977280/klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-4800mb-nvme-m-2-ssd-k01tbm2sp0-10g-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 8999
+    }
+   ]
+  },
+  {
+   "id": "ggt-psu-gold-endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
+   "store": "Gaming.gen.tr",
+   "price": 4999,
+   "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 4999
+    }
+   ]
+  },
+  {
+   "id": "ggt-psu-gold-msi-mag-a750gn-pcie5-750w-80-gold-120mm-fanli-guc-kaynagi",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "MSI MAG A750GN PCIE5 750W 80+ Gold 120mm Fanlı Güç Kaynağı",
+   "store": "Gaming.gen.tr",
+   "price": 5299,
+   "url": "https://www.gaming.gen.tr/urun/651000/msi-mag-a750gn-pcie5-750w-80-gold-120mm-fanli-guc-kaynagi/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 5299
+    }
+   ]
+  },
+  {
+   "id": "ggt-psu-gold-enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-at",
+   "key": "psu-gold",
+   "cat": "Güç kaynağı",
+   "name": "Enermax REVOLUTION III 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (ERV850G-AHG-MAC) – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 5699,
+   "url": "https://www.gaming.gen.tr/urun/867589/enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-erv850g-ahg-mac-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 5699
+    }
+   ]
+  },
+  {
+   "id": "ggt-cooler-thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "Thermalright Peerless Assassin 90 SE TL-P9 92mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 1199,
+   "url": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1199
+    }
+   ]
+  },
+  {
+   "id": "ggt-cooler-thermalright-assassin-x-120-refined-se-tl-c12c-120mm-4-x-6mm",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "Thermalright Assassin X 120 Refined SE TL-C12C 120mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 1199,
+   "url": "https://www.gaming.gen.tr/urun/384725/thermalright-assassin-x-120-refined-se-tl-c12c-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1199
+    }
+   ]
+  },
+  {
+   "id": "ggt-cooler-thermalright-assassin-x-120-refined-se-white-tl-c12cw-120mm-",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "Thermalright Assassin X 120 Refined SE White TL-C12CW 120mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Beyaz Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+   "store": "Gaming.gen.tr",
+   "price": 1199,
+   "url": "https://www.gaming.gen.tr/urun/565734/thermalright-assassin-x-120-refined-se-white-tl-c12cw-120mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 1199
+    }
+   ]
+  },
+  {
+   "id": "ggt-case-bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "BitFenix Grafi Black 4x120mm FRGB Fan Mesh Temperli Cam USB 3.0 Mid Tower ATX Gaming Kasa (BFC-GRM-KKGSK-4F)",
+   "store": "Gaming.gen.tr",
+   "price": 2299,
+   "url": "https://www.gaming.gen.tr/urun/863722/bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-3-0-mid-tower-atx-gaming-kasa-bfc-grm-kkgsk-4f/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2299
+    }
+   ]
+  },
+  {
+   "id": "ggt-case-msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-3-2-m",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "MSI MAG FORGE M100A Akrilik Yan Panel Auto RGB Fan USB 3.2 mATX Gaming Kasa",
+   "store": "Gaming.gen.tr",
+   "price": 2999,
+   "url": "https://www.gaming.gen.tr/urun/188801/msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-3-2-matx-gaming-kasa/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 2999
+    }
+   ]
+  },
+  {
+   "id": "ggt-case-msi-mag-forge-m100r-white-argb-mesh-temperli-cam-usb-3-2-mid",
+   "key": "case",
+   "cat": "Kasa",
+   "name": "MSI MAG FORGE M100R WHITE ARGB Mesh Temperli Cam USB 3.2 Mid Tower mATX Gaming Kasa",
+   "store": "Gaming.gen.tr",
+   "price": 3799,
+   "url": "https://www.gaming.gen.tr/urun/739219/msi-mag-forge-m100r-white-argb-mesh-temperli-cam-usb-3-2-mid-tower-matx-gaming-kasa/",
+   "history": [
+    {
+     "d": "2026-12-04",
+     "p": 3799
+    }
+   ]
+  }
+ ],
+ "builds": [
+  {
+   "id": "b1-7800x3d-5070",
+   "title": "7800X3D + RTX 5070 · parça parça",
+   "parts": [
+    {
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci",
+     "price": 21399,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+    },
+    {
+     "cat": "Anakart",
+     "name": "ASUS Prime B650M-R 7200MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+     "price": 6199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/"
+    },
+    {
+     "cat": "Ekran kartı",
+     "name": "MSI GeForce RTX 5070 12G VENTUS 2X OC 12GB GDDR7 192 Bit DLSS 4 Ekran Kartı",
+     "price": 70999.01,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/569377/msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/"
+    },
+    {
+     "cat": "RAM",
+     "name": "Corsair Vengeance 32GB (2x16GB) 6000MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CMK32GX5M2B6000Z38)",
+     "price": 34999.01,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/",
+     "note": "BIOS'ta EXPO ile 6000 MHz'e ayarla (X3D için ideal)"
+    },
+    {
+     "cat": "SSD",
+     "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
+     "price": 8181,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
+    },
+    {
+     "cat": "Güç kaynağı",
+     "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
+     "price": 4999,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/",
+     "note": "5070 Ti için NVIDIA önerisi 750W"
+    },
+    {
+     "cat": "Soğutucu",
+     "name": "Thermalright Peerless Assassin 90 SE TL-P9 92mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "price": 1199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "note": "Kasaya sığdığını (yükseklik / radyatör yeri) kontrol et"
+    },
+    {
+     "cat": "Kasa",
+     "name": "BitFenix Grafi Black 4x120mm FRGB Fan Mesh Temperli Cam USB 3.0 Mid Tower ATX Gaming Kasa (BFC-GRM-KKGSK-4F)",
+     "price": 2299,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/863722/bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-3-0-mid-tower-atx-gaming-kasa-bfc-grm-kkgsk-4f/",
+     "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
+    }
+   ],
+   "total": 150274.02,
+   "missing": 0,
+   "checkedAt": "2026-12-04T08:34:47.748Z",
+   "oemName": "ELITE-5070",
+   "oemPrice": 155399.01,
+   "oemStore": "Gaming.gen.tr",
+   "oemUrl": "https://www.gaming.gen.tr/urun/682738/elite-5070-amd-ryzen-7-7800x3d-asus-prime-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "note": "Parça parça 150.274 TL, en ucuz hazır ELITE-5070 (Gaming.gen.tr) 155.399 TL: parça parça 5.125 TL ucuz."
+  },
+  {
+   "id": "b2-7800x3d-5070ti",
+   "title": "7800X3D + RTX 5070 Ti · parça parça",
+   "parts": [
+    {
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci",
+     "price": 21399,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+    },
+    {
+     "cat": "Anakart",
+     "name": "ASUS Prime B650M-R 7200MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+     "price": 6199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/"
+    },
+    {
+     "cat": "Ekran kartı",
+     "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+     "price": 97899,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+    },
+    {
+     "cat": "RAM",
+     "name": "Corsair Vengeance 32GB (2x16GB) 6000MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CMK32GX5M2B6000Z38)",
+     "price": 34999.01,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/",
+     "note": "BIOS'ta EXPO ile 6000 MHz'e ayarla (X3D için ideal)"
+    },
+    {
+     "cat": "SSD",
+     "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
+     "price": 8181,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
+    },
+    {
+     "cat": "Güç kaynağı",
+     "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
+     "price": 4999,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/",
+     "note": "5070 Ti için NVIDIA önerisi 750W"
+    },
+    {
+     "cat": "Soğutucu",
+     "name": "Thermalright Peerless Assassin 90 SE TL-P9 92mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "price": 1199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "note": "Kasaya sığdığını (yükseklik / radyatör yeri) kontrol et"
+    },
+    {
+     "cat": "Kasa",
+     "name": "BitFenix Grafi Black 4x120mm FRGB Fan Mesh Temperli Cam USB 3.0 Mid Tower ATX Gaming Kasa (BFC-GRM-KKGSK-4F)",
+     "price": 2299,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/863722/bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-3-0-mid-tower-atx-gaming-kasa-bfc-grm-kkgsk-4f/",
+     "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
+    }
+   ],
+   "total": 177174.01,
+   "missing": 0,
+   "checkedAt": "2026-12-04T08:34:47.749Z",
+   "oemName": "ELITE-5070TI",
+   "oemPrice": 183998.99,
+   "oemStore": "Gaming.gen.tr",
+   "oemUrl": "https://www.gaming.gen.tr/urun/687785/elite-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "note": "Parça parça 177.174 TL, en ucuz hazır ELITE-5070TI (Gaming.gen.tr) 183.999 TL: parça parça 6.825 TL ucuz."
+  },
+  {
+   "id": "b3-9800x3d-5070ti",
+   "title": "9800X3D + RTX 5070 Ti · parça parça",
+   "parts": [
+    {
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 9800X3D Tray 5.2GHz 8 Çekirdek 96MB Önbellek Soket AM5 4nm İşlemci",
+     "price": 29199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/578427/amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-soket-am5-4nm-islemci/"
+    },
+    {
+     "cat": "Anakart",
+     "name": "ASUS Prime B650M-R 7200MHz (OC) DDR5 Soket AM5 M.2 HDMI mATX Anakart",
+     "price": 6199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/"
+    },
+    {
+     "cat": "Ekran kartı",
+     "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
+     "price": 97899,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+    },
+    {
+     "cat": "RAM",
+     "name": "Corsair Vengeance 32GB (2x16GB) 6000MHz CL38 INTEL XMP 3.0 – AMD EXPO DDR5 Ram (CMK32GX5M2B6000Z38)",
+     "price": 34999.01,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/",
+     "note": "BIOS'ta EXPO ile 6000 MHz'e ayarla (X3D için ideal)"
+    },
+    {
+     "cat": "SSD",
+     "name": "Lexar LNM610 PRO 1TB NVMe PCIe Gen3 x4 Okuma 3300MB – Yazma 2600MB M.2 SSD (LNM610P001T-RNNNG)",
+     "price": 8181,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
+    },
+    {
+     "cat": "Güç kaynağı",
+     "name": "Endorfy Supremo FM6 850W 80+ Gold PCIe 5.1 Full Modüler ATX 3.1 Güç Kaynağı (EY7A012)",
+     "price": 4999,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/",
+     "note": "5070 Ti için NVIDIA önerisi 750W"
+    },
+    {
+     "cat": "Soğutucu",
+     "name": "Thermalright Peerless Assassin 90 SE TL-P9 92mm 4 x 6mm Isı Borulu Intel-AMD Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "price": 1199,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "note": "Kasaya sığdığını (yükseklik / radyatör yeri) kontrol et"
+    },
+    {
+     "cat": "Kasa",
+     "name": "BitFenix Grafi Black 4x120mm FRGB Fan Mesh Temperli Cam USB 3.0 Mid Tower ATX Gaming Kasa (BFC-GRM-KKGSK-4F)",
+     "price": 2299,
+     "store": "Gaming.gen.tr",
+     "url": "https://www.gaming.gen.tr/urun/863722/bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-3-0-mid-tower-atx-gaming-kasa-bfc-grm-kkgsk-4f/",
+     "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
+    }
+   ],
+   "total": 184974.01,
+   "missing": 0,
+   "checkedAt": "2026-12-04T08:34:47.749Z",
+   "note": "Aynı sınıfta 2x16 GB'lık canlı hazır sistem yok."
+  }
+ ],
+ "verdict": {
+  "updated": "2026-12-04T08:34:47.750Z",
+  "confidence": "orta (2 site son 48 saatte canlı okundu; okunamayan: incehesap, MediaMarkt)",
+  "timing": "bekle",
+  "headline": "5070 Ti için en mantıklı: ELITE-5070TI (Gaming.gen.tr) 183.999 TL. 12 GB yeterliyse ELITE-7700X3D (Gaming.gen.tr) 149.399 TL. Cuma 22:00'de incehesap Gaming Gecesi var; indirime bakmadan alma.",
+  "pick": {
+   "name": "ELITE-5070TI",
+   "store": "Gaming.gen.tr",
+   "spec": "Ryzen 7 7800X3D · RTX 5070 Ti · 32 GB (2x16) DDR5 · ASUS PRIME B850M-K · 1 TB",
+   "price": 183998.99,
+   "url": "https://www.gaming.gen.tr/urun/687785/elite-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "why": [
+    "Canlı verideki en ucuz 5070 Ti + X3D + 32 GB (2x16) sistem",
+    "Sonraki en ucuz BLADE-5070TI (Gaming.gen.tr) 0 TL daha pahalı",
+    "Parça parça toplamak 6.825 TL daha ucuz (Montaj Masası)",
+    "16 GB VRAM 2K/4K'da uzun vadede daha güvenli"
+   ],
+   "check": "güç kaynağının marka ve modelini sor."
+  },
+  "alt": {
+   "name": "ELITE-7700X3D",
+   "store": "Gaming.gen.tr",
+   "spec": "Ryzen 7 7700X3D · RTX 5070 · 32 GB (2x16) DDR5 · ASUS PRIME B850M-K · 1 TB",
+   "price": 149399.01,
+   "url": "https://www.gaming.gen.tr/urun/958656/elite-7700x3d-amd-ryzen-7-7700x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
+   "why": [
+    "Canlı verideki en ucuz 5070 + X3D + 32 GB (2x16) sistem",
+    "Sonraki en ucuz ELITE-5070 (Gaming.gen.tr) 6.000 TL daha pahalı",
+    "Aynı sınıfı parça parça toplamaktan 875 TL ucuz",
+    "12 GB VRAM 2K için yeterli, 4K'da sınırda"
+   ],
+   "check": "güç kaynağının marka ve modelini sor."
+  },
+  "manual": {
+   "decision": "manuel",
+   "why": "7800X3D + RTX 5070: parça 150.274 TL / hazır 155.399 TL → parça 5.125 TL ucuz. 7800X3D + RTX 5070 Ti: parça 177.174 TL / hazır 183.999 TL → parça 6.825 TL ucuz."
+  },
+  "avoid": [
+   {
+    "name": "Tek 16 GB RAM'li paketler (6 adet, NOVA-7500X3D, ULTIMA-5800X3D, ELITE-7500X3D…)",
+    "why": "111.999 TL'den başlıyor ama tek modül; X3D'de çift kanal kaybı ve sonradan ~20 bin TL RAM masrafı."
+   }
+  ],
+  "caveats": [
+   "incehesap, MediaMarkt şu an okunamıyor (bot koruması)",
+   "Montaj ve Windows lisansı dahil değil"
+  ]
+ },
+ "notes": [
+  {
+   "id": "oto-ram",
+   "lvl": "h",
+   "title": "Tek modül RAM yaygınlığı",
+   "text": "Takip edilen 16 canlı sistemin 6 tanesi tek 16 GB modülle geliyor. X3D işlemcide çift kanal (2x16) önemli; bu paketleri fiyat karşılaştırmasına dahil etmiyorum.",
+   "items": [
+    "NOVA-7500X3D (Gaming.gen.tr) 111.999 TL",
+    "ULTIMA-5800X3D (Gaming.gen.tr) 111.999 TL",
+    "ELITE-7500X3D (Gaming.gen.tr) 113.999 TL",
+    "GAMING-5070 (Gaming.gen.tr) 116.999 TL",
+    "GAMING-7700X3D (Gaming.gen.tr) 117.999 TL",
+    "Karşılaştır (Game Garaj) 154.085 TL"
+   ],
+   "updated": "2026-12-04T08:34:49.376Z"
+  },
+  {
+   "id": "tek-kanal-ram",
+   "lvl": "h",
+   "title": "Tek modül RAM (1x16) tuzağı",
+   "text": "Ucuz OEM paketlerin çoğu tek 16 GB modülle gelir. X3D işlemciler çift kanalda (2x16) çalışınca daha akıcıdır; tek modül hem kanal kaybı hem de sonradan ikinci modül masrafı (~20 bin TL) demek.",
+   "items": [
+    "Ürün sayfasında '(2x16)' veya '2 x 16 GB' yazmalı",
+    "Sadece '32 GB DDR5' yazıyorsa satıcıya sor",
+    "Anakartta 2 RAM yuvası varsa 64 GB için modüllerin ikisi de değişir"
+   ]
+  },
+  {
+   "id": "psu-kontrol",
+   "lvl": "h",
+   "title": "Güç kaynağını mutlaka sor",
+   "text": "Pek çok pakette sadece '850W 80+ Bronze' yazıyor, marka yok. 5070 Ti için kaliteli 750W+ Gold güç kaynağı uzun vadede daha güvenli.",
+   "items": [
+    "Marka ve modeli sor (ör. MSI, Corsair, Seasonic, GamePower, Enermax)",
+    "Özelleştirmede markalı Gold PSU farkı genelde 1.500–3.000 TL",
+    "ATX 3.x ve 12V-2x6 kablosu olması artı"
+   ]
+  },
+  {
+   "id": "gpu-marka",
+   "lvl": "m",
+   "title": "Ekran kartı markası ve modeli",
+   "text": "Aynı 5070 / 5070 Ti farklı soğutucularla gelir. Çift fanlı (2X) ucuz modeller daha sesli olabilir; üç fanlılar daha serin çalışır.",
+   "items": [
+    "Palit, Gainward, MSI Ventus, ASUS Prime/Dual giriş seviyesi",
+    "Uzunluğun kasaya sığdığını kontrol et (genelde 30 cm civarı)"
+   ]
+  },
+  {
+   "id": "vram",
+   "lvl": "m",
+   "title": "12 GB mı 16 GB mı?",
+   "text": "RTX 5070'in 12 GB belleği 2K'da bugün yeterli; 4K ve yüksek doku ayarlarında sınıra dayanabilir. 5070 Ti'nin 16 GB'ı birkaç yıl daha rahat ettirir.",
+   "items": [
+    "2K + yüksek FPS hedefi: 5070 yeterli",
+    "4K veya uzun vadeli kullanım: 5070 Ti"
+   ]
+  },
+  {
+   "id": "cpu-basamak",
+   "lvl": "l",
+   "title": "7500X3D, 7800X3D, 9800X3D farkı",
+   "text": "Üçünde de oyunlarda fark yaratan 96 MB 3D V-Cache var. 7500X3D 6 çekirdek, diğer ikisi 8 çekirdek. 9800X3D en hızlısı ama fiyat farkı oyunda her zaman karşılığını vermez.",
+   "items": [
+    "Bütçe dar: 7500X3D",
+    "Fiyat/performans: 7800X3D",
+    "En iyisi: 9800X3D"
+   ]
+  }
+ ],
+ "specs": [
+  {
+   "id": "mobo-asus-prime-b850m-k",
+   "kind": "mobo",
+   "name": "ASUS PRIME B850M-K",
+   "form": "mATX",
+   "socket": "AM5",
+   "chipset": "AMD B850",
+   "dimm": {
+    "count": 2,
+    "type": "DDR5",
+    "max": "128 GB"
+   },
+   "m2": [
+    {
+     "id": "M.2_1",
+     "gen": 5,
+     "lanes": 4,
+     "note": "İşlemciye bağlı, en hızlı SSD buraya"
+    },
+    {
+     "id": "M.2_2",
+     "gen": 4,
+     "lanes": 4,
+     "note": ""
+    }
+   ],
+   "pcie": [
+    {
+     "id": "PCIe x16 (ekran kartı)",
+     "gen": 5,
+     "lanes": 16
+    },
+    {
+     "id": "PCIe x16 (x4 hızında)",
+     "gen": 4,
+     "lanes": 4
+    }
+   ],
+   "sata": 4,
+   "lan": "2.5 GbE",
+   "wifi": false,
+   "src": [
+    "https://www.asus.com/motherboards-components/motherboards/prime/prime-b850m-k/techspec/",
+    "https://www.ldlc.com/en/product/PB00678146.html"
+   ],
+   "verdict": "Giriş seviyesi mATX B850. Ekran kartı yuvası PCIe 5.0 ve bir Gen5 SSD yuvası var, ama sadece 2 RAM yuvası: 32 GB için 2x16 şart, 64 GB'a çıkmak için modülleri değiştirmek gerekir. Wi-Fi yok."
+  },
+  {
+   "id": "gpu-rtx-5070",
+   "kind": "gpu",
+   "name": "GeForce RTX 5070",
+   "vram": "12 GB GDDR7",
+   "bus": "192-bit",
+   "tgp": "250 W",
+   "psu": "650 W",
+   "note": "2K için yeterli, 4K ve doku ağır oyunlarda 12 GB sınır olabilir"
+  },
+  {
+   "id": "gpu-rtx-5070-ti",
+   "kind": "gpu",
+   "name": "GeForce RTX 5070 Ti",
+   "vram": "16 GB GDDR7",
+   "bus": "256-bit",
+   "tgp": "300 W",
+   "psu": "750 W",
+   "note": "16 GB VRAM ve 256-bit bus ile 4K ve uzun vade için daha güvenli"
+  },
+  {
+   "id": "cpu-x3d",
+   "kind": "cpu",
+   "name": "AMD Ryzen X3D (AM5)",
+   "rows": [
+    {
+     "n": "7500X3D",
+     "core": "6 çekirdek / 12 iş parçacığı",
+     "cache": "96 MB L3 (3D V-Cache)"
+    },
+    {
+     "n": "7800X3D",
+     "core": "8 çekirdek / 16 iş parçacığı",
+     "cache": "96 MB L3 (3D V-Cache)"
+    },
+    {
+     "n": "9800X3D",
+     "core": "8 çekirdek / 16 iş parçacığı",
+     "cache": "96 MB L3 (3D V-Cache)"
+    }
+   ],
+   "note": "Oyunda fark yaratan şey 96 MB L3 önbellek; 9800X3D daha yeni ve hızlı, 7800X3D fiyat/performansta hâlâ güçlü"
+  }
+ ],
+ "reports": [
+  {
+   "title": "Piyasa durumu · 2026-12-04",
+   "date": "2026-12-04",
+   "trend": {
+    "RAM": "flat",
+    "SSD": "flat",
+    "GPU": "flat",
+    "CPU": "flat"
+   },
+   "items": [
+    {
+     "h": "RAM 32 GB (2x16) DDR5",
+     "t": "en ucuz 34.999 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/1014623/corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd-expo-ddr5-ram-cmk32gx5m2b6000z38/"
+    },
+    {
+     "h": "SSD 1 TB NVMe",
+     "t": "en ucuz 8.181 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/479124/lexar-lnm610-pro-1tb-nvme-pcie-gen3-x4-okuma-3300mb-yazma-2600mb-m-2-ssd-lnm610p001t-rnnng/"
+    },
+    {
+     "h": "RTX 5070",
+     "t": "en ucuz 70.999 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/569377/msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dlss-4-ekran-karti/"
+    },
+    {
+     "h": "RTX 5070 Ti",
+     "t": "en ucuz 97.899 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/569391/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+    },
+    {
+     "h": "Ryzen 7 7800X3D",
+     "t": "en ucuz 21.399 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+    },
+    {
+     "h": "Ryzen 7 9800X3D",
+     "t": "en ucuz 29.199 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/578427/amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-soket-am5-4nm-islemci/"
+    },
+    {
+     "h": "Ryzen 5 7500X3D",
+     "t": "en ucuz 15.299 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/822006/amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-soket-am5-5nm-islemci/"
+    },
+    {
+     "h": "AM5 anakart",
+     "t": "en ucuz 6.199 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/414290/asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-anakart/"
+    },
+    {
+     "h": "750-850W Gold PSU",
+     "t": "en ucuz 4.999 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/851228/endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3-1-guc-kaynagi-ey7a012/"
+    },
+    {
+     "h": "İşlemci soğutucu",
+     "t": "en ucuz 1.199 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/566462/thermalright-peerless-assassin-90-se-tl-p9-92mm-4-x-6mm-isi-borulu-intel-amd-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/"
+    },
+    {
+     "h": "ATX kasa",
+     "t": "en ucuz 2.299 TL (Gaming.gen.tr)",
+     "src": "https://www.gaming.gen.tr/urun/863722/bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-3-0-mid-tower-atx-gaming-kasa-bfc-grm-kkgsk-4f/"
+    },
+    {
+     "h": "Adapazarı Akşam Haberleri Gazetesi · 2026-12-04",
+     "t": "Küresel RAM Krizi Büyüyor: 2027'de Akıllı Telefon Fiyatları Yüzde 30 Artabilir - Adapazarı Akşam Haberleri Gazetesi",
+     "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm1EMFNyU2FROWZkXzctYVVYdS1vVWwxU3JkUS1oVzlIcktSdzhDTTI5UXlleG9HSEpEeGNHdDBtU0FxQmtuUnNmQnBmdGJxQWFvS1ZLTVBYUHg4MlZfQ2o5bFgzY3lPdnl6aXYyaHVWLXM1SmtfYXpKVW9ZSUhFNHM3Zm5GMzlsOWFCaTNVaXhuLVpUX1gtN2xnVmlsNUxMLVVBSG4zTTBZdDZfcWxadzdzMmtQTXdTVmtUajFNVUlzOTDSAcgBQVVfeXFMTUt2WXJFNE9ucU14N01OMG9MRzFkSkxwRmU4dGZYZU53OU1rOWtfa0Vta1IxVG1LNGJEenJyYXRkWEplSk5KVzZSLVJ0ME1sV0UwTDJObG90djBpUExURHFhUTBwTjkzQlJSaVZVY25VT29hc1YwdndwS3VRVl90bkt2cWx1RFJYV1lrMkdiZ2RRSFUwRFVINEZJa0lqbzN0WE5xRlp1b19oa284V05JT0pLR3dfb0lNa3YwNEdJbGJGVGl1RFBjOXk?oc=5"
+    },
+    {
+     "h": "DonanımHaber · 2026-12-03",
+     "t": "En popüler ekran kartları belli oldu: İşte Steam'de ilk 10 - DonanımHaber",
+     "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YMVRJRXRxek1KZC1lQkdxNGxBVU9HMkNPLUZpNTB5anRaQ3hhS0ZUVC1kZk5SQ0xlcXJOb2FscjVkbVl3Q2QyYlBGU2VmLXhZeFlMTmQ2Sno2REFNT2xmSE5jb1NDTkJEYnlOOGtCZl9qbjhUNS1QTDJIdw?oc=5"
+    },
+    {
+     "h": "CNN Türk · 2026-12-03",
+     "t": "Ekran kartı fiyatları yükselebilir - CNN Türk",
+     "src": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWZZQjRFMExwZ3RfVWZwMENNSlp0RmlCbDVwc3pNN2tnOExseVdzcnM4bnpRSzhkT3BGcHk0NkN5U2x3QnUyZGxyVGRhaUFJM0V2UmNLREhZR3JpQ0hSalhUa2FQa3l0UllfWGFERVF3Yi1DLWM5TTBRWk55SkotcndR?oc=5"
+    },
+    {
+     "h": "Adayorum · 2026-12-03",
+     "t": "1 Kilogramın Altında Dizüstü: Acer Swift Lite 14 Japonya'da Satışta - Adayorum",
+     "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzJDZE9KWnJSZ1lDVHN6bmpJLTZ4d0FrekZrUGpzeU1tQjY0TnppX2p1eTRrTUpCNHVlMUxHdHRiV0tzRWNyVUNSalBCXzlHclVNcmV5NWhUaENsa0FmZXhkVzdiRmpmY3ZUbl9hVlg1U0RERWFjcjlXYWIxLXU2dW9ZbTZnWU1jR2F5NmJ1eDNUck5mNEtIbE5aUFpBNGtXdVZiWkZpbnXSAa4BQVVfeXFMUE90Z1habGpCYUtRTzFuVkRSdXFnMTZZdk14V0cxSXpwQ09PT19JeDVBSHlZM1ZxR290X2Y3VF9kb1pHYjdwZWc2dmg3dGd0d0ljT0lueDBfRm4tTFZ0alVnYzAzWUR0T1F4bG9lX20ybjMtYjdrT29xYl9FOXVBVEpzd1VaNldHQ19Vajc2dXZNM1c0a09mV18yNUhtNUsyckowSDdmSTlhXzk2YWZB?oc=5"
+    },
+    {
+     "h": "Adapazarı Akşam Haberleri Gazetesi · 2026-12-03",
+     "t": "Acer Swift Lite 14 Tanıtıldı: 990 Gramlık Dizüstü Bilgisayarın Fiyatı - Adapazarı Akşam Haberleri Gazetesi",
+     "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX2JCS0V3VVVwM185RlhJYTdZYmtyZi1GalVHLUpIOXg5RjZ4YnFXZE5fd2gzSVZsWXdjb0lWRGNKS2NoemJoWEozRFcwQmRuYklrd2lTTHlyc09INzU0blhYWGMtRjVMYU12WkRyNWdrNThFMEhaaks0UGZBb0d5TGowV2FCMEZlcW1nMFRhZ0pXX1hHckZjMDl6M09XZExscGhOTUxZa181UkNGQjdpNXU3R05WSWlrWnM3aEdR0gG-AUFVX3lxTFBfYkJLRXdVVXAzXzlGWElhN1lia3JmLUZqVUctSkg5eDlGNnhicVdkTl93aDNJVmxZd2NvSVZEY0pLY2h6YmhYSjNEVzBCZG5iSWt3aVNMeXJzT0g3NTRuWFhYYy1GNUxhTXZaRHI1Z2s1OEUwSFpqSzRQZkFvR3lMajBXYUIwRmVxbWcwVGFnSldfWEdyRmMwOXozT1dkTGxwaE5NTFlrXzVSQ0ZCN2k1dTdHTlZJaWtaczdoR1E?oc=5"
+    },
+    {
+     "h": "Invezz · 2026-12-03",
+     "t": "Şiddetli perakende satışına rağmen SK Hynix %4, Samsung %2 yükseliyor - Invezz",
+     "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTg5aXA5TTdZaV9ZNEcwMzFVT2JnN19OMTRmbE5WTFRtalpIVXNqZGdTdGxrZkJMcS1hR0lsMjN4ZHpzRWdCS1hhcHpDbWtoY3p3VmgxV1VjTnhDZFhRZm45NmxCQlZneVM1LXlBMDhBc2NoLU96bEpVRGZ1cWkwSll2UE5sYzFEY2hZVzMyS0IxNENYeFk5cVBiZ252UGxVSUI0ZnJKTTk3UW9TYkdLbWVtaU5UWV81dVNFNg?oc=5"
+    },
+    {
+     "h": "DonanımHaber · 2026-12-03",
+     "t": "Bellek krizi: Akıllı telefon fiyatları yüzde 30 daha artabilir - DonanımHaber",
+     "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVpR3ROZGdKSEo3N0FsVGlidTFQMmtPdFpZMXgxc3NKSGNRSXZ0bkZfd080OWFmM0IweW5wY3IyTVJxRnFSU1c2NVMwYU16NTJaQXFOZ24wZElvR0lTalRxY3lqZC04Q1R4VTJsajAzVlA1NWZncHJDXzhpeHpWdFB3QVN2ZEpmLXhwVmk1OGg4TEdlclRIVDNPclYxdFE?oc=5"
+    },
+    {
+     "h": "ShiftDelete.Net · 2026-12-03",
+     "t": "RAM fiyatları Samsung telefonlarını vurdu - ShiftDelete.Net",
+     "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YTmhpZERmUEoxdFFHNXVTdGF1d3FiQUJLMmFINnJYY2hJTVI3RnhTUm5hVURPUVVJY28tcElXV1pteEZfOTlCUU5aTFJfMjNxZ1h5cWpSaDJQdUlHbERFdVZXdzYtSVduLTE2VUFfZnE?oc=5"
+    },
+    {
+     "h": "Pasquale Pillitteri · 2026-12-02",
+     "t": "GF Securities'e göre RAM fiyatları 2028'de yüzde 50, en fazla yüzde 75 düşecek - Pasquale Pillitteri",
+     "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVZbEFWUTdDbE1vZ1RaSFRPM25PcUlzY0tmeFI2WndhbVBrYUdHc3dwdXp5a3l0YjJjZWlHYnp2YUwtWXdCLXloSWxFR1BJOHVRRjgwM2g1Uk1uWE9fQ0VTa0pHWDlxcnZzRnlvMTRJVVZfSloxUWZfRm1yZ3RxUVBNQklUaU9WczhmYQ?oc=5"
+    },
+    {
+     "h": "İstanbul Ticaret Gazetesi · 2026-12-01",
+     "t": "Samsung, Apple’ın indirim talebini reddetti - İstanbul Ticaret Gazetesi",
+     "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHJhNW9PRmh6Y2VqUG5MZ3NYNVBxSFBFOExVVGVTY0ZLc2hfWjZvdnZ6WGJoUlRxdTVCby1BSFduRTg2alRuLTB3ZlJ5WFhYTDBITnBsUHZPeU02S1VaRHVCTnBWVTBhQzVFby0yUmdQNXB5WWtLNUFBWUtuMkJWV0ZIUQ?oc=5"
+    }
+   ],
+   "verdict": "Son 7 günde RAM yatay, SSD yatay, ekran kartı yatay, işlemci yatay. Parça tarafında baskı yok; acele etmeden takip etmek mantıklı."
+  }
+ ],
+ "gece": null,
+ "status": {
+  "lastCloud": "2026-12-04T08:33:54.492Z",
+  "sites": [
+   {
+    "key": "ggt",
+    "name": "Gaming.gen.tr",
+    "state": "ok",
+    "lastOk": "2026-12-04T08:33:54.492Z",
+    "note": "Son canlı okuma 12-04 08:33 UTC, buluttan: 15 sistem, 31 parça"
+   },
+   {
+    "key": "gg",
+    "name": "Game Garaj",
+    "state": "ok",
+    "lastOk": "2026-12-04T08:33:54.492Z",
+    "note": "Son canlı okuma 12-04 08:33 UTC, buluttan: 6 sistem"
+   },
+   {
+    "key": "ih",
+    "name": "incehesap",
+    "state": "blocked",
+    "lastOk": null,
+    "note": "Henüz okunamadı · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+   },
+   {
+    "key": "mm",
+    "name": "MediaMarkt",
+    "state": "blocked",
+    "lastOk": null,
+    "note": "Henüz okunamadı · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+   },
+   {
+    "name": "itopya",
+    "state": "blocked",
+    "note": "Henüz denenmedi"
+   },
+   {
+    "name": "Sinerji",
+    "state": "blocked",
+    "note": "Henüz denenmedi"
+   },
+   {
+    "name": "Vatan",
+    "state": "blocked",
+    "note": "Henüz denenmedi"
+   }
+  ],
+  "jobs": [
+   {
+    "name": "Bulut taraması (GitHub Actions)",
+    "when": "2 saatte bir, bilgisayar kapalıyken de",
+    "what": "Gaming.gen.tr, Game Garaj, incehesap ve MediaMarkt denenir"
+   },
+   {
+    "name": "Bilgisayar taraması",
+    "when": "Bilgisayar açılınca + 09:00 ve 19:00 (en fazla 3 saatte bir)",
+    "what": "incehesap, MediaMarkt, itopya, Sinerji, Vatan gerçek tarayıcıyla"
+   },
+   {
+    "name": "Gaming Gecesi",
+    "when": "Her Cuma 22:00–02:00 (TR), saatte bir",
+    "what": "incehesap indirim listesi, ilgili ürün varsa telefona bildirim"
+   }
+  ],
+  "log": [
+   {
+    "at": "2026-12-04T08:34:49.376Z",
+    "msg": "Gaming.gen.tr buluttan: 15 sistem, 31 parça · Game Garaj buluttan: 6 sistem · 1 düşüş, 4 zam"
+   }
+  ]
+ }
+}
