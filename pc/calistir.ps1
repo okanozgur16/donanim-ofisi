@@ -23,6 +23,7 @@ try {
   $lockFile = Join-Path $Cfg "lock.txt"
   if (-not (Test-Path node_modules) -or -not (Test-Path $lockFile) -or ((Get-Content $lockFile) -ne $lockHash)) { npm ci --no-audit --no-fund --silent; $lockHash | Set-Content $lockFile }
   $extra = @(); if ($gece) { $extra += "--gece" }
-  node collector/run.js pc @extra
+  $outLog = Join-Path $Dir "son-tarama-cikti.log"
+  node collector/run.js pc @extra *>&1 | ForEach-Object { "$_" } | Tee-Object -FilePath $outLog
   if ($LASTEXITCODE -eq 0) { $now.ToString("o") | Set-Content $Stamp; Write-Host "TARAMA_OK" } else { Write-Host "TARAMA_HATA $LASTEXITCODE" }
 } finally { if ($own) { Stop-Transcript | Out-Null } }
