@@ -35,6 +35,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # her zaman en güncel veriden başla
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -55,7 +57,7 @@ jobs:
           git add data
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "veri $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
       - name: Siteyi hazırla
         run: |
