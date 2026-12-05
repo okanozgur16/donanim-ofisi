@@ -22,10 +22,14 @@
     {
      "d": "2026-12-04",
      "p": 169999.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 169999.01
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -51,10 +55,14 @@
     {
      "d": "2026-12-04",
      "p": 158999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 158999
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -80,10 +88,14 @@
     {
      "d": "2026-12-04",
      "p": 183999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 183999
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -108,10 +120,14 @@
     {
      "d": "2026-12-04",
      "p": 234999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 234999
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -137,10 +153,14 @@
     {
      "d": "2026-12-04",
      "p": 155399.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 155399.01
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -166,10 +186,14 @@
     {
      "d": "2026-12-04",
      "p": 183998.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 183998.99
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -197,10 +221,14 @@
     {
      "d": "2026-12-04",
      "p": 113998.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 113998.99
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -226,10 +254,14 @@
     {
      "d": "2026-12-04",
      "p": 149399.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 149399.01
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -255,10 +287,14 @@
     {
      "d": "2026-12-04",
      "p": 156999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 156999
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -286,10 +322,14 @@
     {
      "d": "2026-12-04",
      "p": 116998.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 116998.99
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -317,10 +357,14 @@
     {
      "d": "2026-12-04",
      "p": 117998.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 117998.99
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -346,10 +390,14 @@
     {
      "d": "2026-12-04",
      "p": 185899
+    },
+    {
+     "d": "2026-12-05",
+     "p": 185899
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -377,10 +425,14 @@
     {
      "d": "2026-12-04",
      "p": 111998.98
+    },
+    {
+     "d": "2026-12-05",
+     "p": 111998.98
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -406,10 +458,14 @@
     {
      "d": "2026-12-04",
      "p": 207599
+    },
+    {
+     "d": "2026-12-05",
+     "p": 207599
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -437,10 +493,14 @@
     {
      "d": "2026-12-04",
      "p": 111999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 111999
     }
    ],
    "firstSeen": "2026-12-04T08:33:54.492Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -471,10 +531,14 @@
     {
      "d": "2026-12-04",
      "p": 118761.06
+    },
+    {
+     "d": "2026-12-05",
+     "p": 118761.06
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -504,10 +568,14 @@
     {
      "d": "2026-12-04",
      "p": 147654.1
+    },
+    {
+     "d": "2026-12-05",
+     "p": 147654.1
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -537,10 +605,14 @@
     {
      "d": "2026-12-04",
      "p": 166505.17
+    },
+    {
+     "d": "2026-12-05",
+     "p": 166505.17
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -570,10 +642,14 @@
     {
      "d": "2026-12-04",
      "p": 200805.2
+    },
+    {
+     "d": "2026-12-05",
+     "p": 200805.2
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -603,10 +679,14 @@
     {
      "d": "2026-12-04",
      "p": 225081.79
+    },
+    {
+     "d": "2026-12-05",
+     "p": 225081.79
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -637,10 +717,14 @@
     {
      "d": "2026-12-04",
      "p": 154085.42
+    },
+    {
+     "d": "2026-12-05",
+     "p": 154085.42
     }
    ],
    "firstSeen": "2026-12-04T08:41:41.723Z",
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "missing": false
   },
@@ -1343,9 +1427,13 @@
     {
      "d": "2026-12-04",
      "p": 21399
+    },
+    {
+     "d": "2026-12-05",
+     "p": 21399
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cpu-7800x3d-mantis-7800x3d": {
@@ -1361,9 +1449,13 @@
     {
      "d": "2026-12-04",
      "p": 85999.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 85999.01
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cpu-9800x3d-amd-ryzen-7-9800x3d-tray-5-2ghz-8-cekirdek-96mb-onbellek-sok": {
@@ -1379,9 +1471,13 @@
     {
      "d": "2026-12-04",
      "p": 29199
+    },
+    {
+     "d": "2026-12-05",
+     "p": 29199
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-amd-ryzen-5-7500x3d-tray-4-5ghz-96mb-onbellek-6-cekirdek-sok": {
@@ -1397,9 +1493,13 @@
     {
      "d": "2026-12-04",
      "p": 15299
+    },
+    {
+     "d": "2026-12-05",
+     "p": 15299
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-gaming-7500x3d": {
@@ -1415,9 +1515,13 @@
     {
      "d": "2026-12-04",
      "p": 77999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 77999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cpu-7500x3d-maxima-7500x3d": {
@@ -1433,9 +1537,13 @@
     {
      "d": "2026-12-04",
      "p": 84498.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 84498.99
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-gpu-5070-msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192-bit-dls": {
@@ -1451,9 +1559,13 @@
     {
      "d": "2026-12-04",
      "p": 70999.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 70999.01
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-gpu-5070-msi-geforce-rtx-5070-12g-shadow-2x-oc-12gb-gddr7-192-bit-dls": {
@@ -1469,9 +1581,13 @@
     {
      "d": "2026-12-04",
      "p": 71999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 71999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-gpu-5070ti-msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-16gb-gddr7-256-bit-": {
@@ -1505,9 +1621,13 @@
     {
      "d": "2026-12-04",
      "p": 99999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 99999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-prime-b650m-r-7200mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-a": {
@@ -1523,9 +1643,13 @@
     {
      "d": "2026-12-04",
      "p": 6199
+    },
+    {
+     "d": "2026-12-05",
+     "p": 6199
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-prime-b650m-k-6400mhz-oc-ddr5-soket-am5-m-2-hdmi-vga-ma": {
@@ -1541,9 +1665,13 @@
     {
      "d": "2026-12-04",
      "p": 6999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 6999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-mobo-am5-asus-ex-b650m-v7-8000mhz-oc-ddr5-soket-am5-m-2-hdmi-matx-ana": {
@@ -1559,9 +1687,13 @@
     {
      "d": "2026-12-04",
      "p": 6599
+    },
+    {
+     "d": "2026-12-05",
+     "p": 6599
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-ram-2x16-corsair-vengeance-32gb-2x16gb-6000mhz-cl38-intel-xmp-3-0-amd": {
@@ -1595,9 +1727,13 @@
     {
      "d": "2026-12-04",
      "p": 39999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 39999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-ram-2x16-klevv-cras-v-rgb-32gb-2x16gb-6400mhz-cl32-intel-xmp-3-0-amd-": {
@@ -1613,9 +1749,13 @@
     {
      "d": "2026-12-04",
      "p": 41999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 41999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-ssd-1tb-kingston-nv3-1tb-nvme-pcie-4-0-okuma-6000mb-yazma-4000mb-m-2": {
@@ -1631,9 +1771,13 @@
     {
      "d": "2026-12-04",
      "p": 8999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 8999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-ssd-1tb-klevv-cras-910g-1tb-nvme-pcie-gen4-x4-okuma-5000mb-yazma-480": {
@@ -1649,9 +1793,13 @@
     {
      "d": "2026-12-04",
      "p": 8999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 8999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-psu-gold-endorfy-supremo-fm6-850w-80-gold-pcie-5-1-full-moduler-atx-3": {
@@ -1667,9 +1815,13 @@
     {
      "d": "2026-12-04",
      "p": 4999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-psu-gold-msi-mag-a750gn-pcie5-750w-80-gold-120mm-fanli-guc-kaynagi": {
@@ -1685,9 +1837,13 @@
     {
      "d": "2026-12-04",
      "p": 5299
+    },
+    {
+     "d": "2026-12-05",
+     "p": 5299
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-psu-gold-enermax-revolution-iii-850w-80-gold-pcie-5-1-full-moduler-at": {
@@ -1703,9 +1859,13 @@
     {
      "d": "2026-12-04",
      "p": 5699
+    },
+    {
+     "d": "2026-12-05",
+     "p": 5699
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-case-bitfenix-grafi-black-4x120mm-frgb-fan-mesh-temperli-cam-usb-": {
@@ -1721,9 +1881,13 @@
     {
      "d": "2026-12-04",
      "p": 2299
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2299
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-case-msi-mag-forge-m100a-akrilik-yan-panel-auto-rgb-fan-usb-3-2-m": {
@@ -1739,9 +1903,13 @@
     {
      "d": "2026-12-04",
      "p": 2999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-case-msi-mag-forge-m100r-white-argb-mesh-temperli-cam-usb-3-2-mid": {
@@ -1757,9 +1925,13 @@
     {
      "d": "2026-12-04",
      "p": 3799
+    },
+    {
+     "d": "2026-12-05",
+     "p": 3799
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-ssd-1tb-wd-blue-sn5100-1tb-nvme-pcie-gen4-x4-okuma-7100mb-yazma-6700": {
@@ -1775,9 +1947,13 @@
     {
      "d": "2026-12-04",
      "p": 9799
+    },
+    {
+     "d": "2026-12-05",
+     "p": 9799
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cooler-thermalright-peerless-assassin-120-tl-c12-120mm-6-x-6mm-isi-": {
@@ -1793,9 +1969,13 @@
     {
      "d": "2026-12-04",
      "p": 2399
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2399
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cooler-thermalright-peerless-assassin-120-mini-white-tl-d12b-120mm-": {
@@ -1811,9 +1991,13 @@
     {
      "d": "2026-12-04",
      "p": 2399
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2399
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ggt-cooler-thermalright-peerless-assassin-120-se-argb-tl-c12c-s-120mm-6": {
@@ -1829,9 +2013,13 @@
     {
      "d": "2026-12-04",
      "p": 2699
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2699
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   },
   "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming": {
@@ -2207,15 +2395,19 @@
     {
      "d": "2026-12-04",
      "p": 42999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 42999
     }
    ],
-   "seenAt": "2026-12-04T19:12:48.117Z",
+   "seenAt": "2026-12-05T01:39:42.027Z",
    "missing": false
   }
  },
  "applied": {
-  "ggt": "2026-12-04T19:12:48.117Z",
-  "gg": "2026-12-04T19:12:48.117Z",
+  "ggt": "2026-12-05T01:39:42.027Z",
+  "gg": "2026-12-05T01:39:42.027Z",
   "ih": "2026-12-04T08:46:00.072Z",
   "mm": "2026-12-04T08:46:00.072Z"
  },
@@ -2225,16 +2417,16 @@
    "name": "Gaming.gen.tr",
    "via": "cloud",
    "state": "ok",
-   "lastOk": "2026-12-04T19:12:48.117Z",
-   "note": "Son canlı okuma 12-04 19:12 UTC, buluttan: 15 sistem, 30 parça"
+   "lastOk": "2026-12-05T01:39:42.027Z",
+   "note": "Son canlı okuma 12-05 01:39 UTC, buluttan: 15 sistem, 30 parça"
   },
   "gg": {
    "key": "gg",
    "name": "Game Garaj",
    "via": "cloud",
    "state": "ok",
-   "lastOk": "2026-12-04T19:12:48.117Z",
-   "note": "Son canlı okuma 12-04 19:12 UTC, buluttan: 6 sistem"
+   "lastOk": "2026-12-05T01:39:42.027Z",
+   "note": "Son canlı okuma 12-05 01:39 UTC, buluttan: 6 sistem"
   },
   "ih": {
    "key": "ih",
@@ -2279,11 +2471,19 @@
    {
     "d": "2026-12-04",
     "p": 39999
+   },
+   {
+    "d": "2026-12-05",
+    "p": 39999
    }
   ],
   "ssd-1tb": [
    {
     "d": "2026-12-04",
+    "p": 8999
+   },
+   {
+    "d": "2026-12-05",
     "p": 8999
    }
   ],
@@ -2291,11 +2491,19 @@
    {
     "d": "2026-12-04",
     "p": 65999
+   },
+   {
+    "d": "2026-12-05",
+    "p": 65999
    }
   ],
   "gpu-5070ti": [
    {
     "d": "2026-12-04",
+    "p": 99999
+   },
+   {
+    "d": "2026-12-05",
     "p": 99999
    }
   ],
@@ -2303,11 +2511,19 @@
    {
     "d": "2026-12-04",
     "p": 21399
+   },
+   {
+    "d": "2026-12-05",
+    "p": 21399
    }
   ],
   "cpu-9800x3d": [
    {
     "d": "2026-12-04",
+    "p": 24699
+   },
+   {
+    "d": "2026-12-05",
     "p": 24699
    }
   ],
@@ -2315,11 +2531,19 @@
    {
     "d": "2026-12-04",
     "p": 14359
+   },
+   {
+    "d": "2026-12-05",
+    "p": 14359
    }
   ],
   "mobo-am5": [
    {
     "d": "2026-12-04",
+    "p": 4799
+   },
+   {
+    "d": "2026-12-05",
     "p": 4799
    }
   ],
@@ -2327,17 +2551,29 @@
    {
     "d": "2026-12-04",
     "p": 4679
+   },
+   {
+    "d": "2026-12-05",
+    "p": 4679
    }
   ],
   "cooler": [
    {
     "d": "2026-12-04",
     "p": 2399
+   },
+   {
+    "d": "2026-12-05",
+    "p": 2399
    }
   ],
   "case": [
    {
     "d": "2026-12-04",
+    "p": 1999
+   },
+   {
+    "d": "2026-12-05",
     "p": 1999
    }
   ]
@@ -2370,6 +2606,10 @@
   {
    "at": "2026-12-04T19:13:40.612Z",
    "msg": "Gaming.gen.tr buluttan: 15 sistem, 30 parça · Game Garaj buluttan: 6 sistem"
+  },
+  {
+   "at": "2026-12-05T01:40:49.343Z",
+   "msg": "Gaming.gen.tr buluttan: 15 sistem, 30 parça · Game Garaj buluttan: 6 sistem"
   }
  ],
  "sent": {
@@ -2377,12 +2617,18 @@
   "man-hazir-2026-12-04": "2026-12-04"
  },
  "news": {
-  "at": "2026-12-04T08:34:49.375Z",
+  "at": "2026-12-05T01:40:49.343Z",
   "items": [
    {
-    "t": "Küresel RAM Krizi Büyüyor: 2027'de Akıllı Telefon Fiyatları Yüzde 30 Artabilir - Adapazarı Akşam Haberleri Gazetesi",
-    "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm1EMFNyU2FROWZkXzctYVVYdS1vVWwxU3JkUS1oVzlIcktSdzhDTTI5UXlleG9HSEpEeGNHdDBtU0FxQmtuUnNmQnBmdGJxQWFvS1ZLTVBYUHg4MlZfQ2o5bFgzY3lPdnl6aXYyaHVWLXM1SmtfYXpKVW9ZSUhFNHM3Zm5GMzlsOWFCaTNVaXhuLVpUX1gtN2xnVmlsNUxMLVVBSG4zTTBZdDZfcWxadzdzMmtQTXdTVmtUajFNVUlzOTDSAcgBQVVfeXFMTUt2WXJFNE9ucU14N01OMG9MRzFkSkxwRmU4dGZYZU53OU1rOWtfa0Vta1IxVG1LNGJEenJyYXRkWEplSk5KVzZSLVJ0ME1sV0UwTDJObG90djBpUExURHFhUTBwTjkzQlJSaVZVY25VT29hc1YwdndwS3VRVl90bkt2cWx1RFJYV1lrMkdiZ2RRSFUwRFVINEZJa0lqbzN0WE5xRlp1b19oa284V05JT0pLR3dfb0lNa3YwNEdJbGJGVGl1RFBjOXk?oc=5",
-    "h": "Adapazarı Akşam Haberleri Gazetesi",
+    "t": "Xiaomi, Çin’de telefon fiyatlarını artırdı - Teknoblog",
+    "src": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2TTZkNzU4WmNSYUxqaFZVaVN3eVlLMmJkRE9ac0Z5YlAtazhCSUphNy1rUTJrNzkyYWxhZ1lkYmotVWgzQ3ZfUTBGR3JWNU93OUNaZ3VVc3RzTDExMjlfTnR2UU5QR29mLUwxWUhEOA?oc=5",
+    "h": "Teknoblog",
+    "d": "2026-12-04"
+   },
+   {
+    "t": "Bu parçanın fiyatı beş kat arttı; bir tanesinin fiyatı bir Honda SH scooter'ın fiyatına denk geliyor. - Vietnam.vn",
+    "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXF4amd5eHZGd29qMnRfMzJpNWFtV1c5UENyRFpOOFVHS0M2bU5ZR1ZiT0k0TXFBdWZ4Tnh3RGNxcEhEUng0VkpvUUdoMkV5TF9IcTJWSTZtQnpiQXRRTThxS0JhdF8zV2hmWmEwNDAzakZVMkVTTWZZWGFUaUlnOFZyaDNoQlN3bmphRA?oc=5",
+    "h": "Vietnam.vn",
     "d": "2026-12-04"
    },
    {
@@ -2404,9 +2650,9 @@
     "d": "2026-12-03"
    },
    {
-    "t": "Acer Swift Lite 14 Tanıtıldı: 990 Gramlık Dizüstü Bilgisayarın Fiyatı - Adapazarı Akşam Haberleri Gazetesi",
-    "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX2JCS0V3VVVwM185RlhJYTdZYmtyZi1GalVHLUpIOXg5RjZ4YnFXZE5fd2gzSVZsWXdjb0lWRGNKS2NoemJoWEozRFcwQmRuYklrd2lTTHlyc09INzU0blhYWGMtRjVMYU12WkRyNWdrNThFMEhaaks0UGZBb0d5TGowV2FCMEZlcW1nMFRhZ0pXX1hHckZjMDl6M09XZExscGhOTUxZa181UkNGQjdpNXU3R05WSWlrWnM3aEdR0gG-AUFVX3lxTFBfYkJLRXdVVXAzXzlGWElhN1lia3JmLUZqVUctSkg5eDlGNnhicVdkTl93aDNJVmxZd2NvSVZEY0pLY2h6YmhYSjNEVzBCZG5iSWt3aVNMeXJzT0g3NTRuWFhYYy1GNUxhTXZaRHI1Z2s1OEUwSFpqSzRQZkFvR3lMajBXYUIwRmVxbWcwVGFnSldfWEdyRmMwOXozT1dkTGxwaE5NTFlrXzVSQ0ZCN2k1dTdHTlZJaWtaczdoR1E?oc=5",
-    "h": "Adapazarı Akşam Haberleri Gazetesi",
+    "t": "Küresel elektronik ürünler giderek daha pahalı hale geliyor. - Vietnam.vn",
+    "src": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vSGUwVmMwQ09xUnJFOVlkUWNYN3hmSWcwekozMkg2NXAwbEdHeGV4TXJyc1RFdzNNb2lWdklkMmF4QnR1c0dJbWRKSFpCYUx6Q3EwQWNZQWM4VkxqWGExbGJ4MVF2UDBIMm16SXRwWQ?oc=5",
+    "h": "Vietnam.vn",
     "d": "2026-12-03"
    },
    {
@@ -2422,22 +2668,16 @@
     "d": "2026-12-03"
    },
    {
-    "t": "RAM fiyatları Samsung telefonlarını vurdu - ShiftDelete.Net",
-    "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YTmhpZERmUEoxdFFHNXVTdGF1d3FiQUJLMmFINnJYY2hJTVI3RnhTUm5hVURPUVVJY28tcElXV1pteEZfOTlCUU5aTFJfMjNxZ1h5cWpSaDJQdUlHbERFdVZXdzYtSVduLTE2VUFfZnE?oc=5",
-    "h": "ShiftDelete.Net",
-    "d": "2026-12-03"
-   },
-   {
-    "t": "GF Securities'e göre RAM fiyatları 2028'de yüzde 50, en fazla yüzde 75 düşecek - Pasquale Pillitteri",
-    "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVZbEFWUTdDbE1vZ1RaSFRPM25PcUlzY0tmeFI2WndhbVBrYUdHc3dwdXp5a3l0YjJjZWlHYnp2YUwtWXdCLXloSWxFR1BJOHVRRjgwM2g1Uk1uWE9fQ0VTa0pHWDlxcnZzRnlvMTRJVVZfSloxUWZfRm1yZ3RxUVBNQklUaU9WczhmYQ?oc=5",
-    "h": "Pasquale Pillitteri",
+    "t": "DRAM Prices Could Ease in 2028: What IT Buyers Should Do Now - TechRepublic",
+    "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVlwRlVMOVV2Q0lIdDNzMVlTRF9FZEtxbHRLN3lJWnFacWRlMlY4d1ZTTFZRVzRHZk1WWkhUUWFzTGY1UEVMNXJnaWczT3JrSzBGRllQanJ4NnFQazhmSjVqYm5WS2FtVjhUS3IzVWlIbDhNWFdMeEg3Q1dCTTVYSDQ0dlJFazlkWGc?oc=5",
+    "h": "TechRepublic",
     "d": "2026-12-02"
    },
    {
-    "t": "Samsung, Apple’ın indirim talebini reddetti - İstanbul Ticaret Gazetesi",
-    "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHJhNW9PRmh6Y2VqUG5MZ3NYNVBxSFBFOExVVGVTY0ZLc2hfWjZvdnZ6WGJoUlRxdTVCby1BSFduRTg2alRuLTB3ZlJ5WFhYTDBITnBsUHZPeU02S1VaRHVCTnBWVTBhQzVFby0yUmdQNXB5WWtLNUFBWUtuMkJWV0ZIUQ?oc=5",
-    "h": "İstanbul Ticaret Gazetesi",
-    "d": "2026-12-01"
+    "t": "Microsoft, Windows 11’deki M365 yardımcı Uygulamalarını Neden Kaldırdığını Açıkladı - ÇözümPark",
+    "src": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG5ZVEdaMEFzOVNGYlZjQXhXOHppTE1LODNBZ3NaZjlVWDJaTEtxYVkwal83QlVsSDVvQlM4VnVYWHJMS1Frc0NycHR0X0V5MjBOaENsSm5TcFdhejhWU3JkT2xHN19vd3FKaFlOWU9JOThLUVNXbk5sM2VlbU5mVGtZb19WcGVsZGNGZzRYOGpuTmlueVFCUlF3MkppWWhMTVp1YlliaUxlX0hj?oc=5",
+    "h": "ÇözümPark",
+    "d": "2026-12-02"
    }
   ]
  },

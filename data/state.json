@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:13:40.613Z",
+ "updated": "2026-12-05T01:40:49.344Z",
  "sys": [
   {
    "id": "ggt-ultima-dual5070",
@@ -16,11 +16,15 @@
    "oldPrice": 197987.06,
    "url": "https://www.gaming.gen.tr/urun/750588/ultima-dual5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 169999.01
+    },
+    {
+     "d": "2026-12-05",
      "p": 169999.01
     }
    ]
@@ -40,11 +44,15 @@
    "oldPrice": 194988.06,
    "url": "https://www.gaming.gen.tr/urun/650949/blade-5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 158999
+    },
+    {
+     "d": "2026-12-05",
      "p": 158999
     }
    ]
@@ -64,11 +72,15 @@
    "oldPrice": 211792.04,
    "url": "https://www.gaming.gen.tr/urun/662447/blade-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 183999
+    },
+    {
+     "d": "2026-12-05",
      "p": 183999
     }
    ]
@@ -87,11 +99,15 @@
    "price": 234999,
    "url": "https://www.gaming.gen.tr/urun/739374/carnage-ventus5070ti-amd-ryzen-7-7800x3d-tray-msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi-2/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 234999
+    },
+    {
+     "d": "2026-12-05",
      "p": 234999
     }
    ]
@@ -111,11 +127,15 @@
    "oldPrice": 187292.05,
    "url": "https://www.gaming.gen.tr/urun/682738/elite-5070-amd-ryzen-7-7800x3d-asus-prime-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 155399.01
+    },
+    {
+     "d": "2026-12-05",
      "p": 155399.01
     }
    ]
@@ -135,11 +155,15 @@
    "oldPrice": 201792.03,
    "url": "https://www.gaming.gen.tr/urun/687785/elite-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 183998.99
+    },
+    {
+     "d": "2026-12-05",
      "p": 183998.99
     }
    ]
@@ -159,12 +183,16 @@
    "oldPrice": 131592.04,
    "url": "https://www.gaming.gen.tr/urun/822716/elite-7500x3d-amd-ryzen-5-7500x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 113998.99
+    },
+    {
+     "d": "2026-12-05",
      "p": 113998.99
     }
    ]
@@ -184,11 +212,15 @@
    "oldPrice": 164591.04,
    "url": "https://www.gaming.gen.tr/urun/958656/elite-7700x3d-amd-ryzen-7-7700x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 149399.01
+    },
+    {
+     "d": "2026-12-05",
      "p": 149399.01
     }
    ]
@@ -208,11 +240,15 @@
    "oldPrice": 186791.04,
    "url": "https://www.gaming.gen.tr/urun/837632/elite-dual5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 156999
+    },
+    {
+     "d": "2026-12-05",
      "p": 156999
     }
    ]
@@ -232,12 +268,16 @@
    "oldPrice": 135092.04,
    "url": "https://www.gaming.gen.tr/urun/710299/gaming-5070-amd-ryzen-7-7800x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 116998.99
+    },
+    {
+     "d": "2026-12-05",
      "p": 116998.99
     }
    ]
@@ -257,12 +297,16 @@
    "oldPrice": 134892.04,
    "url": "https://www.gaming.gen.tr/urun/958664/gaming-7700x3d-amd-ryzen-7-7700x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-500gb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 117998.99
+    },
+    {
+     "d": "2026-12-05",
      "p": 117998.99
     }
    ]
@@ -282,11 +326,15 @@
    "oldPrice": 206590.03,
    "url": "https://www.gaming.gen.tr/urun/942570/gaming-9850x3d-amd-ryzen-7-9850x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 185899
+    },
+    {
+     "d": "2026-12-05",
      "p": 185899
     }
    ]
@@ -306,12 +354,16 @@
    "oldPrice": 130292.04,
    "url": "https://www.gaming.gen.tr/urun/876785/nova-7500x3d-amd-ryzen-5-7500x3d-tray-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 111998.98
+    },
+    {
+     "d": "2026-12-05",
      "p": 111998.98
     }
    ]
@@ -331,11 +383,15 @@
    "oldPrice": 231892.04,
    "url": "https://www.gaming.gen.tr/urun/856769/ultima-5070ti-amd-ryzen-7-7800x3d-tray-asus-prime-geforce-rtx-5070-ti-oc-16gb-32gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 207599
+    },
+    {
+     "d": "2026-12-05",
      "p": 207599
     }
    ]
@@ -354,12 +410,16 @@
    "oldPrice": 131791.05,
    "url": "https://www.gaming.gen.tr/urun/942714/ultima-5800x3d-amd-ryzen-7-5800x3d-10th-anniversary-edition-asus-dual-geforce-rtx-5070-oc-12gb-16gb-ram-1tb-m-2-ssd-sistem-tavsiyesi/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM · Eski platform (AM4/DDR4)",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 111999
+    },
+    {
+     "d": "2026-12-05",
      "p": 111999
     }
    ]
@@ -380,12 +440,16 @@
    "price": 118761.06,
    "url": "https://www.gamegaraj.com/oem-paketler/torqa-7a-rtx5070/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM · PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 118761.06
+    },
+    {
+     "d": "2026-12-05",
      "p": 118761.06
     }
    ]
@@ -406,12 +470,16 @@
    "price": 147654.1,
    "url": "https://www.gamegaraj.com/oem-paketler/kekre-ultra/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 147654.1
+    },
+    {
+     "d": "2026-12-05",
      "p": 147654.1
     }
    ]
@@ -432,12 +500,16 @@
    "price": 166505.17,
    "url": "https://www.gamegaraj.com/oem-paketler/holiday-rtx5070ti/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 166505.17
+    },
+    {
+     "d": "2026-12-05",
      "p": 166505.17
     }
    ]
@@ -458,12 +530,16 @@
    "price": 200805.2,
    "url": "https://www.gamegaraj.com/oem-paketler/thundercore-7a/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 200805.2
+    },
+    {
+     "d": "2026-12-05",
      "p": 200805.2
     }
    ]
@@ -484,12 +560,16 @@
    "price": 225081.79,
    "url": "https://www.gamegaraj.com/oem-paketler/kaos-7a/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 225081.79
+    },
+    {
+     "d": "2026-12-05",
      "p": 225081.79
     }
    ]
@@ -510,12 +590,16 @@
    "price": 154085.42,
    "url": "https://www.gamegaraj.com/oem-paketler/november-7a-rtx5070ti/",
    "source": "canli",
-   "checkedAt": "2026-12-04T19:12:48.117Z",
+   "checkedAt": "2026-12-05T01:39:42.027Z",
    "checkedBy": "cloud",
    "flag": "Tek 16 GB RAM · PSU Bronze · PSU markası yazmıyor",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 154085.42
+    },
+    {
+     "d": "2026-12-05",
      "p": 154085.42
     }
    ]
@@ -1085,6 +1169,10 @@
     {
      "d": "2026-12-04",
      "p": 21399
+    },
+    {
+     "d": "2026-12-05",
+     "p": 21399
     }
    ]
   },
@@ -1099,6 +1187,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 85999.01
+    },
+    {
+     "d": "2026-12-05",
      "p": 85999.01
     }
    ]
@@ -1115,6 +1207,10 @@
     {
      "d": "2026-12-04",
      "p": 29199
+    },
+    {
+     "d": "2026-12-05",
+     "p": 29199
     }
    ]
   },
@@ -1129,6 +1225,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 15299
+    },
+    {
+     "d": "2026-12-05",
      "p": 15299
     }
    ]
@@ -1145,6 +1245,10 @@
     {
      "d": "2026-12-04",
      "p": 77999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 77999
     }
    ]
   },
@@ -1159,6 +1263,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 84498.99
+    },
+    {
+     "d": "2026-12-05",
      "p": 84498.99
     }
    ]
@@ -1175,6 +1283,10 @@
     {
      "d": "2026-12-04",
      "p": 70999.01
+    },
+    {
+     "d": "2026-12-05",
+     "p": 70999.01
     }
    ]
   },
@@ -1189,6 +1301,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 71999
+    },
+    {
+     "d": "2026-12-05",
      "p": 71999
     }
    ]
@@ -1205,6 +1321,10 @@
     {
      "d": "2026-12-04",
      "p": 99999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 99999
     }
    ]
   },
@@ -1219,6 +1339,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 6199
+    },
+    {
+     "d": "2026-12-05",
      "p": 6199
     }
    ]
@@ -1235,6 +1359,10 @@
     {
      "d": "2026-12-04",
      "p": 6999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 6999
     }
    ]
   },
@@ -1249,6 +1377,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 6599
+    },
+    {
+     "d": "2026-12-05",
      "p": 6599
     }
    ]
@@ -1265,6 +1397,10 @@
     {
      "d": "2026-12-04",
      "p": 39999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 39999
     }
    ]
   },
@@ -1279,6 +1415,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 41999
+    },
+    {
+     "d": "2026-12-05",
      "p": 41999
     }
    ]
@@ -1295,6 +1435,10 @@
     {
      "d": "2026-12-04",
      "p": 8999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 8999
     }
    ]
   },
@@ -1309,6 +1453,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 8999
+    },
+    {
+     "d": "2026-12-05",
      "p": 8999
     }
    ]
@@ -1325,6 +1473,10 @@
     {
      "d": "2026-12-04",
      "p": 4999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4999
     }
    ]
   },
@@ -1339,6 +1491,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 5299
+    },
+    {
+     "d": "2026-12-05",
      "p": 5299
     }
    ]
@@ -1355,6 +1511,10 @@
     {
      "d": "2026-12-04",
      "p": 5699
+    },
+    {
+     "d": "2026-12-05",
+     "p": 5699
     }
    ]
   },
@@ -1369,6 +1529,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 2299
+    },
+    {
+     "d": "2026-12-05",
      "p": 2299
     }
    ]
@@ -1385,6 +1549,10 @@
     {
      "d": "2026-12-04",
      "p": 2999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2999
     }
    ]
   },
@@ -1399,6 +1567,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 3799
+    },
+    {
+     "d": "2026-12-05",
      "p": 3799
     }
    ]
@@ -1415,6 +1587,10 @@
     {
      "d": "2026-12-04",
      "p": 9799
+    },
+    {
+     "d": "2026-12-05",
+     "p": 9799
     }
    ]
   },
@@ -1429,6 +1605,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 2399
+    },
+    {
+     "d": "2026-12-05",
      "p": 2399
     }
    ]
@@ -1445,6 +1625,10 @@
     {
      "d": "2026-12-04",
      "p": 2399
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2399
     }
    ]
   },
@@ -1459,6 +1643,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 2699
+    },
+    {
+     "d": "2026-12-05",
      "p": 2699
     }
    ]
@@ -1775,6 +1963,10 @@
     {
      "d": "2026-12-04",
      "p": 42999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 42999
     }
    ]
   }
@@ -1847,7 +2039,7 @@
    ],
    "total": 150272,
    "missing": 0,
-   "checkedAt": "2026-12-04T19:13:40.610Z",
+   "checkedAt": "2026-12-05T01:40:47.869Z",
    "oemName": "Flow Bronze",
    "oemPrice": 146999,
    "oemStore": "incehesap",
@@ -1921,7 +2113,7 @@
    ],
    "total": 184272,
    "missing": 0,
-   "checkedAt": "2026-12-04T19:13:40.610Z",
+   "checkedAt": "2026-12-05T01:40:47.870Z",
    "oemName": "Holiday - RTX5070Ti",
    "oemPrice": 166505.17,
    "oemStore": "Game Garaj",
@@ -1995,7 +2187,7 @@
    ],
    "total": 187572,
    "missing": 0,
-   "checkedAt": "2026-12-04T19:13:40.610Z",
+   "checkedAt": "2026-12-05T01:40:47.870Z",
    "oemName": "MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar",
    "oemPrice": 239259,
    "oemStore": "MediaMarkt",
@@ -2004,7 +2196,7 @@
   }
  ],
  "verdict": {
-  "updated": "2026-12-04T19:13:40.611Z",
+  "updated": "2026-12-05T01:40:47.871Z",
   "confidence": "yüksek (4 site son 48 saatte canlı okundu; okunamayan: itopya, Sinerji, Vatan)",
   "timing": "takip",
   "headline": "5070 Ti için en mantıklı: Holiday - RTX5070Ti (Game Garaj) 166.505 TL. 12 GB yeterliyse Fayelle (incehesap) 130.999 TL. Fiyat geçmişi henüz kısa; birkaç gün daha izle.",
@@ -2070,7 +2262,7 @@
     "ELITE-7500X3D (Gaming.gen.tr) 113.999 TL",
     "GAMING-5070 (Gaming.gen.tr) 116.999 TL"
    ],
-   "updated": "2026-12-04T19:13:40.611Z"
+   "updated": "2026-12-05T01:40:49.343Z"
   },
   {
    "id": "tek-kanal-ram",
@@ -2220,8 +2412,8 @@
  ],
  "reports": [
   {
-   "title": "Piyasa durumu · 2026-12-04",
-   "date": "2026-12-04",
+   "title": "Piyasa durumu · 2026-12-05",
+   "date": "2026-12-05",
    "trend": {
     "RAM": "flat",
     "SSD": "flat",
@@ -2285,9 +2477,14 @@
      "src": "https://www.incehesap.com/antec-nx416l-argb-2x160mm-1x120mm-fanli-mesh-atx-type-c-beyaz-gaming-kasa-fiyati-93653/"
     },
     {
-     "h": "Adapazarı Akşam Haberleri Gazetesi · 2026-12-04",
-     "t": "Küresel RAM Krizi Büyüyor: 2027'de Akıllı Telefon Fiyatları Yüzde 30 Artabilir - Adapazarı Akşam Haberleri Gazetesi",
-     "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm1EMFNyU2FROWZkXzctYVVYdS1vVWwxU3JkUS1oVzlIcktSdzhDTTI5UXlleG9HSEpEeGNHdDBtU0FxQmtuUnNmQnBmdGJxQWFvS1ZLTVBYUHg4MlZfQ2o5bFgzY3lPdnl6aXYyaHVWLXM1SmtfYXpKVW9ZSUhFNHM3Zm5GMzlsOWFCaTNVaXhuLVpUX1gtN2xnVmlsNUxMLVVBSG4zTTBZdDZfcWxadzdzMmtQTXdTVmtUajFNVUlzOTDSAcgBQVVfeXFMTUt2WXJFNE9ucU14N01OMG9MRzFkSkxwRmU4dGZYZU53OU1rOWtfa0Vta1IxVG1LNGJEenJyYXRkWEplSk5KVzZSLVJ0ME1sV0UwTDJObG90djBpUExURHFhUTBwTjkzQlJSaVZVY25VT29hc1YwdndwS3VRVl90bkt2cWx1RFJYV1lrMkdiZ2RRSFUwRFVINEZJa0lqbzN0WE5xRlp1b19oa284V05JT0pLR3dfb0lNa3YwNEdJbGJGVGl1RFBjOXk?oc=5"
+     "h": "Teknoblog · 2026-12-04",
+     "t": "Xiaomi, Çin’de telefon fiyatlarını artırdı - Teknoblog",
+     "src": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2TTZkNzU4WmNSYUxqaFZVaVN3eVlLMmJkRE9ac0Z5YlAtazhCSUphNy1rUTJrNzkyYWxhZ1lkYmotVWgzQ3ZfUTBGR3JWNU93OUNaZ3VVc3RzTDExMjlfTnR2UU5QR29mLUwxWUhEOA?oc=5"
+    },
+    {
+     "h": "Vietnam.vn · 2026-12-04",
+     "t": "Bu parçanın fiyatı beş kat arttı; bir tanesinin fiyatı bir Honda SH scooter'ın fiyatına denk geliyor. - Vietnam.vn",
+     "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXF4amd5eHZGd29qMnRfMzJpNWFtV1c5UENyRFpOOFVHS0M2bU5ZR1ZiT0k0TXFBdWZ4Tnh3RGNxcEhEUng0VkpvUUdoMkV5TF9IcTJWSTZtQnpiQXRRTThxS0JhdF8zV2hmWmEwNDAzakZVMkVTTWZZWGFUaUlnOFZyaDNoQlN3bmphRA?oc=5"
     },
     {
      "h": "DonanımHaber · 2026-12-03",
@@ -2305,9 +2502,9 @@
      "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzJDZE9KWnJSZ1lDVHN6bmpJLTZ4d0FrekZrUGpzeU1tQjY0TnppX2p1eTRrTUpCNHVlMUxHdHRiV0tzRWNyVUNSalBCXzlHclVNcmV5NWhUaENsa0FmZXhkVzdiRmpmY3ZUbl9hVlg1U0RERWFjcjlXYWIxLXU2dW9ZbTZnWU1jR2F5NmJ1eDNUck5mNEtIbE5aUFpBNGtXdVZiWkZpbnXSAa4BQVVfeXFMUE90Z1habGpCYUtRTzFuVkRSdXFnMTZZdk14V0cxSXpwQ09PT19JeDVBSHlZM1ZxR290X2Y3VF9kb1pHYjdwZWc2dmg3dGd0d0ljT0lueDBfRm4tTFZ0alVnYzAzWUR0T1F4bG9lX20ybjMtYjdrT29xYl9FOXVBVEpzd1VaNldHQ19Vajc2dXZNM1c0a09mV18yNUhtNUsyckowSDdmSTlhXzk2YWZB?oc=5"
     },
     {
-     "h": "Adapazarı Akşam Haberleri Gazetesi · 2026-12-03",
-     "t": "Acer Swift Lite 14 Tanıtıldı: 990 Gramlık Dizüstü Bilgisayarın Fiyatı - Adapazarı Akşam Haberleri Gazetesi",
-     "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX2JCS0V3VVVwM185RlhJYTdZYmtyZi1GalVHLUpIOXg5RjZ4YnFXZE5fd2gzSVZsWXdjb0lWRGNKS2NoemJoWEozRFcwQmRuYklrd2lTTHlyc09INzU0blhYWGMtRjVMYU12WkRyNWdrNThFMEhaaks0UGZBb0d5TGowV2FCMEZlcW1nMFRhZ0pXX1hHckZjMDl6M09XZExscGhOTUxZa181UkNGQjdpNXU3R05WSWlrWnM3aEdR0gG-AUFVX3lxTFBfYkJLRXdVVXAzXzlGWElhN1lia3JmLUZqVUctSkg5eDlGNnhicVdkTl93aDNJVmxZd2NvSVZEY0pLY2h6YmhYSjNEVzBCZG5iSWt3aVNMeXJzT0g3NTRuWFhYYy1GNUxhTXZaRHI1Z2s1OEUwSFpqSzRQZkFvR3lMajBXYUIwRmVxbWcwVGFnSldfWEdyRmMwOXozT1dkTGxwaE5NTFlrXzVSQ0ZCN2k1dTdHTlZJaWtaczdoR1E?oc=5"
+     "h": "Vietnam.vn · 2026-12-03",
+     "t": "Küresel elektronik ürünler giderek daha pahalı hale geliyor. - Vietnam.vn",
+     "src": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vSGUwVmMwQ09xUnJFOVlkUWNYN3hmSWcwekozMkg2NXAwbEdHeGV4TXJyc1RFdzNNb2lWdklkMmF4QnR1c0dJbWRKSFpCYUx6Q3EwQWNZQWM4VkxqWGExbGJ4MVF2UDBIMm16SXRwWQ?oc=5"
     },
     {
      "h": "Invezz · 2026-12-03",
@@ -2320,19 +2517,14 @@
      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVpR3ROZGdKSEo3N0FsVGlidTFQMmtPdFpZMXgxc3NKSGNRSXZ0bkZfd080OWFmM0IweW5wY3IyTVJxRnFSU1c2NVMwYU16NTJaQXFOZ24wZElvR0lTalRxY3lqZC04Q1R4VTJsajAzVlA1NWZncHJDXzhpeHpWdFB3QVN2ZEpmLXhwVmk1OGg4TEdlclRIVDNPclYxdFE?oc=5"
     },
     {
-     "h": "ShiftDelete.Net · 2026-12-03",
-     "t": "RAM fiyatları Samsung telefonlarını vurdu - ShiftDelete.Net",
-     "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YTmhpZERmUEoxdFFHNXVTdGF1d3FiQUJLMmFINnJYY2hJTVI3RnhTUm5hVURPUVVJY28tcElXV1pteEZfOTlCUU5aTFJfMjNxZ1h5cWpSaDJQdUlHbERFdVZXdzYtSVduLTE2VUFfZnE?oc=5"
+     "h": "TechRepublic · 2026-12-02",
+     "t": "DRAM Prices Could Ease in 2028: What IT Buyers Should Do Now - TechRepublic",
+     "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVlwRlVMOVV2Q0lIdDNzMVlTRF9FZEtxbHRLN3lJWnFacWRlMlY4d1ZTTFZRVzRHZk1WWkhUUWFzTGY1UEVMNXJnaWczT3JrSzBGRllQanJ4NnFQazhmSjVqYm5WS2FtVjhUS3IzVWlIbDhNWFdMeEg3Q1dCTTVYSDQ0dlJFazlkWGc?oc=5"
     },
     {
-     "h": "Pasquale Pillitteri · 2026-12-02",
-     "t": "GF Securities'e göre RAM fiyatları 2028'de yüzde 50, en fazla yüzde 75 düşecek - Pasquale Pillitteri",
-     "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVZbEFWUTdDbE1vZ1RaSFRPM25PcUlzY0tmeFI2WndhbVBrYUdHc3dwdXp5a3l0YjJjZWlHYnp2YUwtWXdCLXloSWxFR1BJOHVRRjgwM2g1Uk1uWE9fQ0VTa0pHWDlxcnZzRnlvMTRJVVZfSloxUWZfRm1yZ3RxUVBNQklUaU9WczhmYQ?oc=5"
-    },
-    {
-     "h": "İstanbul Ticaret Gazetesi · 2026-12-01",
-     "t": "Samsung, Apple’ın indirim talebini reddetti - İstanbul Ticaret Gazetesi",
-     "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHJhNW9PRmh6Y2VqUG5MZ3NYNVBxSFBFOExVVGVTY0ZLc2hfWjZvdnZ6WGJoUlRxdTVCby1BSFduRTg2alRuLTB3ZlJ5WFhYTDBITnBsUHZPeU02S1VaRHVCTnBWVTBhQzVFby0yUmdQNXB5WWtLNUFBWUtuMkJWV0ZIUQ?oc=5"
+     "h": "ÇözümPark · 2026-12-02",
+     "t": "Microsoft, Windows 11’deki M365 yardımcı Uygulamalarını Neden Kaldırdığını Açıkladı - ÇözümPark",
+     "src": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG5ZVEdaMEFzOVNGYlZjQXhXOHppTE1LODNBZ3NaZjlVWDJaTEtxYVkwal83QlVsSDVvQlM4VnVYWHJMS1Frc0NycHR0X0V5MjBOaENsSm5TcFdhejhWU3JkT2xHN19vd3FKaFlOWU9JOThLUVNXbk5sM2VlbU5mVGtZb19WcGVsZGNGZzRYOGpuTmlueVFCUlF3MkppWWhMTVp1YlliaUxlX0hj?oc=5"
     }
    ],
    "verdict": "Son 7 günde RAM yatay, SSD yatay, ekran kartı yatay, işlemci yatay. Parça tarafında baskı yok; acele etmeden takip etmek mantıklı."
@@ -2340,7 +2532,7 @@
  ],
  "gece": null,
  "status": {
-  "lastCloud": "2026-12-04T19:12:48.117Z",
+  "lastCloud": "2026-12-05T01:39:42.027Z",
   "lastLocal": "2026-12-04T08:46:00.072Z",
   "sites": [
    {
@@ -2348,16 +2540,16 @@
     "name": "Gaming.gen.tr",
     "via": "cloud",
     "state": "ok",
-    "lastOk": "2026-12-04T19:12:48.117Z",
-    "note": "Son canlı okuma 12-04 19:12 UTC, buluttan: 15 sistem, 30 parça"
+    "lastOk": "2026-12-05T01:39:42.027Z",
+    "note": "Son canlı okuma 12-05 01:39 UTC, buluttan: 15 sistem, 30 parça"
    },
    {
     "key": "gg",
     "name": "Game Garaj",
     "via": "cloud",
     "state": "ok",
-    "lastOk": "2026-12-04T19:12:48.117Z",
-    "note": "Son canlı okuma 12-04 19:12 UTC, buluttan: 6 sistem"
+    "lastOk": "2026-12-05T01:39:42.027Z",
+    "note": "Son canlı okuma 12-05 01:39 UTC, buluttan: 6 sistem"
    },
    {
     "key": "ih",
@@ -2441,6 +2633,10 @@
    },
    {
     "at": "2026-12-04T19:13:40.612Z",
+    "msg": "Gaming.gen.tr buluttan: 15 sistem, 30 parça · Game Garaj buluttan: 6 sistem"
+   },
+   {
+    "at": "2026-12-05T01:40:49.343Z",
     "msg": "Gaming.gen.tr buluttan: 15 sistem, 30 parça · Game Garaj buluttan: 6 sistem"
    }
   ]
