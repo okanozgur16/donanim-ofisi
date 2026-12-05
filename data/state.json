@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:32:06.172Z",
+ "updated": "2026-12-05T08:30:16.013Z",
  "sys": [
   {
    "id": "ggt-ultima-dual5070",
@@ -613,17 +613,21 @@
    "ram": "16 GB DDR5",
    "ramGB": 16,
    "ssd": "1 TB",
-   "price": 139999,
-   "inst": "12 Ay × 15.862 TL",
+   "price": 146649,
+   "inst": "12 Ay × 16.494 TL",
    "url": "https://www.incehesap.com/genesis-ultra-oem-paket-fiyati-80903/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
      "p": 139999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 146649
     }
    ]
   },
@@ -637,15 +641,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 144999,
-   "inst": "12 Ay × 16.429 TL",
+   "inst": "12 Ay × 16.309 TL",
    "url": "https://www.incehesap.com/eclipse-v2-oem-paket-fiyati-95255/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 144999
+    },
+    {
+     "d": "2026-12-05",
      "p": 144999
     }
    ]
@@ -660,15 +668,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 112999,
-   "inst": "12 Ay × 12.803 TL",
+   "inst": "12 Ay × 12.710 TL",
    "url": "https://www.incehesap.com/shengo-oem-paket-fiyati-81937/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 112999
+    },
+    {
+     "d": "2026-12-05",
      "p": 112999
     }
    ]
@@ -682,17 +694,21 @@
    "ram": "16 GB DDR5",
    "ramGB": 16,
    "ssd": "1 TB",
-   "price": 125999,
-   "inst": "12 Ay × 14.276 TL",
+   "price": 117999,
+   "inst": "12 Ay × 13.272 TL",
    "url": "https://www.incehesap.com/spatha-oem-paket-fiyati-60385/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:33:52.900Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
-   "flag": "Tek 16 GB RAM · Satışta görünmüyor",
+   "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
      "p": 125999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 117999
     }
    ]
   },
@@ -705,17 +721,21 @@
    "ram": "16 GB DDR5",
    "ramGB": 16,
    "ssd": "1 TB",
-   "price": 120999,
-   "inst": "12 Ay × 13.709 TL",
+   "price": 127649,
+   "inst": "12 Ay × 14.357 TL",
    "url": "https://www.incehesap.com/majesty-bronz-oem-paket-fiyati-43300/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
      "p": 120999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 127649
     }
    ]
   },
@@ -730,14 +750,18 @@
    "ramMods": "2x16",
    "ssd": "1 TB",
    "price": 150999,
-   "inst": "12 Ay × 17.108 TL",
+   "inst": "12 Ay × 16.984 TL",
    "url": "https://www.incehesap.com/indirim-kaplani-v3-oem-paket-fiyati-47971/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 150999
+    },
+    {
+     "d": "2026-12-05",
      "p": 150999
     }
    ]
@@ -752,15 +776,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 116999,
-   "inst": "12 Ay × 13.256 TL",
+   "inst": "12 Ay × 13.160 TL",
    "url": "https://www.incehesap.com/catalyst-x-oem-paket-fiyati-95236/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 116999
+    },
+    {
+     "d": "2026-12-05",
      "p": 116999
     }
    ]
@@ -775,15 +803,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 127999,
-   "inst": "12 Ay × 14.502 TL",
+   "inst": "12 Ay × 14.397 TL",
    "url": "https://www.incehesap.com/phantom-thunder-oem-paket-fiyati-76127/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 127999
+    },
+    {
+     "d": "2026-12-05",
      "p": 127999
     }
    ]
@@ -798,16 +830,20 @@
    "ramGB": 32,
    "ramMods": "2x16",
    "ssd": "1 TB",
-   "price": 146999,
-   "inst": "12 Ay × 16.655 TL",
+   "price": 153649,
+   "inst": "12 Ay × 17.282 TL",
    "url": "https://www.incehesap.com/flow-bronze-oem-paket-fiyati-50390/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
      "p": 146999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 153649
     }
    ]
   },
@@ -821,16 +857,20 @@
    "ramGB": 32,
    "ramMods": "2x16",
    "ssd": "1 TB",
-   "price": 148999,
-   "inst": "12 Ay × 16.882 TL",
+   "price": 155649,
+   "inst": "12 Ay × 17.507 TL",
    "url": "https://www.incehesap.com/yahel-row-v2-oem-paket-fiyati-83478/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
      "p": 148999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 155649
     }
    ]
   },
@@ -845,14 +885,18 @@
    "ramMods": "2x16",
    "ssd": "1 TB",
    "price": 185999,
-   "inst": "12 Ay × 21.074 TL",
+   "inst": "12 Ay × 20.920 TL",
    "url": "https://www.incehesap.com/quinn-5070-ti-oem-paket-fiyati-42679/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 185999
+    },
+    {
+     "d": "2026-12-05",
      "p": 185999
     }
    ]
@@ -867,15 +911,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 116999,
-   "inst": "12 Ay × 13.256 TL",
+   "inst": "12 Ay × 13.160 TL",
    "url": "https://www.incehesap.com/notorious-oem-paket-fiyati-62721/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 116999
+    },
+    {
+     "d": "2026-12-05",
      "p": 116999
     }
    ]
@@ -890,16 +938,20 @@
    "ramGB": 32,
    "ramMods": "2x16",
    "ssd": "1 TB",
-   "price": 130999,
-   "inst": "12 Ay × 14.842 TL",
+   "price": 137649,
+   "inst": "12 Ay × 15.482 TL",
    "url": "https://www.incehesap.com/fayelle-oem-paket-fiyati-43358/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
      "p": 130999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 137649
     }
    ]
   },
@@ -913,15 +965,19 @@
    "ramGB": 16,
    "ssd": "512 GB",
    "price": 118999,
-   "inst": "12 Ay × 13.483 TL",
+   "inst": "12 Ay × 13.385 TL",
    "url": "https://www.incehesap.com/wind-force-5070-oem-paket-fiyati-38568/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 118999
+    },
+    {
+     "d": "2026-12-05",
      "p": 118999
     }
    ]
@@ -936,15 +992,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 155999,
-   "inst": "12 Ay × 17.675 TL",
+   "inst": "12 Ay × 17.546 TL",
    "url": "https://www.incehesap.com/nihilstein-creator-oem-paket-fiyati-56511/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 155999
+    },
+    {
+     "d": "2026-12-05",
      "p": 155999
     }
    ]
@@ -959,15 +1019,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 186999,
-   "inst": "12 Ay × 21.187 TL",
+   "inst": "12 Ay × 21.033 TL",
    "url": "https://www.incehesap.com/shadow-strike-oem-paket-fiyati-76109/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 186999
+    },
+    {
+     "d": "2026-12-05",
      "p": 186999
     }
    ]
@@ -982,15 +1046,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 122999,
-   "inst": "12 Ay × 13.936 TL",
+   "inst": "12 Ay × 13.834 TL",
    "url": "https://www.incehesap.com/tubiq-oem-paket-fiyati-80914/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 122999
+    },
+    {
+     "d": "2026-12-05",
      "p": 122999
     }
    ]
@@ -1005,15 +1073,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 164999,
-   "inst": "12 Ay × 18.695 TL",
+   "inst": "12 Ay × 18.558 TL",
    "url": "https://www.incehesap.com/inferno-gold-oem-paket-fiyati-95249/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 164999
+    },
+    {
+     "d": "2026-12-05",
      "p": 164999
     }
    ]
@@ -1028,15 +1100,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 156999,
-   "inst": "12 Ay × 17.788 TL",
+   "inst": "12 Ay × 17.659 TL",
    "url": "https://www.incehesap.com/horizon-elite-oem-paket-fiyati-95252/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 156999
+    },
+    {
+     "d": "2026-12-05",
      "p": 156999
     }
    ]
@@ -1051,15 +1127,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 107999,
-   "inst": "12 Ay × 12.236 TL",
+   "inst": "12 Ay × 12.147 TL",
    "url": "https://www.incehesap.com/synergy-pro-oem-paket-fiyati-95234/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 107999
+    },
+    {
+     "d": "2026-12-05",
      "p": 107999
     }
    ]
@@ -1074,15 +1154,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 173999,
-   "inst": "12 Ay × 19.714 TL",
+   "inst": "12 Ay × 19.571 TL",
    "url": "https://www.incehesap.com/hyper-blaze-oem-paket-fiyati-76077/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 173999
+    },
+    {
+     "d": "2026-12-05",
      "p": 173999
     }
    ]
@@ -1097,15 +1181,19 @@
    "ramGB": 16,
    "ssd": "1 TB",
    "price": 184999,
-   "inst": "12 Ay × 20.961 TL",
+   "inst": "12 Ay × 20.808 TL",
    "url": "https://www.incehesap.com/helios-platinum-oem-paket-fiyati-48972/",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "flag": "Tek 16 GB RAM",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 184999
+    },
+    {
+     "d": "2026-12-05",
      "p": 184999
     }
    ]
@@ -1125,11 +1213,15 @@
    "price": 156999,
    "url": "https://www.mediamarkt.com.tr/tr/product/_xperion-acheron-amd-ryzen-7-7800x3d-rgb-lcu360-asus-b850-wifi-asus-dual-rtx5070-12g-32-gb-ddr5-ram-1tb-m2-ssd-850w-fdos-gaming-masaustu-bilgisayar-1253701.html",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
+     "p": 156999
+    },
+    {
+     "d": "2026-12-05",
      "p": 156999
     }
    ]
@@ -1146,12 +1238,108 @@
    "price": 239259,
    "url": "https://www.mediamarkt.com.tr/tr/product/_msi-mpg-infinite-z3-x3d-9nvrr7-848eu-rtx5070ti-16gb-ventus-3x-oc-gaming-amd-ryzen-7-g9800x3d-32-gb-ram-1-tb-ssd-windows-11-home-masaustu-bilgisayar-181680591.html",
    "source": "canli",
-   "checkedAt": "2026-12-04T08:46:00.072Z",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
    "checkedBy": "pc",
    "history": [
     {
      "d": "2026-12-04",
      "p": 239259
+    },
+    {
+     "d": "2026-12-05",
+     "p": 239259
+    }
+   ]
+  },
+  {
+   "id": "ih-exodus-pro",
+   "store": "incehesap",
+   "name": "Exodus Pro",
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070 Ti",
+   "ram": "16 GB DDR5",
+   "ramGB": 16,
+   "ssd": "1 TB",
+   "price": 148999,
+   "inst": "12 Ay × 16.759 TL",
+   "url": "https://www.incehesap.com/exodus-pro-oem-paket-fiyati-95203/",
+   "source": "canli",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
+   "checkedBy": "pc",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 148999
+    }
+   ]
+  },
+  {
+   "id": "ih-nihilstein-elite-sf",
+   "store": "incehesap",
+   "name": "Nihilstein Elite - SF",
+   "cpu": "Ryzen 7 7800X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB DDR5",
+   "ramGB": 16,
+   "ssd": "1 TB",
+   "price": 137649,
+   "inst": "12 Ay × 15.482 TL",
+   "url": "https://www.incehesap.com/nihilstein-elite-sf-oem-paket-fiyati-42332/",
+   "source": "canli",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
+   "checkedBy": "pc",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 137649
+    }
+   ]
+  },
+  {
+   "id": "ih-ozan-sihay",
+   "store": "incehesap",
+   "name": "Ozan Sihay",
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB DDR5",
+   "ramGB": 16,
+   "ssd": "1 TB",
+   "price": 117999,
+   "inst": "12 Ay × 13.272 TL",
+   "url": "https://www.incehesap.com/ozan-sihay-oem-paket-fiyati-50392/",
+   "source": "canli",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
+   "checkedBy": "pc",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 117999
+    }
+   ]
+  },
+  {
+   "id": "ih-zodiak-gold",
+   "store": "incehesap",
+   "name": "Zodiak Gold",
+   "cpu": "Ryzen 5 7500X3D",
+   "gpu": "RTX 5070",
+   "ram": "16 GB DDR5",
+   "ramGB": 16,
+   "ssd": "1 TB",
+   "price": 120999,
+   "inst": "12 Ay × 13.609 TL",
+   "url": "https://www.incehesap.com/zodiak-gold-oem-paket-fiyati-63849/",
+   "source": "canli",
+   "checkedAt": "2026-12-05T08:29:02.625Z",
+   "checkedBy": "pc",
+   "flag": "Tek 16 GB RAM",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 120999
     }
    ]
   }
@@ -1652,21 +1840,6 @@
    ]
   },
   {
-   "id": "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming",
-   "key": "gpu-5070",
-   "cat": "Ekran kartı",
-   "name": "GAINWARD GeForce RTX5070 PYTHON III 12GB GDDR7 192Bit Gaming (Oyuncu) Ekran Kartı",
-   "store": "incehesap",
-   "price": 65999,
-   "url": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/",
-   "history": [
-    {
-     "d": "2026-12-04",
-     "p": 65999
-    }
-   ]
-  },
-  {
    "id": "ih-gpu-5070-gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ne75070s19k",
    "key": "gpu-5070",
    "cat": "Ekran kartı",
@@ -1678,21 +1851,10 @@
     {
      "d": "2026-12-04",
      "p": 66999
-    }
-   ]
-  },
-  {
-   "id": "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-",
-   "key": "ssd-1tb",
-   "cat": "SSD",
-   "name": "Kingston NV3 SNV3S/1000G 1TB 6000/4000MB/s Gen 4x4 NVMe SSD Disk",
-   "store": "incehesap",
-   "price": 8999,
-   "url": "https://www.incehesap.com/kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-disk-fiyati-74238/",
-   "history": [
+    },
     {
-     "d": "2026-12-04",
-     "p": 8999
+     "d": "2026-12-05",
+     "p": 66999
     }
    ]
   },
@@ -1702,12 +1864,16 @@
    "cat": "Ekran kartı",
    "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
    "store": "incehesap",
-   "price": 122139,
+   "price": 122169,
    "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
    "history": [
     {
      "d": "2026-12-04",
      "p": 122139
+    },
+    {
+     "d": "2026-12-05",
+     "p": 122169
     }
    ]
   },
@@ -1722,6 +1888,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 24699
+    },
+    {
+     "d": "2026-12-05",
      "p": 24699
     }
    ]
@@ -1738,6 +1908,10 @@
     {
      "d": "2026-12-04",
      "p": 219199
+    },
+    {
+     "d": "2026-12-05",
+     "p": 219199
     }
    ]
   },
@@ -1752,6 +1926,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 14359
+    },
+    {
+     "d": "2026-12-05",
      "p": 14359
     }
    ]
@@ -1768,6 +1946,10 @@
     {
      "d": "2026-12-04",
      "p": 4799
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4799
     }
    ]
   },
@@ -1782,6 +1964,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 4899
+    },
+    {
+     "d": "2026-12-05",
      "p": 4899
     }
    ]
@@ -1798,6 +1984,10 @@
     {
      "d": "2026-12-04",
      "p": 4899
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4899
     }
    ]
   },
@@ -1812,6 +2002,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 40189
+    },
+    {
+     "d": "2026-12-05",
      "p": 40189
     }
    ]
@@ -1828,6 +2022,10 @@
     {
      "d": "2026-12-04",
      "p": 4679
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4679
     }
    ]
   },
@@ -1842,6 +2040,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 5299
+    },
+    {
+     "d": "2026-12-05",
      "p": 5299
     }
    ]
@@ -1858,6 +2060,10 @@
     {
      "d": "2026-12-04",
      "p": 5699
+    },
+    {
+     "d": "2026-12-05",
+     "p": 5699
     }
    ]
   },
@@ -1872,6 +2078,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-05",
      "p": 1999
     }
    ]
@@ -1888,6 +2098,10 @@
     {
      "d": "2026-12-04",
      "p": 1999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1999
     }
    ]
   },
@@ -1902,6 +2116,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 2299
+    },
+    {
+     "d": "2026-12-05",
      "p": 2299
     }
    ]
@@ -1918,21 +2136,10 @@
     {
      "d": "2026-12-04",
      "p": 2399
-    }
-   ]
-  },
-  {
-   "id": "ih-cooler-james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-i-slemci-sog",
-   "key": "cooler",
-   "cat": "Soğutucu",
-   "name": "James Donkey Lugis JDC240 ARGB 240mm Beyaz Sıvı İşlemci Soğutucu AM5 ve LGA1700 Uyumlu",
-   "store": "incehesap",
-   "price": 2899,
-   "url": "https://www.incehesap.com/james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-islemci-sogutucu-am5-ve-lga1700-uyumlu-fiyati-90684/",
-   "history": [
+    },
     {
-     "d": "2026-12-04",
-     "p": 2899
+     "d": "2026-12-05",
+     "p": 2399
     }
    ]
   },
@@ -1947,6 +2154,10 @@
    "history": [
     {
      "d": "2026-12-04",
+     "p": 3719
+    },
+    {
+     "d": "2026-12-05",
      "p": 3719
     }
    ]
@@ -1969,6 +2180,51 @@
      "p": 42999
     }
    ]
+  },
+  {
+   "id": "ih-cpu-7800x3d-amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-a",
+   "key": "cpu-7800x3d",
+   "cat": "İşlemci",
+   "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
+   "store": "incehesap",
+   "price": 17799,
+   "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 17799
+    }
+   ]
+  },
+  {
+   "id": "ih-gpu-5070ti-gainward-geforce-rtx-5070-ti-phoenix-s-16gb-gddr7-256bit-gam",
+   "key": "gpu-5070ti",
+   "cat": "Ekran kartı",
+   "name": "GAINWARD Geforce RTX 5070 Ti Phoenix-S 16GB GDDR7 256bit Gaming (Oyuncu) Ekran Kartı",
+   "store": "incehesap",
+   "price": 96999,
+   "url": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 96999
+    }
+   ]
+  },
+  {
+   "id": "ih-cooler-msi-mag-coreliquid-a13-240-240mm-siyah-islemci-sivi-sogutucu",
+   "key": "cooler",
+   "cat": "Soğutucu",
+   "name": "MSI MAG CORELIQUID A13 240 240mm Siyah işlemci Sıvı Soğutucu",
+   "store": "incehesap",
+   "price": 3749,
+   "url": "https://www.incehesap.com/msi-mag-coreliquid-a13-240-240mm-siyah-islemci-sivi-sogutucu-fiyati-76747/",
+   "history": [
+    {
+     "d": "2026-12-05",
+     "p": 3749
+    }
+   ]
   }
  ],
  "builds": [
@@ -1978,10 +2234,10 @@
    "parts": [
     {
      "cat": "İşlemci",
-     "name": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci",
-     "price": 21399,
-     "store": "Gaming.gen.tr",
-     "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+     "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
+     "price": 17799,
+     "store": "incehesap",
+     "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/"
     },
     {
      "cat": "Anakart",
@@ -1992,10 +2248,10 @@
     },
     {
      "cat": "Ekran kartı",
-     "name": "GAINWARD GeForce RTX5070 PYTHON III 12GB GDDR7 192Bit Gaming (Oyuncu) Ekran Kartı",
-     "price": 65999,
+     "name": "GAINWARD RTX5070 PYTHON III OC 12GB GDDR7 192Bit (NE75070S19K9-GB2050T) Ekran Kartı",
+     "price": 66999,
      "store": "incehesap",
-     "url": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/"
+     "url": "https://www.incehesap.com/gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ekran-karti-fiyati-87183/"
     },
     {
      "cat": "RAM",
@@ -2037,14 +2293,14 @@
      "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
     }
    ],
-   "total": 150272,
+   "total": 147672,
    "missing": 0,
-   "checkedAt": "2026-12-05T02:32:06.170Z",
-   "oemName": "Flow Bronze",
-   "oemPrice": 146999,
-   "oemStore": "incehesap",
-   "oemUrl": "https://www.incehesap.com/flow-bronze-oem-paket-fiyati-50390/",
-   "note": "Parça parça 150.272 TL, en ucuz hazır Flow Bronze (incehesap) 146.999 TL: hazır 3.273 TL ucuz."
+   "checkedAt": "2026-12-05T08:30:15.970Z",
+   "oemName": "KEKRE ULTRA",
+   "oemPrice": 147654.1,
+   "oemStore": "Game Garaj",
+   "oemUrl": "https://www.gamegaraj.com/oem-paketler/kekre-ultra/",
+   "note": "Parça parça 147.672 TL, en ucuz hazır KEKRE ULTRA (Game Garaj) 147.654 TL: hazır 18 TL ucuz."
   },
   {
    "id": "b2-7800x3d-5070ti",
@@ -2052,10 +2308,10 @@
    "parts": [
     {
      "cat": "İşlemci",
-     "name": "AMD Ryzen 7 7800X3D Tray 5.0GHz 8 Çekirdek 96MB Önbellek Soket AM5 İşlemci",
-     "price": 21399,
-     "store": "Gaming.gen.tr",
-     "url": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+     "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
+     "price": 17799,
+     "store": "incehesap",
+     "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/"
     },
     {
      "cat": "Anakart",
@@ -2066,10 +2322,10 @@
     },
     {
      "cat": "Ekran kartı",
-     "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-     "price": 99999,
-     "store": "Gaming.gen.tr",
-     "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+     "name": "GAINWARD Geforce RTX 5070 Ti Phoenix-S 16GB GDDR7 256bit Gaming (Oyuncu) Ekran Kartı",
+     "price": 96999,
+     "store": "incehesap",
+     "url": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/"
     },
     {
      "cat": "RAM",
@@ -2111,14 +2367,14 @@
      "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
     }
    ],
-   "total": 184272,
+   "total": 177672,
    "missing": 0,
-   "checkedAt": "2026-12-05T02:32:06.170Z",
+   "checkedAt": "2026-12-05T08:30:15.970Z",
    "oemName": "Holiday - RTX5070Ti",
    "oemPrice": 166505.17,
    "oemStore": "Game Garaj",
    "oemUrl": "https://www.gamegaraj.com/oem-paketler/holiday-rtx5070ti/",
-   "note": "Parça parça 184.272 TL, en ucuz hazır Holiday - RTX5070Ti (Game Garaj) 166.505 TL: hazır 17.767 TL ucuz."
+   "note": "Parça parça 177.672 TL, en ucuz hazır Holiday - RTX5070Ti (Game Garaj) 166.505 TL: hazır 11.167 TL ucuz."
   },
   {
    "id": "b3-9800x3d-5070ti",
@@ -2140,10 +2396,10 @@
     },
     {
      "cat": "Ekran kartı",
-     "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 256 Bit DLSS 4 Ekran Kartı",
-     "price": 99999,
-     "store": "Gaming.gen.tr",
-     "url": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+     "name": "GAINWARD Geforce RTX 5070 Ti Phoenix-S 16GB GDDR7 256bit Gaming (Oyuncu) Ekran Kartı",
+     "price": 96999,
+     "store": "incehesap",
+     "url": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/"
     },
     {
      "cat": "RAM",
@@ -2185,21 +2441,21 @@
      "note": "Ekran kartı uzunluğunun sığdığını kontrol et"
     }
    ],
-   "total": 187572,
+   "total": 184572,
    "missing": 0,
-   "checkedAt": "2026-12-05T02:32:06.170Z",
+   "checkedAt": "2026-12-05T08:30:15.970Z",
    "oemName": "MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar",
    "oemPrice": 239259,
    "oemStore": "MediaMarkt",
    "oemUrl": "https://www.mediamarkt.com.tr/tr/product/_msi-mpg-infinite-z3-x3d-9nvrr7-848eu-rtx5070ti-16gb-ventus-3x-oc-gaming-amd-ryzen-7-g9800x3d-32-gb-ram-1-tb-ssd-windows-11-home-masaustu-bilgisayar-181680591.html",
-   "note": "Parça parça 187.572 TL, en ucuz hazır MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar (MediaMarkt) 239.259 TL: parça parça 51.687 TL ucuz."
+   "note": "Parça parça 184.572 TL, en ucuz hazır MSI MPG Infinite Z3 X3D 9NVRR7-848EU RTX5070Ti 16GB Ventus 3X OC Gaming AMD Ryzen 7 g9800X3D 32 GB RAM 1 TB SSD Windows 11 Home Masaüstü Bilgisayar (MediaMarkt) 239.259 TL: parça parça 54.687 TL ucuz."
   }
  ],
  "verdict": {
-  "updated": "2026-12-05T02:32:06.171Z",
-  "confidence": "yüksek (4 site son 48 saatte canlı okundu; okunamayan: itopya, Sinerji, Vatan)",
+  "updated": "2026-12-05T08:30:16.011Z",
+  "confidence": "yüksek (7 site son 48 saatte canlı okundu)",
   "timing": "takip",
-  "headline": "5070 Ti için en mantıklı: Holiday - RTX5070Ti (Game Garaj) 166.505 TL. 12 GB yeterliyse Fayelle (incehesap) 130.999 TL. Fiyat geçmişi henüz kısa; birkaç gün daha izle.",
+  "headline": "5070 Ti için en mantıklı: Holiday - RTX5070Ti (Game Garaj) 166.505 TL. 12 GB yeterliyse Fayelle (incehesap) 137.649 TL. Fiyat geçmişi henüz kısa; birkaç gün daha izle.",
   "pick": {
    "name": "Holiday - RTX5070Ti",
    "store": "Game Garaj",
@@ -2209,7 +2465,7 @@
    "why": [
     "Canlı verideki en ucuz 5070 Ti + X3D + 32 GB (2x16) sistem",
     "Sonraki en ucuz ELITE-5070TI (Gaming.gen.tr) 17.494 TL daha pahalı",
-    "Aynı sınıfı parça parça toplamaktan 17.767 TL ucuz",
+    "Aynı sınıfı parça parça toplamaktan 11.167 TL ucuz",
     "16 GB VRAM 2K/4K'da uzun vadede daha güvenli"
    ],
    "check": "PSU (850W 80+ Bronze) markasını sor, mümkünse markalı Gold iste."
@@ -2218,24 +2474,24 @@
    "name": "Fayelle",
    "store": "incehesap",
    "spec": "Ryzen 5 7500X3D · RTX 5070 · 32 GB (2x16) DDR5 · 1 TB",
-   "price": 130999,
+   "price": 137649,
    "url": "https://www.incehesap.com/fayelle-oem-paket-fiyati-43358/",
    "why": [
     "Canlı verideki en ucuz 5070 + X3D + 32 GB (2x16) sistem",
-    "Sonraki en ucuz Flow Bronze (incehesap) 16.000 TL daha pahalı",
-    "Aynı sınıfı parça parça toplamaktan 19.273 TL ucuz",
+    "Sonraki en ucuz KEKRE ULTRA (Game Garaj) 10.005 TL daha pahalı",
+    "Aynı sınıfı parça parça toplamaktan 10.023 TL ucuz",
     "12 GB VRAM 2K için yeterli, 4K'da sınırda",
-    "Taksit: 12 Ay × 14.842 TL"
+    "Taksit: 12 Ay × 15.482 TL"
    ],
    "check": "güç kaynağının marka ve modelini sor; anakart modelini sor (RAM ve M.2 yuvası sayısı için)."
   },
   "manual": {
    "decision": "hazir",
-   "why": "7800X3D + RTX 5070: parça 150.272 TL / hazır 146.999 TL → hazır 3.273 TL ucuz. 7800X3D + RTX 5070 Ti: parça 184.272 TL / hazır 166.505 TL → hazır 17.767 TL ucuz. 9800X3D + RTX 5070 Ti: parça 187.572 TL / hazır 239.259 TL → parça 51.687 TL ucuz."
+   "why": "7800X3D + RTX 5070: parça 147.672 TL / hazır 147.654 TL → hazır 18 TL ucuz. 7800X3D + RTX 5070 Ti: parça 177.672 TL / hazır 166.505 TL → hazır 11.167 TL ucuz. 9800X3D + RTX 5070 Ti: parça 184.572 TL / hazır 239.259 TL → parça 54.687 TL ucuz."
   },
   "avoid": [
    {
-    "name": "Tek 16 GB RAM'li paketler (23 adet, Synergy Pro, NOVA-7500X3D, ULTIMA-5800X3D…)",
+    "name": "Tek 16 GB RAM'li paketler (28 adet, Synergy Pro, NOVA-7500X3D, ULTIMA-5800X3D…)",
     "why": "107.999 TL'den başlıyor ama tek modül; X3D'de çift kanal kaybı ve sonradan ~20 bin TL RAM masrafı."
    },
    {
@@ -2244,7 +2500,6 @@
    }
   ],
   "caveats": [
-   "itopya, Sinerji, Vatan şu an okunamıyor (bot koruması)",
    "Montaj ve Windows lisansı dahil değil"
   ]
  },
@@ -2253,7 +2508,7 @@
    "id": "oto-ram",
    "lvl": "h",
    "title": "Tek modül RAM yaygınlığı",
-   "text": "Takip edilen 44 canlı sistemin 23 tanesi tek 16 GB modülle geliyor. X3D işlemcide çift kanal (2x16) önemli; bu paketleri fiyat karşılaştırmasına dahil etmiyorum.",
+   "text": "Takip edilen 49 canlı sistemin 28 tanesi tek 16 GB modülle geliyor. X3D işlemcide çift kanal (2x16) önemli; bu paketleri fiyat karşılaştırmasına dahil etmiyorum.",
    "items": [
     "Synergy Pro (incehesap) 107.999 TL",
     "NOVA-7500X3D (Gaming.gen.tr) 111.999 TL",
@@ -2262,7 +2517,7 @@
     "ELITE-7500X3D (Gaming.gen.tr) 113.999 TL",
     "GAMING-5070 (Gaming.gen.tr) 116.999 TL"
    ],
-   "updated": "2026-12-05T02:32:06.171Z"
+   "updated": "2026-12-05T08:30:16.012Z"
   },
   {
    "id": "tek-kanal-ram",
@@ -2418,7 +2673,7 @@
     "RAM": "flat",
     "SSD": "flat",
     "GPU": "flat",
-    "CPU": "flat"
+    "CPU": "down"
    },
    "items": [
     {
@@ -2433,18 +2688,18 @@
     },
     {
      "h": "RTX 5070",
-     "t": "en ucuz 65.999 TL (incehesap)",
-     "src": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/"
+     "t": "en ucuz 66.999 TL (incehesap)",
+     "src": "https://www.incehesap.com/gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ekran-karti-fiyati-87183/"
     },
     {
      "h": "RTX 5070 Ti",
-     "t": "en ucuz 99.999 TL (Gaming.gen.tr)",
-     "src": "https://www.gaming.gen.tr/urun/569413/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-256-bit-dlss-4-ekran-karti/"
+     "t": "en ucuz 96.999 TL (incehesap)",
+     "src": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/"
     },
     {
      "h": "Ryzen 7 7800X3D",
-     "t": "en ucuz 21.399 TL (Gaming.gen.tr)",
-     "src": "https://www.gaming.gen.tr/urun/360524/amd-ryzen-7-7800x3d-tray-5-0ghz-8-cekirdek-96mb-onbellek-soket-am5-islemci/"
+     "t": "en ucuz 17.799 TL (incehesap)",
+     "src": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/"
     },
     {
      "h": "Ryzen 7 9800X3D",
@@ -2527,13 +2782,13 @@
      "src": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG5ZVEdaMEFzOVNGYlZjQXhXOHppTE1LODNBZ3NaZjlVWDJaTEtxYVkwal83QlVsSDVvQlM4VnVYWHJMS1Frc0NycHR0X0V5MjBOaENsSm5TcFdhejhWU3JkT2xHN19vd3FKaFlOWU9JOThLUVNXbk5sM2VlbU5mVGtZb19WcGVsZGNGZzRYOGpuTmlueVFCUlF3MkppWWhMTVp1YlliaUxlX0hj?oc=5"
     }
    ],
-   "verdict": "Son 7 günde RAM yatay, SSD yatay, ekran kartı yatay, işlemci yatay. Parça tarafında baskı yok; acele etmeden takip etmek mantıklı."
+   "verdict": "Son 7 günde RAM yatay, SSD yatay, ekran kartı yatay, işlemci düşüyor. Parça tarafında baskı yok; acele etmeden takip etmek mantıklı."
   }
  ],
  "gece": null,
  "status": {
   "lastCloud": "2026-12-05T02:31:12.646Z",
-  "lastLocal": "2026-12-04T08:46:00.072Z",
+  "lastLocal": "2026-12-05T08:29:02.625Z",
   "sites": [
    {
     "key": "ggt",
@@ -2556,37 +2811,40 @@
     "name": "incehesap",
     "via": "pc",
     "state": "local",
-    "lastOk": "2026-12-04T08:46:00.072Z",
-    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 21 sistem, 26 parça · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+    "lastOk": "2026-12-05T08:29:02.625Z",
+    "note": "Son canlı okuma 12-05 08:29 UTC, bilgisayardan: 26 sistem, 26 parça"
    },
    {
     "key": "mm",
     "name": "MediaMarkt",
     "via": "pc",
     "state": "local",
-    "lastOk": "2026-12-04T08:46:00.072Z",
-    "note": "Son canlı okuma 12-04 08:46 UTC, bilgisayardan: 2 sistem · Son deneme (buluttan): Bot doğrulaması (Cloudflare)"
+    "lastOk": "2026-12-05T08:29:02.625Z",
+    "note": "Son canlı okuma 12-05 08:29 UTC, bilgisayardan: 2 sistem"
    },
    {
     "key": "it",
     "name": "itopya",
-    "state": "blocked",
-    "lastOk": null,
-    "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
+    "via": "pc",
+    "state": "local",
+    "lastOk": "2026-12-05T08:29:02.625Z",
+    "note": "Son canlı okuma 12-05 08:29 UTC, bilgisayardan: 0 sistem"
    },
    {
     "key": "sn",
     "name": "Sinerji",
-    "state": "blocked",
-    "lastOk": null,
-    "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
+    "via": "pc",
+    "state": "local",
+    "lastOk": "2026-12-05T08:29:02.625Z",
+    "note": "Son canlı okuma 12-05 08:29 UTC, bilgisayardan: 0 sistem"
    },
    {
     "key": "vt",
     "name": "Vatan",
-    "state": "blocked",
-    "lastOk": null,
-    "note": "Henüz okunamadı · Son deneme (bilgisayardan): Bot doğrulaması (Cloudflare)"
+    "via": "pc",
+    "state": "local",
+    "lastOk": "2026-12-05T08:29:02.625Z",
+    "note": "Son canlı okuma 12-05 08:29 UTC, bilgisayardan: 0 sistem"
    }
   ],
   "jobs": [
@@ -2642,6 +2900,10 @@
    {
     "at": "2026-12-05T02:32:06.171Z",
     "msg": "Gaming.gen.tr buluttan: 15 sistem, 30 parça · Game Garaj buluttan: 6 sistem"
+   },
+   {
+    "at": "2026-12-05T08:30:16.012Z",
+    "msg": "incehesap bilgisayardan: 26 sistem, 26 parça · 1 düşüş, 5 zam · 4 yeni · MediaMarkt bilgisayardan: 2 sistem · itopya bilgisayardan: 0 sistem · Sinerji bilgisayardan: 0 sistem · Vatan bilgisayardan: 0 sistem"
    }
   ]
  }
