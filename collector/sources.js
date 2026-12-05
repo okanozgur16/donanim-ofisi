@@ -284,5 +284,42 @@ const it = genericSource("it", "itopya", "it", ["https://www.itopya.com/HazirSis
 const sn = genericSource("sn", "Sinerji", "sn", ["https://www.sinerji.gen.tr/arama?q=x3d+5070", "https://www.sinerji.gen.tr/arama?q=7800x3d+5070"]);
 const vt = genericSource("vt", "Vatan", "vt", ["https://www.vatanbilgisayar.com/arama/x3d%205070/", "https://www.vatanbilgisayar.com/arama/7800x3d%205070/"]);
 
-export const SOURCES = { ggt, gg, ih, mm, it, sn, vt };
+// ---------- İzlenen ürünler (data/izlenen.json): belirli ürün sayfaları her taramada okunur ----------
+import fs from "node:fs";
+import path from "node:path";
+import { DATA } from "./util.js";
+const HOSTS = { "mediamarkt.com.tr": ["mm", "MediaMarkt"], "itopya.com": ["it", "itopya"], "incehesap.com": ["ih", "incehesap"], "sinerji.gen.tr": ["sn", "Sinerji"], "vatanbilgisayar.com": ["vt", "Vatan"], "gaming.gen.tr": ["ggt", "Gaming.gen.tr"], "gamegaraj.com": ["gg", "Game Garaj"] };
+export const izle = {
+  key: "izle", name: "İzlenen ürünler",
+  list() { try { return JSON.parse(fs.readFileSync(path.join(DATA, "izlenen.json"), "utf8")); } catch { return []; } },
+  async systems(get) {
+    const res = [], fails = [];
+    for (const w of this.list()) {
+      const url = w.url.split("#")[0];
+      const host = new URL(url).hostname.replace(/^www\./, "");
+      const [prefix, store] = HOSTS[host] || ["x", host];
+      try {
+        const r = ok(await get(url));
+        const it = ldProducts(r.html).find(p => p.price) || {};
+        const $ = cheerio.load(r.html);
+        const text = $("body").text().replace(/\s+/g, " ");
+        const name = it.name || $("h1").first().text().trim();
+        const price = it.price || parsePrice((text.match(/([\d.]{5,},\d{2})\s*(TL|₺)/) || [])[1]);
+        if (!name || !price) { fails.push(`${store}: fiyat okunamadı`); continue; }
+        const inst = (text.match(/(\d{1,2})\s*(?:taksit|ay)?\s*[x×]\s*([\d.]+,\d{2})\s*(TL|₺)/i) || []);
+        const s = sysRecord(prefix, store, name, url, price, null, name + " " + text.slice(0, 4000), specFrom(name));
+        if (inst[1]) s.inst = `${inst[1]} × ${inst[2]} TL`;
+        if (it.inStock === false || /stokta yok|tükendi|satışta değil/i.test(text.slice(0, 20000)) && !it.price) s.inStock = false;
+        s.watched = true;
+        s.flags = flagsFor(s);
+        res.push(s);
+      } catch (e) { fails.push(`${store}: ${e.message}`); if (!(e instanceof Blocked)) continue; }
+    }
+    if (!res.length && fails.length) { const e = new Blocked(fails.join("; ")); throw e; }
+    this.lastNote = fails.join("; ");
+    return res;
+  },
+};
+
+export const SOURCES = { ggt, gg, ih, mm, it, sn, vt, izle };
 export const SITE_NAMES = Object.fromEntries(Object.values(SOURCES).map(s => [s.key, s.name]));

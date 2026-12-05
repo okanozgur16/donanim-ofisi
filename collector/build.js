@@ -39,7 +39,7 @@ for (const key of Object.keys(SITE_NAMES)) {
       (!last.ok ? ` · Son deneme (${via(last)}): ${last.note}` : ""),
   };
   if (!lastOk || db.applied[key] === lastOk.at) continue;
-  const store = SOURCES[key].store, d = trDate(new Date(lastOk.at));
+  const store = SOURCES[key].store || "__yok__", d = trDate(new Date(lastOk.at));
   const seen = new Set();
   let up = 0, down = 0, fresh2 = 0;
   for (const s of lastOk.systems) {
@@ -47,11 +47,12 @@ for (const key of Object.keys(SITE_NAMES)) {
     const p = db.systems[s.id];
     if (p?.price && s.price) { if (s.price < p.price) down++; else if (s.price > p.price) up++; }
     if (!p) fresh2++;
-    if (p?.price && s.price && s.price <= p.price * 0.97 && isDual32(s)) alerts.push({ k: `drop-${s.id}-${s.price}`, t: `${s.name} (${store}) ${tl(p.price)} → ${tl(s.price)} (${fmtPct(pct(s.price, p.price))})` });
-    db.systems[s.id] = { ...s, history: upsertHist(p?.history || [], d, s.price), firstSeen: p?.firstSeen || lastOk.at, seenAt: lastOk.at, checkedBy: lastOk.runner, missing: false };
+    if (p?.price && s.price && s.price <= p.price * 0.97 && isDual32(s) && !s.watched) alerts.push({ k: `drop-${s.id}-${s.price}`, t: `${s.name} (${s.store}) ${tl(p.price)} → ${tl(s.price)} (${fmtPct(pct(s.price, p.price))})` });
+    if (s.watched && p?.price && s.price && s.price !== p.price) alerts.push({ k: `izle-${s.id}-${s.price}`, t: `İzlenen: ${s.name.slice(0, 60)} (${s.store}) ${tl(p.price)} → ${tl(s.price)} (${fmtPct(pct(s.price, p.price))})` });
+    db.systems[s.id] = { ...s, watched: s.watched || p?.watched, history: upsertHist(p?.history || [], d, s.price), firstSeen: p?.firstSeen || lastOk.at, seenAt: lastOk.at, checkedBy: lastOk.runner, missing: false };
   }
   for (const [id, s] of Object.entries(db.systems)) {
-    if (s.store !== store || seen.has(id)) continue;
+    if (s.store !== store || seen.has(id) || s.watched) continue;   // izlenenlerin tazeliğini kendi kaynağı belirler
     s.missing = true;
     if (hoursSince(s.seenAt) > 24 * 14) delete db.systems[id];
   }
@@ -268,7 +269,7 @@ db.log = db.log.slice(-60);
 writeJSON("db.json", db);
 const siteSys = systems.filter(s => !s.missing || hoursSince(s.seenAt) < 72).map(s => ({
   id: s.id, store: s.store, name: s.name, cpu: s.cpu, gpu: s.gpu, ram: s.ram, ramGB: s.ramGB, ramMods: s.ramMods, ssd: s.ssd, mobo: s.mobo, psu: s.psu, cooler: s.cooler,
-  price: s.price, oldPrice: s.oldPrice, inst: s.inst, url: s.url, source: "canli", checkedAt: s.seenAt, checkedBy: s.checkedBy,
+  price: s.price, oldPrice: s.oldPrice, inst: s.inst, url: s.url, source: "canli", checkedAt: s.seenAt, checkedBy: s.checkedBy, watched: s.watched || undefined,
   flag: [...(s.flags || []), ...(s.missing ? ["Satışta görünmüyor"] : [])].join(" · ") || undefined,
   history: (s.history || []).slice(-120),
 }));
@@ -282,7 +283,7 @@ writeJSON("state.json", {
     lastCloud: cloudAt, lastLocal: pcAt,
     sites: Object.keys(SITE_NAMES).map(k => db.siteStatus[k] || { name: SITE_NAMES[k], state: "blocked", note: "Henüz denenmedi" }),
     jobs: [
-      { name: "Bulut taraması (GitHub Actions)", when: "2 saatte bir, bilgisayar kapalıyken de", what: "Gaming.gen.tr, Game Garaj, incehesap ve MediaMarkt denenir" },
+      { name: "Bulut taraması (GitHub Actions)", when: "2 saatte bir, bilgisayar kapalıyken de", what: "Gaming.gen.tr, Game Garaj; izlenen ürünler, incehesap ve MediaMarkt denenir (bot doğrulaması çıkarsa atlanır)" },
       { name: "Bilgisayar taraması", when: "Bilgisayar açıksa her dilimde bir kez: 09:00–13:15, 13:15–19:00, 19:00–01:00", what: "incehesap, MediaMarkt, itopya, Sinerji, Vatan gerçek tarayıcıyla" },
       { name: "Gaming Gecesi", when: "Her Cuma 22:00–02:00 (TR), bilgisayar açıksa saatte bir", what: "incehesap indirim listesi, ilgili ürün varsa telefona bildirim" },
     ],

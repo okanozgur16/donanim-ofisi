@@ -9,7 +9,8 @@ import { nowISO, sleep, writeJSON, isGeceWindow, ROOT } from "./util.js";
 const runner = process.argv[2] === "pc" ? "pc" : "cloud";
 const args = process.argv.slice(3);
 const onlyArg = args.find(a => a.startsWith("--only="));
-const PLAN = { cloud: ["ggt", "gg", "ih", "mm"], pc: ["ih", "mm", "it", "sn", "vt"] };
+const PLAN = { cloud: ["ggt", "gg", "izle", "ih", "mm"], pc: ["izle", "ih", "mm", "it", "sn", "vt"] };
+// Bulut sadece düz istek atar; bot doğrulaması çıkan site atlanır (korumayı aşmaya çalışılmaz).
 const keys = onlyArg ? onlyArg.slice(7).split(",") : PLAN[runner];
 const doGece = args.includes("--gece") || isGeceWindow();
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -62,20 +63,24 @@ async function browserGetter() {
 // ---- çalıştır ----
 const out = { at: nowISO(), runner, sites: {} };
 const get = runner === "pc" ? await browserGetter() : await httpGetter();
+async function scan(src, g) {
+  const site = { ok: false, systems: [], parts: [] };
+  try {
+    site.systems = await src.systems(g);
+    if (src.parts) site.parts = await src.parts(g);
+    site.ok = true;
+    site.note = `${site.systems.length} sistem${src.parts ? `, ${site.parts.length} parça` : ""}${src.lastNote ? ` (${src.lastNote})` : ""}`;
+  } catch (e) {
+    site.state = e instanceof Blocked ? "blocked" : "error";
+    site.note = e.message.split("\n")[0].slice(0, 200);
+  }
+  return site;
+}
 for (const k of keys) {
   const src = SOURCES[k];
   if (!src) continue;
   const t0 = Date.now();
-  const site = { ok: false, systems: [], parts: [] };
-  try {
-    site.systems = await src.systems(get);
-    if (src.parts) site.parts = await src.parts(get);
-    site.ok = true;
-    site.note = `${site.systems.length} sistem${src.parts ? `, ${site.parts.length} parça` : ""}`;
-  } catch (e) {
-    site.state = e instanceof Blocked ? "blocked" : "error";
-    site.note = e.message.split("\n")[0].slice(0, 160);
-  }
+  let site = await scan(src, get);
   site.ms = Date.now() - t0;
   out.sites[k] = site;
   log(k, site.ok ? "OK" : site.state, site.note);

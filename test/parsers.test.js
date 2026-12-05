@@ -70,4 +70,10 @@ const gPage = `<div>${ihCard(5, "AMD Ryzen 7 7800X3D Tray İşlemci", 14999, "17
 const g = await gece.run(fake({ "gaming-geceleri": gPage }));
 assert.equal(g[0].name.includes("7800X3D"), true); assert.equal(g[0].normal, 17799); assert.equal(g[0].pct, 16); assert.ok(g[0].relevant);
 
+// İzlenen ürün sayfası (MediaMarkt ürün sayfası, JSON-LD Product)
+const mmProd = `<html><body><h1>XPERION Acheron</h1><script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Product", name: "XPERION Acheron AMD Ryzen 7 7800X3D RGB LCU(360) Asus B850 WiFi Asus Dual RTX5070 12G 32 GB DDR5 Ram 1TB M2 SSD 850W FDOS", offers: { "@type": "Offer", price: 156999, priceCurrency: "TRY", availability: "https://schema.org/InStock" } })}</script><div>Ödeme seçenekleri 6 x 26.166,50 TL</div></body></html>`;
+const izl = await SOURCES.izle.systems(fake({ "mediamarkt.com.tr": mmProd }));
+assert.equal(izl.length, 1); assert.equal(izl[0].price, 156999); assert.ok(izl[0].watched); assert.equal(izl[0].store, "MediaMarkt"); assert.equal(izl[0].inst, "6 × 26.166,50 TL"); assert.equal(izl[0].gpu, "RTX 5070");
+await assert.rejects(SOURCES.izle.systems(async u => ({ status: 403, html: "<title>Just a moment...</title>", url: u })), Blocked);
+
 console.log("Tüm ayrıştırıcı testleri geçti ✓");

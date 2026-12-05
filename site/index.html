@@ -180,7 +180,7 @@ function renderA(){
    <div style="overflow-x:auto"><table><thead><tr><th>Mağaza</th><th>Sistem</th><th>İşlemci · GPU</th><th class="hide-m">RAM</th><th class="num">Fiyat</th><th class="hide-m">Taksit</th></tr></thead>
    <tbody>${list.map(x=>{const w=changeOver(x,7);return `<tr>
     <td><span class="store">${esc(x.store)}</span><div style="margin-top:4px">${srcTag(x.source,x.checkedAt)}</div></td>
-    <td>${link(x.url,x.name)}${x.flag?`<div class="flag">⚠ ${esc(x.flag)}</div>`:""}</td>
+    <td>${x.watched?'<span title="İzlenen ürün" style="color:var(--a)">★ </span>':""}${link(x.url,x.name)}${x.flag?`<div class="flag">⚠ ${esc(x.flag)}</div>`:""}</td>
     <td>${esc(x.cpu)}<div class="dim">${esc(x.gpu)}</div></td>
     <td class="hide-m">${esc(x.ram)}${/1x16|^16 GB/.test(x.ram||"")?' <span class="flag" title="Tek modül">⚠</span>':""}</td>
     <td class="num">${tl(x.price)}${x.oldPrice?`<div class="dim" style="text-decoration:line-through;font-size:11px">${tl(x.oldPrice)}</div>`:""}${w?`<div style="font-size:11px">${chg(w)}</div>`:""}</td>
