@@ -1,35 +1,35 @@
 {
- "at": "2026-12-04T08:46:00.072Z",
+ "at": "2026-12-05T08:29:02.625Z",
  "runner": "pc",
  "sites": {
   "ih": {
    "ok": true,
    "systems": [
     {
-     "id": "ih-genesis-ultra",
+     "id": "ih-spatha",
      "store": "incehesap",
-     "name": "Genesis Ultra",
-     "url": "https://www.incehesap.com/genesis-ultra-oem-paket-fiyati-80903/",
-     "price": 139999,
+     "name": "Spatha",
+     "url": "https://www.incehesap.com/spatha-oem-paket-fiyati-60385/",
+     "price": 117999,
      "cpu": "Ryzen 7 7800X3D",
      "gpu": "RTX 5070",
-     "gpuBrand": "MSI",
+     "gpuBrand": "GAINWARD",
      "ramGB": 16,
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 15.862 TL",
+     "inst": "12 Ay × 13.272 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
      "inStock": true
     },
     {
-     "id": "ih-eclipse-v2",
+     "id": "ih-exodus-pro",
      "store": "incehesap",
-     "name": "Eclipse v2",
-     "url": "https://www.incehesap.com/eclipse-v2-oem-paket-fiyati-95255/",
-     "price": 144999,
+     "name": "Exodus Pro",
+     "url": "https://www.incehesap.com/exodus-pro-oem-paket-fiyati-95203/",
+     "price": 148999,
      "cpu": "Ryzen 5 7500X3D",
      "gpu": "RTX 5070 Ti",
      "gpuBrand": "GAINWARD",
@@ -37,7 +37,64 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 16.429 TL",
+     "inst": "12 Ay × 16.759 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-genesis-ultra",
+     "store": "incehesap",
+     "name": "Genesis Ultra",
+     "url": "https://www.incehesap.com/genesis-ultra-oem-paket-fiyati-80903/",
+     "price": 146649,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "MSI",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 16.494 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-catalyst-x",
+     "store": "incehesap",
+     "name": "Catalyst X",
+     "url": "https://www.incehesap.com/catalyst-x-oem-paket-fiyati-95236/",
+     "price": 116999,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "GAINWARD",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 13.160 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-majesty-bronz",
+     "store": "incehesap",
+     "name": "Majesty Bronz",
+     "url": "https://www.incehesap.com/majesty-bronz-oem-paket-fiyati-43300/",
+     "price": 127649,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "MSI",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 14.357 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -56,26 +113,7 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 12.803 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
-     "inStock": true
-    },
-    {
-     "id": "ih-majesty-bronz",
-     "store": "incehesap",
-     "name": "Majesty Bronz",
-     "url": "https://www.incehesap.com/majesty-bronz-oem-paket-fiyati-43300/",
-     "price": 120999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "MSI",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 13.709 TL",
+     "inst": "12 Ay × 12.710 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -95,27 +133,45 @@
      "ramType": "DDR5",
      "ram": "32 GB (2x16) DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 17.108 TL",
+     "inst": "12 Ay × 16.984 TL",
      "flags": [],
      "inStock": true
     },
     {
-     "id": "ih-catalyst-x",
+     "id": "ih-eclipse-v2",
      "store": "incehesap",
-     "name": "Catalyst X",
-     "url": "https://www.incehesap.com/catalyst-x-oem-paket-fiyati-95236/",
-     "price": 116999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
+     "name": "Eclipse v2",
+     "url": "https://www.incehesap.com/eclipse-v2-oem-paket-fiyati-95255/",
+     "price": 144999,
+     "cpu": "Ryzen 5 7500X3D",
+     "gpu": "RTX 5070 Ti",
      "gpuBrand": "GAINWARD",
      "ramGB": 16,
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 13.256 TL",
+     "inst": "12 Ay × 16.309 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
+     "inStock": true
+    },
+    {
+     "id": "ih-flow-bronze",
+     "store": "incehesap",
+     "name": "Flow Bronze",
+     "url": "https://www.incehesap.com/flow-bronze-oem-paket-fiyati-50390/",
+     "price": 153649,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "MSI",
+     "ramGB": 32,
+     "ramMods": "2x16",
+     "ramType": "DDR5",
+     "ram": "32 GB (2x16) DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 17.282 TL",
+     "flags": [],
      "inStock": true
     },
     {
@@ -131,28 +187,10 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 14.502 TL",
+     "inst": "12 Ay × 14.397 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
-     "inStock": true
-    },
-    {
-     "id": "ih-flow-bronze",
-     "store": "incehesap",
-     "name": "Flow Bronze",
-     "url": "https://www.incehesap.com/flow-bronze-oem-paket-fiyati-50390/",
-     "price": 146999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "MSI",
-     "ramGB": 32,
-     "ramMods": "2x16",
-     "ramType": "DDR5",
-     "ram": "32 GB (2x16) DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 16.655 TL",
-     "flags": [],
      "inStock": true
     },
     {
@@ -160,7 +198,7 @@
      "store": "incehesap",
      "name": "Yahel ROW V2",
      "url": "https://www.incehesap.com/yahel-row-v2-oem-paket-fiyati-83478/",
-     "price": 148999,
+     "price": 155649,
      "cpu": "Ryzen 7 9800X3D",
      "gpu": "RTX 5070",
      "gpuBrand": "MSI",
@@ -169,45 +207,8 @@
      "ramType": "DDR5",
      "ram": "32 GB (2x16) DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 16.882 TL",
+     "inst": "12 Ay × 17.507 TL",
      "flags": [],
-     "inStock": true
-    },
-    {
-     "id": "ih-quinn-5070-ti",
-     "store": "incehesap",
-     "name": "Quinn 5070 Ti",
-     "url": "https://www.incehesap.com/quinn-5070-ti-oem-paket-fiyati-42679/",
-     "price": 185999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070 Ti",
-     "gpuBrand": "MSI",
-     "ramGB": 32,
-     "ramMods": "2x16",
-     "ramType": "DDR5",
-     "ram": "32 GB (2x16) DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 21.074 TL",
-     "flags": [],
-     "inStock": true
-    },
-    {
-     "id": "ih-notorious",
-     "store": "incehesap",
-     "name": "Notorious",
-     "url": "https://www.incehesap.com/notorious-oem-paket-fiyati-62721/",
-     "price": 116999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "GAINWARD",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 13.256 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
      "inStock": true
     },
     {
@@ -215,7 +216,7 @@
      "store": "incehesap",
      "name": "Fayelle",
      "url": "https://www.incehesap.com/fayelle-oem-paket-fiyati-43358/",
-     "price": 130999,
+     "price": 137649,
      "cpu": "Ryzen 5 7500X3D",
      "gpu": "RTX 5070",
      "gpuBrand": "MSI",
@@ -224,27 +225,8 @@
      "ramType": "DDR5",
      "ram": "32 GB (2x16) DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 14.842 TL",
+     "inst": "12 Ay × 15.482 TL",
      "flags": [],
-     "inStock": true
-    },
-    {
-     "id": "ih-wind-force-5070",
-     "store": "incehesap",
-     "name": "Wind Force 5070",
-     "url": "https://www.incehesap.com/wind-force-5070-oem-paket-fiyati-38568/",
-     "price": 118999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "ASUS",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "512 GB",
-     "inst": "12 Ay × 13.483 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
      "inStock": true
     },
     {
@@ -260,45 +242,7 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 17.675 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
-     "inStock": true
-    },
-    {
-     "id": "ih-shadow-strike-agk",
-     "store": "incehesap",
-     "name": "Shadow Strike - AGK",
-     "url": "https://www.incehesap.com/shadow-strike-oem-paket-fiyati-76109/",
-     "price": 186999,
-     "cpu": "Ryzen 7 9800X3D",
-     "gpu": "RTX 5070 Ti",
-     "gpuBrand": "GIGABYTE",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 21.187 TL",
-     "flags": [
-      "Tek 16 GB RAM"
-     ],
-     "inStock": true
-    },
-    {
-     "id": "ih-tubiq",
-     "store": "incehesap",
-     "name": "Tubiq",
-     "url": "https://www.incehesap.com/tubiq-oem-paket-fiyati-80914/",
-     "price": 122999,
-     "cpu": "Ryzen 7 7800X3D",
-     "gpu": "RTX 5070",
-     "gpuBrand": "GAINWARD",
-     "ramGB": 16,
-     "ramType": "DDR5",
-     "ram": "16 GB DDR5",
-     "ssd": "1 TB",
-     "inst": "12 Ay × 13.936 TL",
+     "inst": "12 Ay × 17.546 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -317,10 +261,123 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 18.695 TL",
+     "inst": "12 Ay × 18.558 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
+     "inStock": true
+    },
+    {
+     "id": "ih-shadow-strike-agk",
+     "store": "incehesap",
+     "name": "Shadow Strike - AGK",
+     "url": "https://www.incehesap.com/shadow-strike-oem-paket-fiyati-76109/",
+     "price": 186999,
+     "cpu": "Ryzen 7 9800X3D",
+     "gpu": "RTX 5070 Ti",
+     "gpuBrand": "GIGABYTE",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 21.033 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-nihilstein-elite-sf",
+     "store": "incehesap",
+     "name": "Nihilstein Elite - SF",
+     "url": "https://www.incehesap.com/nihilstein-elite-sf-oem-paket-fiyati-42332/",
+     "price": 137649,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "MSI",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 15.482 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-notorious",
+     "store": "incehesap",
+     "name": "Notorious",
+     "url": "https://www.incehesap.com/notorious-oem-paket-fiyati-62721/",
+     "price": 116999,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "GAINWARD",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 13.160 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-ozan-sihay",
+     "store": "incehesap",
+     "name": "Ozan Sihay",
+     "url": "https://www.incehesap.com/ozan-sihay-oem-paket-fiyati-50392/",
+     "price": 117999,
+     "cpu": "Ryzen 5 7500X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "ASUS",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 13.272 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-zodiak-gold",
+     "store": "incehesap",
+     "name": "Zodiak Gold",
+     "url": "https://www.incehesap.com/zodiak-gold-oem-paket-fiyati-63849/",
+     "price": 120999,
+     "cpu": "Ryzen 5 7500X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "GAINWARD",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 13.609 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-quinn-5070-ti",
+     "store": "incehesap",
+     "name": "Quinn 5070 Ti",
+     "url": "https://www.incehesap.com/quinn-5070-ti-oem-paket-fiyati-42679/",
+     "price": 185999,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070 Ti",
+     "gpuBrand": "MSI",
+     "ramGB": 32,
+     "ramMods": "2x16",
+     "ramType": "DDR5",
+     "ram": "32 GB (2x16) DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 20.920 TL",
+     "flags": [],
      "inStock": true
     },
     {
@@ -336,7 +393,7 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 17.788 TL",
+     "inst": "12 Ay × 17.659 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -355,7 +412,7 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 12.236 TL",
+     "inst": "12 Ay × 12.147 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -374,7 +431,26 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 19.714 TL",
+     "inst": "12 Ay × 19.571 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-wind-force-5070",
+     "store": "incehesap",
+     "name": "Wind Force 5070",
+     "url": "https://www.incehesap.com/wind-force-5070-oem-paket-fiyati-38568/",
+     "price": 118999,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "ASUS",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "512 GB",
+     "inst": "12 Ay × 13.385 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -393,7 +469,26 @@
      "ramType": "DDR5",
      "ram": "16 GB DDR5",
      "ssd": "1 TB",
-     "inst": "12 Ay × 20.961 TL",
+     "inst": "12 Ay × 20.808 TL",
+     "flags": [
+      "Tek 16 GB RAM"
+     ],
+     "inStock": true
+    },
+    {
+     "id": "ih-tubiq",
+     "store": "incehesap",
+     "name": "Tubiq",
+     "url": "https://www.incehesap.com/tubiq-oem-paket-fiyati-80914/",
+     "price": 122999,
+     "cpu": "Ryzen 7 7800X3D",
+     "gpu": "RTX 5070",
+     "gpuBrand": "GAINWARD",
+     "ramGB": 16,
+     "ramType": "DDR5",
+     "ram": "16 GB DDR5",
+     "ssd": "1 TB",
+     "inst": "12 Ay × 13.834 TL",
      "flags": [
       "Tek 16 GB RAM"
      ],
@@ -402,23 +497,13 @@
    ],
    "parts": [
     {
-     "id": "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming",
+     "id": "ih-gpu-5070-gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ne75070s19k",
      "key": "gpu-5070",
      "cat": "Ekran kartı",
-     "name": "GAINWARD GeForce RTX5070 PYTHON III 12GB GDDR7 192Bit Gaming (Oyuncu) Ekran Kartı",
+     "name": "GAINWARD RTX5070 PYTHON III OC 12GB GDDR7 192Bit (NE75070S19K9-GB2050T) Ekran Kartı",
      "store": "incehesap",
-     "price": 65999,
-     "url": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/",
-     "inStock": true
-    },
-    {
-     "id": "ih-gpu-5070-gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming",
-     "key": "gpu-5070",
-     "cat": "Ekran kartı",
-     "name": "GAINWARD GeForce RTX5070 PYTHON III 12GB GDDR7 192Bit Gaming (Oyuncu) Ekran Kartı",
-     "store": "incehesap",
-     "price": 65999,
-     "url": "https://www.incehesap.com/gainward-geforce-rtx5070-python-iii-12gb-gddr7-192bit-gaming-ekran-karti-fiyati-77442/",
+     "price": 66999,
+     "url": "https://www.incehesap.com/gainward-rtx5070-python-iii-oc-12gb-gddr7-192bit-ekran-karti-fiyati-87183/",
      "inStock": true
     },
     {
@@ -432,33 +517,53 @@
      "inStock": true
     },
     {
-     "id": "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-",
-     "key": "ssd-1tb",
-     "cat": "SSD",
-     "name": "Kingston NV3 SNV3S/1000G 1TB 6000/4000MB/s Gen 4x4 NVMe SSD Disk",
+     "id": "ih-cpu-7800x3d-amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-a",
+     "key": "cpu-7800x3d",
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
      "store": "incehesap",
-     "price": 8999,
-     "url": "https://www.incehesap.com/kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-disk-fiyati-74238/",
+     "price": 17799,
+     "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/",
      "inStock": true
     },
     {
-     "id": "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-",
-     "key": "ssd-1tb",
-     "cat": "SSD",
-     "name": "Kingston NV3 SNV3S/1000G 1TB 6000/4000MB/s Gen 4x4 NVMe SSD Disk",
+     "id": "ih-cpu-7800x3d-amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-a",
+     "key": "cpu-7800x3d",
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
      "store": "incehesap",
-     "price": 8999,
-     "url": "https://www.incehesap.com/kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-disk-fiyati-74238/",
+     "price": 17799,
+     "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/",
      "inStock": true
     },
     {
-     "id": "ih-ssd-1tb-kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-",
-     "key": "ssd-1tb",
-     "cat": "SSD",
-     "name": "Kingston NV3 SNV3S/1000G 1TB 6000/4000MB/s Gen 4x4 NVMe SSD Disk",
+     "id": "ih-cpu-7800x3d-amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-a",
+     "key": "cpu-7800x3d",
+     "cat": "İşlemci",
+     "name": "AMD Ryzen 7 7800X3D 4.20GHz 8 Çekirdek 96MB Önbellek Soket AM5 Tray İşlemci",
      "store": "incehesap",
-     "price": 8999,
-     "url": "https://www.incehesap.com/kingston-nv3-snv3s-1000g-1tb-6000-4000mb-s-gen-4x4-nvme-ssd-disk-fiyati-74238/",
+     "price": 17799,
+     "url": "https://www.incehesap.com/amd-ryzen-7-7800x3d-4-20ghz-8-cekirdek-96mb-onbellek-soket-am5-tray-islemci-fiyati-66737/",
+     "inStock": true
+    },
+    {
+     "id": "ih-gpu-5070ti-gainward-geforce-rtx-5070-ti-phoenix-s-16gb-gddr7-256bit-gam",
+     "key": "gpu-5070ti",
+     "cat": "Ekran kartı",
+     "name": "GAINWARD Geforce RTX 5070 Ti Phoenix-S 16GB GDDR7 256bit Gaming (Oyuncu) Ekran Kartı",
+     "store": "incehesap",
+     "price": 96999,
+     "url": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/",
+     "inStock": true
+    },
+    {
+     "id": "ih-gpu-5070ti-gainward-geforce-rtx-5070-ti-phoenix-s-16gb-gddr7-256bit-gam",
+     "key": "gpu-5070ti",
+     "cat": "Ekran kartı",
+     "name": "GAINWARD Geforce RTX 5070 Ti Phoenix-S 16GB GDDR7 256bit Gaming (Oyuncu) Ekran Kartı",
+     "store": "incehesap",
+     "price": 96999,
+     "url": "https://www.incehesap.com/gainward-rtx5070-ti-phoenix-s-16gb-gddr7-256bit-gaming-ekran-karti-fiyati-82536/",
      "inStock": true
     },
     {
@@ -467,17 +572,7 @@
      "cat": "Ekran kartı",
      "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
      "store": "incehesap",
-     "price": 122139,
-     "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
-     "inStock": true
-    },
-    {
-     "id": "ih-gpu-5070ti-asus-tuf-gaming-geforce-rtx-5070-ti-16gb-tuf-rtx5070ti-o16g-",
-     "key": "gpu-5070ti",
-     "cat": "Ekran kartı",
-     "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB TUF-RTX5070TI-O16G-GAMING GDDR7 OC Edition 256 Bit Gaming (Oyuncu) Ekran Kartı",
-     "store": "incehesap",
-     "price": 122139,
+     "price": 122169,
      "url": "https://www.incehesap.com/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-256-bit-gaming-ekran-karti-fiyati-77663/",
      "inStock": true
     },
@@ -642,16 +737,6 @@
      "inStock": true
     },
     {
-     "id": "ih-cooler-james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-i-slemci-sog",
-     "key": "cooler",
-     "cat": "Soğutucu",
-     "name": "James Donkey Lugis JDC240 ARGB 240mm Beyaz Sıvı İşlemci Soğutucu AM5 ve LGA1700 Uyumlu",
-     "store": "incehesap",
-     "price": 2899,
-     "url": "https://www.incehesap.com/james-donkey-lugis-jdc240-argb-240mm-beyaz-sivi-islemci-sogutucu-am5-ve-lga1700-uyumlu-fiyati-90684/",
-     "inStock": true
-    },
-    {
      "id": "ih-cooler-james-donkey-lugis-jdc360-argb-360mm-beyaz-sivi-i-slemci-sog",
      "key": "cooler",
      "cat": "Soğutucu",
@@ -660,10 +745,20 @@
      "price": 3719,
      "url": "https://www.incehesap.com/james-donkey-lugis-jdc360-argb-360mm-beyaz-sivi-islemci-sogutucu-am5-ve-lga1700-uyumlu-fiyati-90690/",
      "inStock": true
+    },
+    {
+     "id": "ih-cooler-msi-mag-coreliquid-a13-240-240mm-siyah-islemci-sivi-sogutucu",
+     "key": "cooler",
+     "cat": "Soğutucu",
+     "name": "MSI MAG CORELIQUID A13 240 240mm Siyah işlemci Sıvı Soğutucu",
+     "store": "incehesap",
+     "price": 3749,
+     "url": "https://www.incehesap.com/msi-mag-coreliquid-a13-240-240mm-siyah-islemci-sivi-sogutucu-fiyati-76747/",
+     "inStock": true
     }
    ],
-   "note": "21 sistem, 26 parça",
-   "ms": 32951
+   "note": "26 sistem, 26 parça",
+   "ms": 39451
   },
   "mm": {
    "ok": true,
@@ -702,31 +797,28 @@
    ],
    "parts": [],
    "note": "2 sistem",
-   "ms": 6244
+   "ms": 4703
   },
   "it": {
-   "ok": false,
+   "ok": true,
    "systems": [],
    "parts": [],
-   "state": "blocked",
-   "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21031
+   "note": "0 sistem",
+   "ms": 2415
   },
   "sn": {
-   "ok": false,
+   "ok": true,
    "systems": [],
    "parts": [],
-   "state": "blocked",
-   "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21025
+   "note": "0 sistem",
+   "ms": 1609
   },
   "vt": {
-   "ok": false,
+   "ok": true,
    "systems": [],
    "parts": [],
-   "state": "blocked",
-   "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 21022
+   "note": "0 sistem",
+   "ms": 1618
   }
  }
 }
