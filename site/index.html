@@ -158,6 +158,15 @@ function badges(){
   $("#stamp").innerHTML=last?`Son güncelleme: <b>${day(last)}</b>`:(S.err?"Veri okunamadı":"Veriler yükleniyor…");
 }
 
+function izleBox(){
+  const L=S.izlenen||[];if(!L.length)return"";
+  return `<div class="card" style="margin-bottom:14px;border-color:var(--a)"><h3 style="color:var(--a)">★ İzlenenler <span class="dim" style="font-weight:400;font-size:12px">· fiyatı değişince telefona bildirim</span></h3>
+  ${L.map(w=>{if(!w.found)return `<div style="padding:10px 0;border-top:1px solid var(--line)">${link(w.url,w.not||w.url)}<div class="dim" style="font-size:12.5px;margin-top:4px">Henüz okunmadı · bilgisayar açıkken sıradaki taramada okunacak</div></div>`;
+   const x={history:w.history};const c7=changeOver(x,7),c30=changeOver(x,30);
+   return `<div style="padding:10px 0;border-top:1px solid var(--line);display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+    <div style="flex:1;min-width:220px">${link(w.url,w.name)}<div class="dim" style="font-size:12.5px;margin-top:4px">${esc(w.store||"")}${w.inst?` · ${esc(w.inst)}`:""} · ${srcTag("canli",w.checkedAt)}${w.inStock===false?' · <span class="up">stokta yok</span>':""}</div>${w.flags&&w.flags.length?`<div class="flag">⚠ ${esc(w.flags.join(" · "))}</div>`:""}</div>
+    <div style="text-align:right"><div style="font-size:20px;font-weight:700">${tl(w.price)}</div><div style="font-size:12px">7 gün ${chg(c7)} · 30 gün ${chg(c30)}</div><div>${spark(x)}</div></div></div>`}).join("")}</div>`;
+}
 function geceBox(){
   const g=S.gece;if(!g||!g.ok||(Date.now()-new Date(g.at))/36e5>30)return"";
   const it=(g.items||[]).filter(i=>i.target||i.relevant).slice(0,8);if(!it.length)return"";
@@ -173,7 +182,7 @@ function renderA(){
   const live=S.sys.filter(x=>x.checkedAt&&(Date.now()-new Date(x.checkedAt))/36e5<36).length;
   panel.innerHTML=`<div class="phead"><h2 style="color:var(--a)">Oda A · Vitrin</h2><span class="dim" style="font-size:12.5px">${list.length} sistem · ucuzdan pahalıya · ${live} canlı</span></div>
   <div class="pbody">
-   ${geceBox()}<div class="note">Tüm fiyatlar sitelerden doğrudan okunur. Mağaza etiketinin altındaki süre, o fiyatın ne kadar önce okunduğunu gösterir; 36 saatten eskiyse sarı görünür.</div>
+   ${izleBox()}${geceBox()}<div class="note">Tüm fiyatlar sitelerden doğrudan okunur. Mağaza etiketinin altındaki süre, o fiyatın ne kadar önce okunduğunu gösterir; 36 saatten eskiyse sarı görünür.</div>
    <div class="filters">${chip("g","all","Tüm GPU",gF)}${chip("g","5070","RTX 5070",gF)}${chip("g","ti","RTX 5070 Ti",gF)}</div>
    <div class="filters">${chip("c","all","Tüm CPU",cF)}${chip("c","7500X3D","7500X3D",cF)}${chip("c","7800X3D","7800X3D",cF)}${chip("c","9800X3D","9800X3D",cF)}</div>
    <div class="filters">${chip("s","all","Tüm mağazalar",stF)}${stores.map(s=>chip("s",s,s,stF)).join("")}</div>
@@ -447,7 +456,7 @@ async function load(){
     const r=await fetch("data/state.json?t="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw new Error(r.status);
     const d=await r.json();
-    Object.assign(S,{sys:d.sys||[],parts:d.parts||[],builds:d.builds||[],reports:d.reports||[],notes:d.notes||[],specs:d.specs||[],verdict:d.verdict||null,status:d.status||null,gece:d.gece||null,updated:d.updated,ready:true,err:null});
+    Object.assign(S,{izlenen:d.izlenen||[],sys:d.sys||[],parts:d.parts||[],builds:d.builds||[],reports:d.reports||[],notes:d.notes||[],specs:d.specs||[],verdict:d.verdict||null,status:d.status||null,gece:d.gece||null,updated:d.updated,ready:true,err:null});
   }catch(e){S.err=true}
   rerender();
 }

@@ -273,12 +273,17 @@ const siteSys = systems.filter(s => !s.missing || hoursSince(s.seenAt) < 72).map
   flag: [...(s.flags || []), ...(s.missing ? ["Satışta görünmüyor"] : [])].join(" · ") || undefined,
   history: (s.history || []).slice(-120),
 }));
+const izlenen = readJSON("izlenen.json", []).map(w => {
+  const u = w.url.split("#")[0];
+  const s = Object.values(db.systems).find(x => (x.url || "").split("#")[0] === u);
+  return { url: u, not: w.not, found: !!s, name: s?.name, store: s?.store, price: s?.price, inst: s?.inst, inStock: s?.inStock, checkedAt: s?.seenAt, flags: s?.flags, history: (s?.history || []).slice(-120) };
+});
 const cloudAt = raws.find(r => r.runner === "cloud")?.at, pcAt = raws.find(r => r.runner === "pc")?.at;
 writeJSON("state.json", {
   updated: nowISO(),
   sys: siteSys,
   parts: parts.filter(p => !p.missing).map(p => ({ id: p.id, key: p.key, cat: p.cat, name: p.name, store: p.store, price: p.price, url: p.url, history: (p.history || []).slice(-120) })),
-  builds, verdict, notes, specs: readJSON("specs.json", []), reports: [report], gece: db.gece,
+  izlenen, builds, verdict, notes, specs: readJSON("specs.json", []), reports: [report], gece: db.gece,
   status: {
     lastCloud: cloudAt, lastLocal: pcAt,
     sites: Object.keys(SITE_NAMES).map(k => db.siteStatus[k] || { name: SITE_NAMES[k], state: "blocked", note: "Henüz denenmedi" }),
