@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T02:31:12.646Z",
+ "at": "2026-12-05T12:00:54.270Z",
  "runner": "cloud",
  "sites": {
   "ggt": {
@@ -562,13 +562,13 @@
      "inStock": true
     },
     {
-     "id": "ggt-cooler-thermalright-peerless-assassin-120-se-argb-tl-c12c-s-120mm-6",
+     "id": "ggt-cooler-thermalright-peerless-assassin-120-digital-white-tl-c12cw-x2",
      "key": "cooler",
      "cat": "Soğutucu",
-     "name": "Thermalright Peerless Assassin 120 SE ARGB TL-C12C-S 120mm 6 x 6mm Isı Borulu AMD-Intel Uyumlu Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
+     "name": "Thermalright Peerless Assassin 120 Digital White TL-C12CW-X28 V2 120mm 6 x 6mm Isı Borulu Intel-AMD Uyumlu Beyaz Hava Soğutucu – 2 Yıl Birebir Değişim Garantili",
      "store": "Gaming.gen.tr",
      "price": 2699,
-     "url": "https://www.gaming.gen.tr/urun/384878/thermalright-peerless-assassin-120-se-argb-tl-c12c-s-120mm-6-x-6mm-isi-borulu-amd-intel-uyumlu-hava-sogutucu-2-yil-birebir-degisim-garantili/",
+     "url": "https://www.gaming.gen.tr/urun/628767/thermalright-peerless-assassin-120-digital-white-tl-c12cw-x28-v2-120mm-6-x-6mm-isi-borulu-intel-amd-uyumlu-beyaz-hava-sogutucu-2-yil-birebir-degisim-garantili/",
      "inStock": true
     },
     {
@@ -603,7 +603,7 @@
     }
    ],
    "note": "15 sistem, 30 parça",
-   "ms": 45196
+   "ms": 57681
   },
   "gg": {
    "ok": true,
@@ -751,7 +751,7 @@
    ],
    "parts": [],
    "note": "6 sistem",
-   "ms": 6430
+   "ms": 5763
   },
   "ih": {
    "ok": false,
@@ -759,7 +759,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 71
+   "ms": 320
   },
   "mm": {
    "ok": false,
@@ -767,7 +767,7 @@
    "parts": [],
    "state": "blocked",
    "note": "Bot doğrulaması (Cloudflare)",
-   "ms": 1670
+   "ms": 1833
   }
  }
 }
