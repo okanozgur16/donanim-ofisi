@@ -32,18 +32,7 @@ try {
 
   Write-Host "[4/4] Windows görevi ekleniyor" -ForegroundColor Cyan
   New-Item -ItemType Directory -Force -Path (Join-Path $env:APPDATA "DonanimOfisi") | Out-Null
-  $Action = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$Dir\pc\calistir.ps1`""
-  $Logon = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"; $Logon.Delay = "PT2M"
-  $Triggers = @(
-    $Logon,
-    (New-ScheduledTaskTrigger -Daily -At "09:00"),
-    (New-ScheduledTaskTrigger -Daily -At "19:00"),
-    (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Friday -At "20:10"),
-    (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Friday -At "21:10")
-  )
-  $Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 30) -MultipleInstances IgnoreNew
-  Register-ScheduledTask -TaskName "DonanimOfisiTarama" -Action $Action -Trigger $Triggers -Settings $Settings -Description "Donanım Ofisi fiyat taraması -> GitHub" -Force | Out-Null
-  if ($?) { Write-Host "GOREV_OK" -ForegroundColor Green }
+  & (Join-Path $Dir "pc\gorev-kur.ps1")
 
   Write-Host "İlk bilgisayar taraması başlıyor (birkaç dakika)..." -ForegroundColor Cyan
   $env:ZORLA = "1"

@@ -283,8 +283,8 @@ writeJSON("state.json", {
     sites: Object.keys(SITE_NAMES).map(k => db.siteStatus[k] || { name: SITE_NAMES[k], state: "blocked", note: "Henüz denenmedi" }),
     jobs: [
       { name: "Bulut taraması (GitHub Actions)", when: "2 saatte bir, bilgisayar kapalıyken de", what: "Gaming.gen.tr, Game Garaj, incehesap ve MediaMarkt denenir" },
-      { name: "Bilgisayar taraması", when: "Bilgisayar açılınca + 09:00 ve 19:00 (en fazla 3 saatte bir)", what: "incehesap, MediaMarkt, itopya, Sinerji, Vatan gerçek tarayıcıyla" },
-      { name: "Gaming Gecesi", when: "Her Cuma 22:00–02:00 (TR), saatte bir", what: "incehesap indirim listesi, ilgili ürün varsa telefona bildirim" },
+      { name: "Bilgisayar taraması", when: "Bilgisayar açıksa her dilimde bir kez: 09:00–13:15, 13:15–19:00, 19:00–01:00", what: "incehesap, MediaMarkt, itopya, Sinerji, Vatan gerçek tarayıcıyla" },
+      { name: "Gaming Gecesi", when: "Her Cuma 22:00–02:00 (TR), bilgisayar açıksa saatte bir", what: "incehesap indirim listesi, ilgili ürün varsa telefona bildirim" },
     ],
     log: db.log.slice(-40),
   },

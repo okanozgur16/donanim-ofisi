@@ -10,7 +10,7 @@ Site: https://okanozgur16.github.io/donanim-ofisi/
 | Parça | Nerede | Ne zaman | Siteler |
 |---|---|---|---|
 | Bulut taraması | GitHub Actions | 2 saatte bir, bilgisayar kapalıyken de | Gaming.gen.tr, Game Garaj, incehesap, MediaMarkt |
-| Bilgisayar taraması | Windows görevi + gerçek Chrome | Açılınca, 09:00, 19:00 (en fazla 3 saatte bir) | incehesap, MediaMarkt, itopya, Sinerji, Vatan |
+| Bilgisayar taraması | Windows görevi + gerçek Chrome | Bilgisayar açıksa her dilimde bir kez: 09:00–13:15, 13:15–19:00, 19:00–01:00 (30 dk'da bir kontrol + oturum açılınca) | incehesap, MediaMarkt, itopya, Sinerji, Vatan |
 | Gaming Gecesi | İkisi de | Cuma 22:00–02:00 (TR) | incehesap indirim listesi |
 
 1. Toplayıcılar (`collector/run.js`) sayfaları okur, sonucu `data/raw/` altına yazar.

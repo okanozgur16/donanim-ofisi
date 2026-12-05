@@ -1,4 +1,5 @@
-﻿# Windows görevi çalıştırır: bilgisayar açılınca, 09:00, 19:00, Cuma gecesi. Elle: pc\elle-tara.bat
+﻿# Windows görevi çalıştırır: oturum açılınca ve 09:00-01:00 arası 30 dakikada bir kontrol eder;
+# her zaman diliminde (09:00-13:15, 13:15-19:00, 19:00-01:00) bir kez tarar. Cuma gecesi saatte bir. Elle: pc\elle-tara.bat
 $Dir   = Split-Path -Parent $PSScriptRoot
 $Cfg   = Join-Path $env:APPDATA "DonanimOfisi"
 $Stamp = Join-Path $Cfg "son-tarama.txt"
@@ -9,10 +10,25 @@ try {
   $now = Get-Date
   $tr  = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId($now, "Turkey Standard Time")
   $gece = ($tr.DayOfWeek -eq "Friday" -and $tr.Hour -ge 19) -or ($tr.DayOfWeek -eq "Saturday" -and $tr.Hour -lt 2)
-  # Siteleri yormamak için en fazla 3 saatte bir (Cuma gecesi ve elle çalıştırma hariç)
-  if (-not $gece -and -not $env:ZORLA -and (Test-Path $Stamp)) {
-    $last = [datetime]::Parse((Get-Content $Stamp -Raw).Trim(), $null, "RoundtripKind")
-    if (($now - $last).TotalHours -lt 3) { Write-Host "Son tarama $([math]::Round(($now-$last).TotalMinutes)) dk önce, atlandı."; return }
+  # Zaman dilimleri (bilgisayarın saatiyle): A 09:00-13:15, B 13:15-19:00, C 19:00-01:00. Her dilimde 1 tarama.
+  $m = $now.Hour * 60 + $now.Minute
+  $slot = $null
+  if     ($m -ge 540 -and $m -lt 795)  { $slot = $now.ToString("yyyy-MM-dd") + "-A" }
+  elseif ($m -ge 795 -and $m -lt 1140) { $slot = $now.ToString("yyyy-MM-dd") + "-B" }
+  elseif ($m -ge 1140)                 { $slot = $now.ToString("yyyy-MM-dd") + "-C" }
+  elseif ($m -lt 60)                   { $slot = $now.AddDays(-1).ToString("yyyy-MM-dd") + "-C" }
+  $slotFile = Join-Path $Cfg "son-dilim.txt"
+  $geceFile = Join-Path $Cfg "son-gece.txt"
+  $lastSlot = if (Test-Path $slotFile) { (Get-Content $slotFile -Raw).Trim() } else { "" }
+  $geceDue = $false
+  if ($gece) {
+    # Cuma gecesi indirimleri: saatte bir
+    $geceDue = $true
+    if (Test-Path $geceFile) { $lg = [datetime]::Parse((Get-Content $geceFile -Raw).Trim(), $null, "RoundtripKind"); if (($now - $lg).TotalMinutes -lt 55) { $geceDue = $false } }
+  }
+  if (-not $env:ZORLA -and -not $geceDue) {
+    if (-not $slot) { Write-Host "Tarama saatleri dışında (01:00-09:00), atlandı."; return }
+    if ($slot -eq $lastSlot) { Write-Host "Bu dilim ($slot) zaten tarandı, atlandı."; return }
   }
   # İnternet gelene kadar bekle (bilgisayar yeni açıldıysa)
   for ($i = 0; $i -lt 18; $i++) { try { Invoke-WebRequest "https://github.com" -Method Head -TimeoutSec 5 -UseBasicParsing | Out-Null; break } catch { Start-Sleep 10 } }
@@ -27,5 +43,10 @@ try {
   $extra = @(); if ($gece) { $extra += "--gece" }
   $outLog = Join-Path $Dir "son-tarama-cikti.log"
   node collector/run.js pc @extra *>&1 | ForEach-Object { "$_" } | Tee-Object -FilePath $outLog
-  if ($LASTEXITCODE -eq 0) { $now.ToString("o") | Set-Content $Stamp; Write-Host "TARAMA_OK" } else { Write-Host "TARAMA_HATA $LASTEXITCODE" }
+  if ($LASTEXITCODE -eq 0) {
+    $now.ToString("o") | Set-Content $Stamp
+    if ($slot) { $slot | Set-Content $slotFile }
+    if ($gece) { $now.ToString("o") | Set-Content $geceFile }
+    Write-Host "TARAMA_OK $slot"
+  } else { Write-Host "TARAMA_HATA $LASTEXITCODE" }
 } finally { if ($own) { Stop-Transcript | Out-Null } }
